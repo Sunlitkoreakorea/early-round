@@ -6,6 +6,8 @@
   const BASE = window.SCHOOLS || [];
   const KEY = 'early-round-v1';
   const KMLA_PROFILE = 'kmla-profile/v1';
+  // ?preview: 미리보기 그림용. 예시 프로필로 보여 주고 아무것도 저장하지 않음
+  const PREVIEW = /[?&]preview\b/.test(location.search);
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const TABS = ['schools', 'map', 'board', 'plan', 'apply', 'me'];
@@ -92,7 +94,7 @@
 
   function load() {
     let raw = null;
-    try { raw = JSON.parse(localStorage.getItem(KEY)); } catch (e) { raw = null; }
+    if (!PREVIEW) try { raw = JSON.parse(localStorage.getItem(KEY)); } catch (e) { raw = null; }
     const v = normalize(raw);
     if (raw && typeof raw === 'object' && !raw.ver) migrate(v);
     v.find.q = ''; // 검색어는 새로 열 때마다 비움
@@ -108,6 +110,7 @@
   }
   let saveT;
   function save(now) {
+    if (PREVIEW) return;
     clearTimeout(saveT);
     const run = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { toast('저장 공간이 부족해요'); } };
     if (now === false) saveT = setTimeout(run, 350); else run();
@@ -128,10 +131,11 @@
   }
 
   /* ───── 학교 도우미 ───── */
-  // 자세한 자료가 없는 학교(넓게)는 학생이 넣은 지원 방식과 마감을 쓴다
+  // 일정 자료가 없는 학교는 학생이 넣은 지원 방식과 마감을 쓴다
   function applyOwnPlans() {
     for (const s of BASE) {
-      if (s.tier !== 'broad') continue;
+      if (s._noPlans === undefined) s._noPlans = !(s.plans || []).length;
+      if (!s._noPlans) continue;
       const own = st.ownPlans[s.id];
       s.plans = Array.isArray(own) ? own.filter(p => p && p.type).map(p => Object.assign({}, p, { own: true })) : [];
     }
@@ -418,8 +422,14 @@
     save, render, route, openSheet, closeSheet, showTip, hideTip, toast, replaceState, normalize, blank, blankProfile,
     openOwnPlans, applyOwnPlans, kmlaProfile,
     start() {
+      if (PREVIEW) {
+        Object.assign(st.profile, { grade: 2, season: null, majors: ['cs', 'econ'], regions: ['ne'], needAid: true, sat: { rw: 720, math: 780 } });
+        for (const id of ['mit', 'yale', 'brown', 'cmu', 'uiuc', 'bu']) st.saved[id] = true;
+        st.picks.yale = 'SCEA';
+        st.onboarded = true;
+      }
       applyOwnPlans();
-      if (syncKmla()) save();
+      if (!PREVIEW && syncKmla()) save();
       bindGlobal();
       for (const v of Object.values(views)) if (v.bind) v.bind();
       render();

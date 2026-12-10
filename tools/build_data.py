@@ -547,6 +547,27 @@ def main():
         tgt = by_id.get(r["id"])
         if tgt:
             tgt.update(extra)
+            # 학교 사이트를 못 읽어 빈 칸이면 연방 자료로 채움 (표시: statsSc)
+            st_ = tgt.get("stats") or {}
+            filled = []
+            if st_.get("admitRate") is None and r["adm"] is not None:
+                st_["admitRate"] = r["adm"]
+                filled.append("admitRate")
+            for key, arr in (("satEBRW", r["rw"]), ("satMath", r["m"])):
+                cur = st_.get(key)
+                if (not cur or cur[0] is None) and arr and arr[0] is not None and arr[1] is not None:
+                    st_[key] = [arr[0], None, arr[1]]
+                    filled.append(key)
+            if not (st_.get("coa") or {}).get("direct") and not (st_.get("coa") or {}).get("total") and r["cost"]:
+                st_["coa"] = {"direct": r["cost"], "year": "Scorecard"}
+                filled.append("coa")
+            if filled:
+                st_["statsSc"] = filled
+                tgt["stats"] = st_
+            if not tgt.get("url") and r["url"]:
+                tgt["url"] = r["url"]
+            if tgt.get("public") is None:
+                tgt["public"] = r["pub"]
             if not tgt.get("loc") and r["lat"] is not None:
                 tgt["loc"] = {"city": r["city"], "state": r["st"], "lat": r["lat"], "lon": r["lon"], "region": region_of(r["st"], r["lat"], r["lon"])}
             continue

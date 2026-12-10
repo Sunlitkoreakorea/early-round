@@ -296,13 +296,13 @@
     const broad = s.tier === 'broad';
     const segs = plans.map(x => `<button type="button" data-pick="${x.type}" class="${p === x.type ? 'on' : ''}" aria-pressed="${p === x.type}">${chip(x.type)}<span>${C.md(E.due(s, x))}</span></button>`).join('')
       + `<button type="button" class="x${p === 'X' ? ' on' : ''}" data-pick="X" aria-pressed="${p === 'X'}">제외</button>`
-      + (broad ? `<button type="button" class="addPl" data-ownplans>${plans.length ? '방식 고치기' : '+ 지원 방식, 마감 넣기'}</button>` : '');
+      + (s._noPlans ? `<button type="button" class="addPl" data-ownplans>${plans.length ? '방식 고치기' : '+ 지원 방식, 마감 넣기'}</button>` : '');
     const iss = res.issues.filter(i => i.ids.includes(s.id));
     const loc = s.loc ? `${esc(s.loc.city)}, ${esc(s.loc.state)}` : '';
     const saved = E.inList(s);
     const inCmp = st.compare.ids.includes(s.id);
     const shiftN = C.getShift();
-    const schedNote = s.own ? '' : broad ? '<span class="fine">직접 넣은 날짜</span>' : `<span class="fine">${shiftN ? `2026-27 날짜를 ${shiftN}년 뒤로 옮긴 예상` : '2026-27 시즌'}</span>`;
+    const schedNote = s.own ? '' : s._noPlans ? '<span class="fine">직접 넣은 날짜</span>' : `<span class="fine">${shiftN ? `2026-27 날짜를 ${shiftN}년 뒤로 옮긴 예상` : '2026-27 시즌'}</span>`;
 
     el.innerHTML = `
       <div class="dhead">
@@ -333,7 +333,7 @@
               <div class="sub">${x.notify || x.notifyDate ? `발표 ${esc(C.notifyKo(x))}` : ''}</div></td>
             <td class="dd">${ddTxt(C.dday(d, E.today()))}</td></tr>`;
         }).join('')}</table>
-      </section>` : broad ? '<section class="sec"><h3>일정</h3><p class="orig">얼리 방식과 마감은 학교 입학처에서 확인하고 위 버튼으로 넣어요. 넣으면 마감 달력과 일정 탭에 들어가요.</p></section>' : ''}
+      </section>` : s._noPlans ? '<section class="sec"><h3>일정</h3><p class="orig">얼리 방식과 마감은 학교 입학처에서 확인하고 위 버튼으로 넣어요. 넣으면 마감 달력과 일정 탭에 들어가요.</p></section>' : ''}
       ${s.own || broad ? '' : rulesHtml(s)}
       ${s.own ? '' : statsHtml(s)}
       ${s.own ? '' : aidHtml(s)}
@@ -455,7 +455,8 @@
     const adv = C.submitAdvice(s, t, sat);
     const tiles = [];
     const tile = (k, v, sub) => tiles.push(`<div class="tile"><div class="tk">${k}</div><div class="tv">${v}</div>${sub ? `<div class="ts">${sub}</div>` : ''}</div>`);
-    if (t.admitRate != null) tile('전체 합격률', `${t.admitRate}%`, broad ? '연방 자료' : t.admitted != null && t.applied ? `${E.num(t.admitted)} / ${E.num(t.applied)}` : esc(t.rateNote || ''));
+    const fromSc = k => broad || (t.statsSc || []).includes(k);
+    if (t.admitRate != null) tile('전체 합격률', `${t.admitRate}%`, fromSc('admitRate') ? '연방 자료' : t.admitted != null && t.applied ? `${E.num(t.admitted)} / ${E.num(t.applied)}` : esc(t.rateNote || ''));
     if (t.ed && t.ed.rate != null) tile('ED 합격률', `${t.ed.rate}%`, `${E.num(t.ed.admitted)} / ${E.num(t.ed.applied)}`);
     if (t.ea && t.ea.rate != null) {
       const et = (s.plans || []).find(x => ['EA', 'REA', 'SCEA'].includes(x.type));
