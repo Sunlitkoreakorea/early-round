@@ -11,6 +11,10 @@
 #   raw/pub-*.json      주립대 (얼리, 통계, 비용, 전공 한 묶음)
 #   raw/maj-*.json      기존 학교들의 전공 5개와 1년 비용
 #   raw/uk-*.json       영국 대학 (UCAS 마감, 과정, 기준, 학비, 순위)
+#   raw/deep-*.json     2026-12 자세히 추가한 미국 35곳 (주립대와 같은 한 묶음 형식 + rank)
+#   raw/scorecard.json  미국 교육부 College Scorecard 에서 고른 학교 (tools/scorecard.py 가 만듦)
+#   raw/ko-names.json   한글 이름, 별명 (검색용)
+#   raw/uk-oxbridge.json, raw/uk-tests.json, raw/intl-2.json  옥스브리지 과정 통계, 영국 입학시험, 미국 밖 학교 추가
 import json
 import re
 from pathlib import Path
@@ -18,8 +22,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "tools" / "raw"
 CHECKED = "2026-11-26"
+DEEP_CHECKED = "2026-12-10"
+SC_CHECKED = "2026-12-10"
 
-DREAM = {"yale", "stanford", "amherst"}
+# 공개판이라 드림 표시는 학교 자료에 넣지 않는다 (예전 사용자 기록은 app.js 가 옮김)
+DREAM = set()
 ORDER = [
     "yale", "stanford", "amherst", "harvard", "princeton", "mit", "brown", "columbia", "penn",
     "uchicago", "jhu", "williams", "swarthmore", "pomona", "berkeley",
@@ -214,9 +221,14 @@ def main():
     cands = load_list("cand-us.json")
     pubs = load_list("pub-*.json")
     majs = load_list("maj-*.json")
-    uks = load_list("uk-*.json")
+    uks = load_list("uk-[0-9]*.json")
+    deeps = load_list("deep-*.json")
+    intls = {o["id"]: o for o in load_json("cand-intl.json")}
+    intl2 = load_json("intl-2.json") or {}
+    for o in (intl2.get("new") if isinstance(intl2, dict) else None) or []:
+        intls[o["id"]] = o
     # 같은 방식이 두 번 있으면(예: EA 두 번) 사이트는 방식당 하나라 첫 번째만 두고 나머지는 규칙 문장에 적음
-    for d in (pubs,):
+    for d in (pubs, deeps):
         for c in d.values():
             seen, keep, extra = set(), [], []
             for pl in c.get("plans") or []:
@@ -263,7 +275,11 @@ def main():
     for f in sorted(RAW.glob("verify-*.json")):
         v = json.loads(f.read_text(encoding="utf-8"))
         tag = f.stem.split("-")[1]
-        if tag.startswith("SUM"):
+        if tag.startswith("DEEP"):
+            kind = "deep"
+        elif tag.startswith("INTL"):
+            kind = "intl"
+        elif tag.startswith("SUM"):
             kind = "summer"
         elif tag.startswith("PUB"):
             kind = "pub"
@@ -287,7 +303,8 @@ def main():
             stats[sid] = fill
             verified.setdefault(sid, {})["stats"] = "filled"
             applied.append(f"{f.name}: {sid} 통계 채움")
-        target = {"req": reqs, "policy": policies, "summer": summer, "cand": cands, "pub": pubs, "maj": majs, "uk": uks}.get(kind, stats)
+        target = {"req": reqs, "policy": policies, "summer": summer, "cand": cands, "pub": pubs, "maj": majs, "uk": uks,
+                  "deep": deeps, "intl": intls}.get(kind, stats)
         for c in v.get("corrections", []):
             sid = ALIAS.get(c["id"], c["id"])
             try:
@@ -459,10 +476,45 @@ def main():
         if unc:
             s_["uncertain"] = (s_.get("uncertain") or []) + unc
 
+    # 2026-12 자세히 추가한 미국 학교 (주립대와 같은 한 묶음, rank 포함)
+    have = {x["id"] for x in out}
+    for c in deeps.values():
+        sid = c["id"]
+        if sid in have:
+            continue
+        st = dict(c.pop("stats", None) or {})
+        if st.get("applied") and st.get("admitted"):
+            r = rate(st["applied"], st["admitted"])
+            if st.get("admitRate") is None or abs(r - st["admitRate"]) > 0.051:
+                print(f"주의 {sid}: admitRate {st.get('admitRate')} -> {r}")
+                st["admitRate"] = r
+        for k in ("ed", "ea", "intl"):
+            x = st.get(k)
+            if x and x.get("applied") and x.get("admitted") is not None:
+                x["rate"] = rate(x["applied"], x["admitted"])
+        if st.get("coa") and not st["coa"].get("direct"):
+            st["coa"]["direct"] = st["coa"].get("total")
+        pol = c.pop("policy", None)
+        rq = c.pop("req", None)
+        rk = c.pop("rank", None)
+        city, state, lat, lon = c.pop("city", ""), c.pop("state", ""), c.pop("lat", None), c.pop("lon", None)
+        c.update({
+            "stats": st, "policy": pol, "req": rq, "group": "deep", "dream": False, "checked": DEEP_CHECKED,
+            "loc": {"city": city, "state": state, "lat": lat, "lon": lon, "region": region_of(state, lat or 0, lon or 0)}
+            if lat is not None and lon is not None else None,
+            "verified": verified.get(sid, {}),
+        })
+        if rk:
+            c["_rank"] = rk
+        for k in ("earlyRule", "testingNote", "english", "cogsci", "interview"):
+            c[k] = clean(c.get(k))
+        out.append(c)
+
     # 세계 순위 (QS 2027, THE 2027)
     ranks = {r["id"]: r for r in load_json("rank-2027.json")}
     for s_ in out:
-        r = ranks.get(s_["id"])
+        r = ranks.get(s_["id"]) or s_.pop("_rank", None)
+        s_.pop("_rank", None)
         if r:
             s_["rank"] = {k: r.get(k) for k in ("qs", "the", "qsSource", "theSource", "note")}
     snu = ranks.get("snu") or {}
@@ -481,7 +533,64 @@ def main():
         u["verified"] = verified.get(sid, {}).get("uk")
         uk_out.append(u)
 
-    intl = load_json("cand-intl.json")
+    # 미국 교육부 College Scorecard: 모든 미국 학교에 같은 기준의 칸(규모, 환경, 졸업생 전공 비율 등)을 붙이고,
+    # 자세히 조사하지 않은 학교는 이 자료만으로 넣는다.
+    sc = load_json("scorecard.json") or {}
+    ko = load_json("ko-names.json") or {}
+    by_id = {x["id"]: x for x in out}
+    broad = []
+    for r in sc.get("schools", []):
+        extra = {
+            "kind": r["kind"], "set": r["set"], "size": r["size"], "intlPct": r["intl"], "pc": r["pc"], "women": r["women"],
+            "sc": {k: r[k] for k in ("u", "adm", "rw", "m", "act", "cost", "tout", "grad", "ret", "earn", "npc", "test")},
+        }
+        tgt = by_id.get(r["id"])
+        if tgt:
+            tgt.update(extra)
+            if not tgt.get("loc") and r["lat"] is not None:
+                tgt["loc"] = {"city": r["city"], "state": r["st"], "lat": r["lat"], "lon": r["lon"], "region": region_of(r["st"], r["lat"], r["lon"])}
+            continue
+        sat = lambda a: [a[0], None, a[1]] if a and a[0] is not None and a[1] is not None else None
+        b = {
+            "id": r["id"], "name": r["name"], "full": r["full"], "tier": "broad", "public": r["pub"], "plans": [],
+            "url": r["url"], "checked": SC_CHECKED,
+            "loc": {"city": r["city"], "state": r["st"], "lat": r["lat"], "lon": r["lon"], "region": region_of(r["st"], r["lat"] or 0, r["lon"] or 0)}
+            if r["lat"] is not None and r["lon"] is not None else None,
+            "stats": {"admitRate": r["adm"], "satEBRW": sat(r["rw"]), "satMath": sat(r["m"]), "src": "sc",
+                      "coa": {"direct": r["cost"], "year": "Scorecard"} if r["cost"] else None},
+        }
+        if r.get("alias"):
+            b["alias"] = r["alias"]
+        b.update(extra)
+        broad.append(b)
+    for x in out:
+        x["tier"] = "deep"
+        # 공개판: 개인 기준 문장(보강 이유)은 빼고, 묶음은 확인 출처 구분용으로만
+        x.pop("why", None)
+        x["vk"] = {"candidate": "cand", "public": "pub", "deep": "deep"}.get(x.get("group"), "stats")
+        x.pop("group", None)
+        x.pop("dream", None)
+    out.extend(broad)
+    for x in out:
+        if ko.get(x["id"]):
+            x["ko"] = ko[x["id"]]
+    for u in uk_out:
+        if ko.get(u["id"]):
+            u["ko"] = ko[u["id"]]
+
+    intl = list(intls.values())
+    extra_intl = {e["id"]: e for e in ((intl2.get("extra") if isinstance(intl2, dict) else None) or [])}
+    for o in intl:
+        e = extra_intl.get(o["id"])
+        if e:
+            for k in ("lat", "lon", "rank"):
+                if e.get(k) is not None:
+                    o[k] = e[k]
+        o["verified"] = verified.get(o["id"], {}).get("intl")
+        if ko.get(o["id"]):
+            o["ko"] = ko[o["id"]]
+    oxb = load_json("uk-oxbridge.json") or {}
+    uk_tests = load_json("uk-tests.json") or []
     # 대조 정정이 원래 문장을 덮어쓴 것을 합쳐서 다시 씀
     SUMMER_PATCH = {
         "harvard-ssp": {"deadlineNote": "Early Jan 13, 2027 (opens Dec 1, 2026); regular and international Feb 10, 2027; "
@@ -494,19 +603,24 @@ def main():
         pgm["verified"] = verified.get(sid, {}).get("summer")
         summer_out.append(pgm)
 
+    J = lambda v: json.dumps(v, ensure_ascii=False, separators=(",", ":"))
     js = (
         "// tools/build_data.py 가 tools/raw/*.json 에서 만든 파일 (직접 고치지 말고 raw 나 FIX 를 고칠 것)\n"
         f"window.DATA_CHECKED = '{CHECKED}';\n"
-        "window.SCHOOLS = " + json.dumps(out, ensure_ascii=False, indent=1) + ";\n"
-        "window.INTL_OPTS = " + json.dumps(intl, ensure_ascii=False, indent=1) + ";\n"
-        "window.SUMMER = " + json.dumps(summer_out, ensure_ascii=False, indent=1) + ";\n"
-        "window.RANK_REF = " + json.dumps(rank_ref, ensure_ascii=False) + ";\n"
-        "window.UK = " + json.dumps(uk_out, ensure_ascii=False, indent=1) + ";\n"
+        f"window.SC_SOURCE = {J(sc.get('source'))};\n"
+        "window.PC_KEYS = " + J(sc.get("pcKeys") or []) + ";\n"
+        "window.SCHOOLS = " + J(out) + ";\n"
+        "window.INTL_OPTS = " + J(intl) + ";\n"
+        "window.SUMMER = " + J(summer_out) + ";\n"
+        "window.RANK_REF = " + J(rank_ref) + ";\n"
+        "window.UK = " + J(uk_out) + ";\n"
+        "window.OXBRIDGE = " + J(oxb) + ";\n"
+        "window.UK_TESTS = " + J(uk_tests) + ";\n"
     )
     (ROOT / "data.js").write_text(js, encoding="utf-8")
     for line in applied:
         print(line)
-    print(f"data.js: {len(out)}곳")
+    print(f"data.js: 미국 {len(out)}곳 (자세히 {sum(1 for x in out if x['tier'] == 'deep')}), 영국 {len(uk_out)}, 미국 밖 {len(intl)}")
 
 
 if __name__ == "__main__":

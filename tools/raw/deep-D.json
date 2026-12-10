@@ -1,0 +1,1624 @@
+[
+ {
+  "id": "wellesley",
+  "name": "Wellesley",
+  "full": "Wellesley College",
+  "public": false,
+  "commonApp": null,
+  "city": "Wellesley",
+  "state": "MA",
+  "lat": 42.2895,
+  "lon": -71.3145,
+  "plans": [],
+  "earlyRule": null,
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": null,
+  "meetsNeed": null,
+  "meritIntl": null,
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": null,
+  "testingNote": null,
+  "english": null,
+  "cogsci": "Cognitive and Linguistic Sciences major, a Neuroscience major and a Psychology major and minor are listed in the 2026-27 course catalog.",
+  "interview": null,
+  "url": "https://www.wellesley.edu/admission-aid/apply",
+  "stats": {
+   "cdsYear": null,
+   "source": null,
+   "applied": null,
+   "admitted": null,
+   "admitRate": null,
+   "ed": null,
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": null,
+   "satEBRW": null,
+   "satMath": null,
+   "firstYearTotal": null,
+   "intlFirstYear": null,
+   "intlAidCount": null,
+   "intlAidAvg": null,
+   "coa": {
+    "year": null,
+    "tuition": null,
+    "fees": null,
+    "housing": null,
+    "direct": null,
+    "total": null,
+    "source": null,
+    "note": null
+   }
+  },
+  "policy": {
+   "superscore": null,
+   "selfReport": null,
+   "scoreChoice": null,
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Not verified: Wellesley admissions pages blocked automated access."
+  },
+  "req": {
+   "application": null,
+   "fee": null,
+   "feeWaiver": null,
+   "teacherRecs": {
+    "required": null,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": null
+   },
+   "counselorRec": null,
+   "midYearReport": null,
+   "interview": null,
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": null,
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [],
+   "uncertain": [
+    "req: www.wellesley.edu returns a Cloudflare 'Just a moment' bot check (HTTP 403) to automated requests; not bypassed, so admissions, aid, testing, cost and CDS pages could not be opened"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (major and minor)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in the 2026-27 Wellesley course catalog."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "Engineering: Olin engineering certificate; BA/BS dual degree with MIT or Olin",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No engineering major or minor; the catalog lists an Olin engineering certificate and BA/BS programs with MIT and with Olin College. Entry rules not verified."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences (major and minor)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in the 2026-27 catalog."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major only; no minor listed in the 2026-27 catalog."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive and Linguistic Sciences",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major only; no program named Cognitive Science and no minor listed."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (major and minor)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in the 2026-27 catalog."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (major and minor)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in the 2026-27 catalog."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Wellesley",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Wellesley",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://catalog.wellesley.edu/",
+   "https://catalog.wellesley.edu/index.php?view=programs",
+   "https://nominatim.openstreetmap.org/search?q=Wellesley+College&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Wellesley",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Wellesley"
+  ],
+  "uncertain": [
+   "plans/aid/testing/english/interview/stats/policy/req: www.wellesley.edu returns a Cloudflare 'Just a moment' bot check (HTTP 403) to automated requests; not bypassed, so admissions, aid, testing, cost and CDS pages could not be opened; all set to null rather than filled from memory",
+   "commonApp: not confirmed on an opened Wellesley page",
+   "url: official admissions URL, not openable by automated tools (403)",
+   "majors: from catalog.wellesley.edu (2026-27), which was reachable",
+   "lat/lon: OpenStreetMap Nominatim point for Wellesley College",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ },
+ {
+  "id": "barnard",
+  "name": "Barnard",
+  "full": "Barnard College (Columbia University)",
+  "public": false,
+  "commonApp": true,
+  "city": "New York",
+  "state": "NY",
+  "lat": 40.8095,
+  "lon": -73.9636,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-01",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED is binding: if admitted you enroll and withdraw every other application. Barnard's pages do not say whether non-binding EA elsewhere is allowed; ED-denied applicants cannot reapply in RD, and deferred ones are released from the agreement.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 2038)",
+   "Foreign income documentation in US dollars (home-country tax return or employer statement), uploaded to Barnard's portal (no IDOC)",
+   "ISAFA allowed instead of CSS for applicants from Benin, Cameroon, Cuba, Ghana, Iran, Nigeria, North Korea, Sudan or Tonga"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-01",
+   "ed2": null,
+   "rd": "2027-01-15"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT optional through the 2027 first-year cycle (fall 2027 entry); self-reported scores accepted; if you submit, include all subsections and the composite.",
+  "english": "TOEFL, IELTS or Duolingo required unless waived (English a first language, English-medium schooling throughout secondary school, IB Diploma or A Levels taught in English, or qualifying SAT/ACT section scores). No minimums; competitive applicants usually have IELTS 7.5, TOEFL 105 (5.5 on the new scale from Jan 2026) or DET 135. English tests are not superscored; scores valid 2 years.",
+  "cogsci": "Barnard has its own Cognitive Science major (13 courses across psychology, neuroscience, philosophy, linguistics and computation, plus a senior capstone), alongside Neuroscience and Behavior and Psychology majors.",
+  "interview": "Barnard does not interview. International applicants may add a paid InitialView or Vericant interview (no fee waivers), due Nov 1 for ED and Jan 1 for RD.",
+  "url": "https://barnard.edu/admissions/internationalstudents",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+   "applied": 10426,
+   "admitted": 1048,
+   "admitRate": 10.1,
+   "ed": {
+    "applied": 1437,
+    "admitted": 476,
+    "rate": 33.1
+   },
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": 38,
+   "satEBRW": [
+    730,
+    750,
+    760
+   ],
+   "satMath": [
+    730,
+    770,
+    790
+   ],
+   "firstYearTotal": 702,
+   "intlFirstYear": 104,
+   "intlAidCount": 31,
+   "intlAidAvg": 80574,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73120,
+    "fees": 2472,
+    "housing": 23258,
+    "direct": 98850,
+    "total": 102950,
+    "source": "https://barnard.edu/finaid/cost-of-attendance",
+    "note": "Resident budget: housing $14,054 + meals $9,204; total adds books/supplies $1,200, personal $1,830 and travel $1,070 (sum by us; the page shows no total). Excludes the $50 federal loan fee and student health insurance, which the page does not price. Same figures in CDS G1."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Barnard recommends sending your entire testing history and uses the highest section scores; if you submit, all subsections and the composite are required.",
+   "lastSatEarly": "October",
+   "lastSatRD": "December",
+   "note": "Test FAQ: ED tests must be taken before the Nov 1 deadline (scores by Nov 15); January tests count for RD if scores arrive by Feb 26. No SAT is offered in January, so December is the last SAT for RD."
+  },
+  "req": {
+   "application": "Common App (QuestBridge also accepted)",
+   "fee": 75,
+   "feeWaiver": "$75 or a fee waiver requested through the application with counselor support (Common App, NACAC, SAT or ACT waivers, or a counselor hardship letter); no separate international fee is listed.",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teachers of core academic subjects (English, language, math, science, social studies); 10th-grade teachers accepted. An extra teacher letter is encouraged only if the counselor cannot write."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Not offered by Barnard; optional paid InitialView or Vericant interview for international applicants (due Nov 1 ED / Jan 1 RD).",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 50,
+     "chars": null,
+     "choose": null,
+     "summary": "In up to 50 words, name a bold question you are thinking about and what makes you curious about it."
+    },
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "In 200-250 words, pick a woman whose views differ from yours but who brings people together, and explain what her approach teaches you about engaging at Barnard."
+    }
+   ],
+   "supplementsUrl": "https://barnard.edu/admissions/the-application-process",
+   "portfolio": null,
+   "cssCode": "2038",
+   "netPriceUrl": "https://npc.collegeboard.org/app/barnard",
+   "netPriceIntl": false,
+   "appFormat": "Common App personal essay, two Barnard short answers (50 and 200-250 words), counselor letter, two teacher letters, mid-year report; test-optional; ED supporting materials due Nov 20 and first-quarter grades Nov 25; RD recommendations due Jan 15.",
+   "sources": [
+    "https://barnard.edu/admissions/the-application-process",
+    "https://barnard.edu/admissions/application-rounds",
+    "https://barnard.edu/admissions/testing",
+    "https://barnard.edu/temporary-test-optional-faq",
+    "https://barnard.edu/costs-and-aid"
+   ],
+   "uncertain": [
+    "supplements: questions taken from the current application-process page, which does not print a cycle year",
+    "midYearReport: page gives both 'by March 1st' and Feb 28 for mid-year grades"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Barnard's own Computer Science department; one of Barnard's five most popular majors. CS majors/minors can apply to a 4+1 BA/MS in CS with Columbia Engineering."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "4+1 BA/MS pathways with Columbia Engineering",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No Barnard engineering major. Apply to Columbia Engineering by Feb 15 of junior year with a GPA of 3.5+; fields include applied physics, biomedical, chemical, civil, CS, electrical, IEOR and mechanical, each tied to certain Barnard majors."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Barnard's departments and programs."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience and Behavior",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Own department; senior thesis required; among the five most popular majors."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major only (no minor): 7 required courses and 4 electives in an area of focus, with a senior capstone."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Barnard's departments and programs; among the five most popular majors."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Barnard's departments and programs; among the five most popular majors."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Barnard",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Barnard",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+   "https://barnard.edu/institutional-effectiveness/common-data-set",
+   "https://barnard.edu/admissions",
+   "https://barnard.edu/admissions/how-to-apply",
+   "https://barnard.edu/admissions/first-year-applicants",
+   "https://barnard.edu/admissions/the-application-process",
+   "https://barnard.edu/admissions/application-rounds",
+   "https://barnard.edu/admissions/internationalstudents",
+   "https://barnard.edu/admissions/testing",
+   "https://barnard.edu/temporary-test-optional-faq",
+   "https://barnard.edu/finaid/apply-for-aid",
+   "https://barnard.edu/costs-and-aid",
+   "https://barnard.edu/finaid/cost-of-attendance",
+   "https://barnard.edu/departments-and-programs",
+   "https://barnard.edu/neuroscience",
+   "https://barnard.edu/beyond-barnard/4plus1-pathways/4plus1-pathway-engineering",
+   "https://nominatim.openstreetmap.org/search?q=Barnard+College&format=json&limit=3&countrycodes=us",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Barnard",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Barnard"
+  ],
+  "uncertain": [
+   "meetsNeed: the international admissions page says Barnard meets 100% of need of admitted students, but the aid page says only a small number of need-based awards go to internationals each year",
+   "stats.intl: CDS C1 residency table is blank",
+   "stats.intlFirstYear: CDS B2 nonresident degree-seeking first-time first-years",
+   "stats.ed: CDS C21 row is labelled 'Fall 2024 entering class' (template label) in the 2025-26 file",
+   "stats.admitRate: Barnard is a women's college; all C1 counts are in the women row",
+   "policy.lastSatEarly: the testing page says ED applicants who test after the November deadline may self-report, which conflicts with the FAQ's 'before Nov 1'; test FAQ also says ED scores by Nov 15 while the application page says Nov 20",
+   "aidDeadlines: general first-year deadlines; the aid page does not give separate international dates",
+   "coa.total: sum of listed items; health insurance not included",
+   "majors.cs/cogsci catalog pages (catalog.barnard.edu) returned HTTP 503; cogsci details from a search summary of the catalog and program site",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ },
+ {
+  "id": "hamilton",
+  "name": "Hamilton",
+  "full": "Hamilton College (Clinton, NY)",
+  "public": false,
+  "commonApp": true,
+  "city": "Clinton",
+  "state": "NY",
+  "lat": 43.0509,
+  "lon": -75.4049,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "by December 19",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-04",
+    "notify": "by February 15",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are both binding: if admitted you withdraw all other applications and file no new ones (you may be released if Hamilton is unaffordable). Hamilton does not say whether EA elsewhere is allowed; deferred ED applicants are released.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "Certification of Finances (applicant portal; required of every international applicant)",
+   "CSS Profile (code 2286)",
+   "Supporting tax/income documents via College Board IDOC"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-19",
+   "ed2": "2027-01-15",
+   "rd": "2027-01-15"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT not required; applicants with SAT 1400+ or ACT 32+ are encouraged to submit. Official or self-reported scores accepted.",
+  "english": "Most internationals must show proficiency with TOEFL iBT (incl. Home Edition), IELTS or Duolingo, sent officially. No hard cutoff; competitive applicants usually have TOEFL 100 (tests before Jan 2026) or 5.0, ideally 5.5 (new scale), IELTS 7.5, DET 130. English-medium secondary schooling can satisfy it; waivers requested in the portal; no superscored English tests.",
+  "cogsci": "No cognitive science program; Neuroscience and Psychology are majors within Hamilton's open curriculum.",
+  "interview": "Optional but encouraged video interviews with admission officers or trained seniors (from Dec 14 only applicants). Internationals who cannot get a slot may submit InitialView or Vericant.",
+  "url": "https://www.hamilton.edu/admission/apply/international/international-admission",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.hamilton.edu/documents/CDS%202025-26%20Excel%20Final.pdf",
+   "applied": 8904,
+   "admitted": 1210,
+   "admitRate": 13.6,
+   "ed": {
+    "applied": 1120,
+    "admitted": 315,
+    "rate": 28.1
+   },
+   "ea": null,
+   "intl": {
+    "applied": 3586,
+    "admitted": 96,
+    "rate": 2.7
+   },
+   "satSubmitPct": 35,
+   "satEBRW": [
+    710,
+    740,
+    760
+   ],
+   "satMath": [
+    710,
+    740,
+    770
+   ],
+   "firstYearTotal": 478,
+   "intlFirstYear": 40,
+   "intlAidCount": 71,
+   "intlAidAvg": 74400,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 75210,
+    "fees": 750,
+    "housing": 19290,
+    "direct": 95250,
+    "total": 98850,
+    "source": "https://www.hamilton.edu/admission/tuition",
+    "note": "Housing $10,540 + food $8,750; fee = student activity fee. Total = comprehensive fee $95,250 + books $800 + personal up to $1,000 + travel up to $1,800, as shown by Hamilton's calculator; health insurance excluded. Matches CDS G1."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Not stated; scores may be sent officially, on the transcript, or self-reported in the application or by email (enrolling students send official scores by July 1).",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Hamilton superscores SAT and ACT; ACT science not required. Latest accepted test dates are not published."
+  },
+  "req": {
+   "application": "Common App, Coalition (Scoir) or QuestBridge",
+   "fee": 65,
+   "feeWaiver": "Fee waivers available (separate fee-waiver page); no different fee for internationals is stated.",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": 1,
+    "otherRequired": null,
+    "note": "One teacher recommendation required; a second is optional."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Optional video interview; schedule by Nov 19, 2026 (ED I) or Jan 10, 2027 (ED II/RD). Internationals may submit InitialView or Vericant instead.",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional supplemental short answer, done in the application or later in the applicant portal; Hamilton's site does not publish the prompt or limit."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional 60-second 'Hamilton Hello' video uploaded in the applicant portal."
+    }
+   ],
+   "supplementsUrl": "https://www.hamilton.edu/admission/apply/details",
+   "portfolio": "Optional studio or performing arts supplement through the applicant portal.",
+   "cssCode": "2286",
+   "netPriceUrl": "https://npc.collegeboard.org/app/hamilton",
+   "netPriceIntl": false,
+   "appFormat": "Common App/Coalition/QuestBridge with school counselor recommendation, one teacher recommendation (second optional), transcript and mid-year grades; tests, interview, short answer, video and arts supplement optional.",
+   "sources": [
+    "https://www.hamilton.edu/admission/apply",
+    "https://www.hamilton.edu/admission/apply/first-year",
+    "https://www.hamilton.edu/admission/apply/details",
+    "https://www.hamilton.edu/admission/apply/early-decision",
+    "https://www.hamilton.edu/admission/interviews",
+    "https://www.hamilton.edu/admission/finaid/estimate-your-financial-aid"
+   ],
+   "uncertain": [
+    "supplements: optional short-answer prompt and word limit not found on an official page",
+    "midYearReport: mentioned on the main apply page but not in the first-year component list",
+    "netPriceIntl: NPC is usable by Canadians only; other internationals are sent to the international aid page"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among Hamilton's areas of study (open curriculum)."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "Dual-degree engineering (3-2 with Columbia, RPI or WashU; 2-1-1-1 with Dartmouth Thayer)",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No engineering major. Students finish a Hamilton major in three years; admission to partners depends on coursework, faculty recommendations and the engineering advisor. 4-1/4-2 graduate options also exist."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among areas of study."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among areas of study."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not listed among Hamilton's areas of study; Neuroscience and Psychology are the nearest majors."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among areas of study."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among areas of study."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Hamilton",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Hamilton",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://www.hamilton.edu/documents/CDS%202025-26%20Excel%20Final.pdf",
+   "https://www.hamilton.edu/admission/apply",
+   "https://www.hamilton.edu/admission/apply/first-year",
+   "https://www.hamilton.edu/admission/apply/details",
+   "https://www.hamilton.edu/admission/apply/early-decision",
+   "https://www.hamilton.edu/admission/apply/international/international-admission",
+   "https://www.hamilton.edu/admission/apply/international/english-language-proficiency",
+   "https://www.hamilton.edu/admission/apply/testing",
+   "https://www.hamilton.edu/admission/interviews",
+   "https://www.hamilton.edu/admission/finaid/international",
+   "https://www.hamilton.edu/admission/finaid/prospective-timeline-before-applying",
+   "https://www.hamilton.edu/admission/finaid/faq",
+   "https://www.hamilton.edu/admission/finaid/estimate-your-financial-aid",
+   "https://www.hamilton.edu/admission/tuition",
+   "https://www.hamilton.edu/academics/areas-of-study",
+   "https://www.hamilton.edu/academics/engineering",
+   "https://nominatim.openstreetmap.org/search?q=Hamilton+College+Clinton+New+York&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Hamilton",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Hamilton"
+  ],
+  "uncertain": [
+   "meetsNeed: aid FAQ says Hamilton meets 100% of demonstrated need for every admitted student including internationals, while staying need-aware for them; internationals entering fall 2027+ get 'aspects' of the new Affordability Pledge (details not stated)",
+   "notify: Hamilton states 'by December 19' and 'by February 15', so notifyDate left null",
+   "stats.intl: CDS C1 residency 'International' column (by address at application)",
+   "aidDeadlines: one set of deadlines for all applicants; no separate international dates",
+   "commonApp: Hamilton lists the Common Application among accepted platforms",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ },
+ {
+  "id": "davidson",
+  "name": "Davidson",
+  "full": "Davidson College",
+  "public": false,
+  "commonApp": true,
+  "city": "Davidson",
+  "state": "NC",
+  "lat": 35.4998,
+  "lon": -80.844,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "December 15",
+    "notifyDate": "2026-12-15"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-04",
+    "notify": "January 30",
+    "notifyDate": "2027-01-30"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-11",
+    "notify": "April 1",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: you confirm you are not applying ED anywhere else, and if admitted you enroll and withdraw all other applications. ED-denied applicants cannot apply RD the same year; Davidson does not address EA elsewhere.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "No general merit scholarships; international first-year applicants are eligible for Davidson's named scholarships (some need nomination or a separate application). The Alvarez Scholars Program reviews all international aid applicants automatically.",
+  "aidForms": [
+   "Financial Verification Form (applicant portal; required of all internationals, aid or not)",
+   "CSS Profile if the family can contribute more than $5,000 a year ($25, no fee waiver); otherwise an alternative form in the admission portal",
+   "Signed tax returns via IDOC (per the admission and aid timeline)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-04",
+   "rd": "2027-01-11"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional since 2020; SAT/ACT scores may be self-reported or official; writing sections not considered. About half of admitted students submit.",
+  "english": "TOEFL, IELTS or Duolingo required (SAT/ACT do not count). Minimums: DET 130, IELTS 7, TOEFL 100 (0-120) / 5.0 (1-6). Waived for citizens of countries where English is official, IB English A students, and four years of US high school; others can email for a waiver.",
+  "cogsci": "No cognitive science program; Psychology (B.S.) is a major and Neuroscience is an interdisciplinary minor (the Neuroscience major is not accepting applications).",
+  "interview": "Davidson does not offer interviews. An InitialView or Vericant interview is optional but strongly recommended for internationals (no fee waivers).",
+  "url": "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.davidson.edu/media/9718/download",
+   "applied": 8933,
+   "admitted": 1127,
+   "admitRate": 12.6,
+   "ed": {
+    "applied": 1232,
+    "admitted": 358,
+    "rate": 29.1
+   },
+   "ea": null,
+   "intl": {
+    "applied": 3574,
+    "admitted": 85,
+    "rate": 2.4
+   },
+   "satSubmitPct": 25.4,
+   "satEBRW": [
+    710,
+    740,
+    755
+   ],
+   "satMath": [
+    695,
+    720,
+    760
+   ],
+   "firstYearTotal": 531,
+   "intlFirstYear": 52,
+   "intlAidCount": 201,
+   "intlAidAvg": 60298,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73090,
+    "fees": 900,
+    "housing": 18780,
+    "direct": 92770,
+    "total": 95995,
+    "source": "https://www.davidson.edu/admission-and-financial-aid/cost-attendance",
+    "note": "'First-Year International Student' budget: fees = required fees $650 + orientation $250; housing $9,220 + food $9,560; total adds books $825, transportation $1,000 and personal $1,400. Excludes health insurance ($2,800 if not waived)."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Not stated; scores can be self-reported in the application, emailed, sent by the testing agency (SAT code 5150) or by the counselor.",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Davidson superscores SAT and ACT. Latest accepted test dates not published (CDS lists a Jan 10 test-score deadline for the previous cycle)."
+  },
+  "req": {
+   "application": "Common App, Coalition or QuestBridge",
+   "fee": 0,
+   "feeWaiver": "No fee for non-US citizens: Common App/Coalition waive it automatically when citizenship is selected (CDS lists $50 for others).",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": "1 peer recommendation (online form, from someone of similar age)",
+    "note": "Two teachers of different academic subjects, at least one from a core subject."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "No Davidson interviews; optional InitialView or Vericant (strongly recommended for internationals).",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": 300,
+     "chars": null,
+     "choose": null,
+     "summary": "In 250-300 words, explain as specifically as possible what interests you most about Davidson."
+    },
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 300,
+     "chars": null,
+     "choose": null,
+     "summary": "In 250-300 words, describe a topic, activity or idea that excites you and why."
+    }
+   ],
+   "supplementsUrl": "https://www.davidson.edu/admission-and-financial-aid/apply/first-year-applicants",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": "https://www.davidson.edu/admission-and-financial-aid/cost-attendance/estimate-your-costs",
+   "netPriceIntl": null,
+   "appFormat": "Common App/Coalition/QuestBridge with personal statement, two Davidson questions (250-300 words each), two teacher recommendations, a peer recommendation, Secondary School Report and Mid-Year School Report; test-optional.",
+   "sources": [
+    "https://www.davidson.edu/admission-and-financial-aid/apply/first-year-applicants",
+    "https://www.davidson.edu/admission-and-financial-aid/apply/early-decision",
+    "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs"
+   ],
+   "uncertain": [
+    "supplements.required and peer/mid-year status: the page lists them as application components without the words required/optional",
+    "cssCode: Davidson's College Board code 5150 is given for SAT/AP scores; no page opened states the CSS Profile code",
+    "netPriceIntl: page does not say whether the estimator works for internationals"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.S.)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Davidson's degree rules as a B.S. major."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "3-2 / 4-2 dual-degree engineering with Columbia or WashU",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No engineering major; students major in physics, math, CS, chemistry or biology first. WashU admission is guaranteed if GPA and prerequisites are met; Columbia is competitive."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (B.S.)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Davidson's degree rules as a B.S. major."
+   },
+   "neuro": {
+    "offered": "minor",
+    "name": "Neuroscience (interdisciplinary minor)",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "The Center for Interdisciplinary Studies is not accepting applications for the Neuroscience major; the minor (6+ courses) needs a written proposal by the end of junior year."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No cognitive science program found; student-designed majors are possible through the Center for Interdisciplinary Studies."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (B.S.)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Davidson's degree rules as a B.S. major."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (A.B.)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed in Davidson's degree rules as an A.B. major."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Davidson",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Davidson",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://www.davidson.edu/media/9718/download",
+   "https://www.davidson.edu/admission-and-financial-aid",
+   "https://www.davidson.edu/admission-and-financial-aid/apply/first-year-applicants",
+   "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants",
+   "https://www.davidson.edu/admission-and-financial-aid/apply/early-decision",
+   "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+   "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/testing-policy",
+   "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs",
+   "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+   "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/financial-aid-forms",
+   "https://www.davidson.edu/admission-and-financial-aid/financial-aid/financial-aid-forms",
+   "https://www.davidson.edu/admission-and-financial-aid/cost-attendance",
+   "https://www.davidson.edu/academic-departments/engineering/engineering-faqs",
+   "https://www.davidson.edu/academic-departments/neuroscience/minor",
+   "https://www.davidson.edu/academic-departments/interdisciplinary-studies/majors",
+   "https://nominatim.openstreetmap.org/search?q=E.+H.+Little+Library+Davidson&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Davidson",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Davidson"
+  ],
+  "uncertain": [
+   "stats.intl: CDS C1 residency 'international' row",
+   "aidDeadlines: Davidson says internationals file aid documents by their admission round's deadline; dates are the 2026-27 application deadlines",
+   "majors.cs/bio/psych/econ: degree-type rules seen via a search summary of Davidson's 2026-27 academic regulations; catalog.davidson.edu did not resolve",
+   "lat/lon: E.H. Little Library on the main campus (OSM's campus polygon centroid lies about 1 km east)",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ },
+ {
+  "id": "vassar",
+  "name": "Vassar",
+  "full": "Vassar College",
+  "public": false,
+  "commonApp": true,
+  "city": "Poughkeepsie",
+  "state": "NY",
+  "lat": 41.6855,
+  "lon": -73.8935,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-01",
+    "notify": "early February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-01",
+    "notify": "late March or early April",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding. You may apply to other colleges but may have only one ED application pending; if admitted you withdraw the others and apply nowhere new (aid applicants may wait for Vassar's aid offer).",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 2956); no fee waivers and the paper ISFAA is not accepted",
+   "Via IDOC: parent tax returns (translated), employer earnings statement, Business/Farm Supplement if applicable, Certification of Finances"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-01",
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT not required; declare your choice in the applicant portal by Nov 22 (ED I) or Jan 8 (ED II/RD). Self-reported scores accepted and superscored.",
+  "english": "TOEFL (iBT, PBT or Home Edition, not Essentials), IELTS Academic or Duolingo required unless English was the main language of instruction for the last three years of secondary school. No minimum scores published; no fee waivers for these tests.",
+  "cogsci": "Cognitive Science is a full interdisciplinary major, alongside Neuroscience and Behavior and Psychological Science majors.",
+  "interview": "Alumni/student interviews are for domestic applicants only and are not evaluative. Applicants living overseas cannot request one; Vassar accepts InitialView and Vericant and recommends an interview for TOEFL/IELTS applicants.",
+  "url": "https://www.vassar.edu/admission/apply/international/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+   "applied": 11118,
+   "admitted": 2327,
+   "admitRate": 20.9,
+   "ed": {
+    "applied": 1046,
+    "admitted": 402,
+    "rate": 38.4
+   },
+   "ea": null,
+   "intl": {
+    "applied": 3705,
+    "admitted": 185,
+    "rate": 5.0
+   },
+   "satSubmitPct": 32,
+   "satEBRW": [
+    730,
+    750,
+    770
+   ],
+   "satMath": [
+    710,
+    740,
+    770
+   ],
+   "firstYearTotal": 697,
+   "intlFirstYear": 48,
+   "intlAidCount": 57,
+   "intlAidAvg": 88709,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 76140,
+    "fees": 1020,
+    "housing": 19800,
+    "direct": 96960,
+    "total": 99210,
+    "source": "https://www.vassar.edu/admission/financial-aid/tuition/",
+    "note": "Room and board shown combined ($14,240 housing + $5,560 board in CDS G1). Total adds one $2,250 estimate for books, supplies, personal and travel (sum by us; page shows no total); health insurance not priced."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Applicants choose whether to include testing via the portal's test-optional form; if included, Vassar uses the highest section scores.",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "Latest acceptable test dates: November for ED I, December for ED II and RD. Self-reporters who enroll must send official scores in spring."
+  },
+  "req": {
+   "application": "Common App, Coalition (Scoir) or QuestBridge",
+   "fee": 65,
+   "feeWaiver": "$65 or a waiver requested on the Common App or Coalition; automatic for QuestBridge Finalists and US veterans. No waivers for English tests or the CSS Profile.",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "The first-year checklist lists 'A Teacher Evaluation'."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Domestic-only alumni/student interviews (request by Nov 15 ED I, Jan 1 ED II/RD); overseas applicants use InitialView or Vericant.",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional 'Your Space' upload for writing, art, photos or video links that show something not covered elsewhere."
+    }
+   ],
+   "supplementsUrl": "https://www.vassar.edu/admission/apply/requirements/",
+   "portfolio": "Optional music, art or dance portfolios for well-developed talent, reviewed by faculty.",
+   "cssCode": "2956",
+   "netPriceUrl": "https://npc.collegeboard.org/app/vassar",
+   "netPriceIntl": null,
+   "appFormat": "Common App/Coalition/QuestBridge with School Report and counselor recommendation, teacher evaluation, mid-year grades (ED applicants also a fall progress report), ED agreement for ED; test-optional; optional Your Space and arts portfolios.",
+   "sources": [
+    "https://www.vassar.edu/admission/apply/requirements/",
+    "https://www.vassar.edu/admission/apply/how-to-apply/",
+    "https://www.vassar.edu/admission/apply/requirements/interviews/",
+    "https://apply.vassar.edu/apply/earlydecisionagreement.pdf"
+   ],
+   "uncertain": [
+    "supplements: Vassar's own pages do not print the required Vassar essay prompt(s) for 2026-27; third-party sites describe one ~300-word essay chosen from two prompts, not verified, so not listed",
+    "teacherRecs.required: checklist says 'A Teacher Evaluation'; count not stated explicitly"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among Vassar's majors."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "Dartmouth BA/BE dual degree (Thayer School of Engineering)",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No engineering major. Usual path: junior year at Dartmouth, senior year at Vassar, fifth year at Dartmouth; prerequisites required and admission is limited."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among Vassar's majors."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience and Behavior",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Interdisciplinary biology/psychology major."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Interdisciplinary major (philosophy, CS, psychology, neuroscience, linguistics and more) with a senior thesis."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among Vassar's majors."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed among Vassar's majors."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Vassar",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Vassar",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+   "https://www.vassar.edu/admission",
+   "https://www.vassar.edu/admission/apply/requirements/",
+   "https://www.vassar.edu/admission/apply/how-to-apply/",
+   "https://www.vassar.edu/admission/apply/international/",
+   "https://www.vassar.edu/admission/apply/requirements/interviews/",
+   "https://www.vassar.edu/admission/apply/financial-aid/",
+   "https://www.vassar.edu/admission/financial-aid/tuition/",
+   "https://www.vassar.edu/admission/explore/academics/",
+   "https://offices.vassar.edu/student-financial-services/financial-aid/",
+   "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf",
+   "https://apply.vassar.edu/apply/earlydecisionagreement.pdf",
+   "https://nominatim.openstreetmap.org/search?q=Vassar+College&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Vassar",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Vassar"
+  ],
+  "uncertain": [
+   "plans.deadline: Vassar's requirements page gives Nov 15 / Jan 1 / Jan 1 without a year; read as the current 2026-27 cycle",
+   "plans.notify: not on current admissions pages; from CDS 2025-26 (Dec 15, Feb 1, Apr 1 for the Fall 2025 cycle) and a search summary of the Vassar catalogue (catalogue.vassar.edu returned 403)",
+   "aidDeadlines: Student Financial Services lists Nov 15 / Jan 1 / Feb 1 without a year; the international guide opened is for 2026-27 entry",
+   "stats.intlFirstYear: CDS B2 nonresident first-years (48); the C1 residency 'international' enrolled count is 63",
+   "stats.firstYearTotal: CDS C1 enrolled (697); B2 first-year total is 694",
+   "meetsNeed: international page says Vassar meets full demonstrated need of admitted students who apply for aid at admission",
+   "coa.total: sum of listed items",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ },
+ {
+  "id": "haverford",
+  "name": "Haverford",
+  "full": "Haverford College",
+  "public": false,
+  "commonApp": null,
+  "city": "Haverford",
+  "state": "PA",
+  "lat": 40.0072,
+  "lon": -75.3069,
+  "plans": [],
+  "earlyRule": null,
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": null,
+  "meetsNeed": null,
+  "meritIntl": null,
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": null,
+  "testingNote": null,
+  "english": null,
+  "cogsci": null,
+  "interview": null,
+  "url": "https://www.haverford.edu/admission",
+  "stats": {
+   "cdsYear": null,
+   "source": null,
+   "applied": null,
+   "admitted": null,
+   "admitRate": null,
+   "ed": null,
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": null,
+   "satEBRW": null,
+   "satMath": null,
+   "firstYearTotal": null,
+   "intlFirstYear": null,
+   "intlAidCount": null,
+   "intlAidAvg": null,
+   "coa": {
+    "year": null,
+    "tuition": null,
+    "fees": null,
+    "housing": null,
+    "direct": null,
+    "total": null,
+    "source": null,
+    "note": null
+   }
+  },
+  "policy": {
+   "superscore": null,
+   "selfReport": null,
+   "scoreChoice": null,
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Not verified: Haverford pages blocked automated access."
+  },
+  "req": {
+   "application": null,
+   "fee": null,
+   "feeWaiver": null,
+   "teacherRecs": {
+    "required": null,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": null
+   },
+   "counselorRec": null,
+   "midYearReport": null,
+   "interview": null,
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": null,
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [],
+   "uncertain": [
+    "req: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "eng": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "bio": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "neuro": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "cogsci": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "psych": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   },
+   "econ": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not verified: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Haverford",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Haverford",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://nominatim.openstreetmap.org/search?q=Haverford+College&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Haverford",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Haverford"
+  ],
+  "uncertain": [
+   "all admissions, aid, testing, cost, CDS, requirement and major fields: www.haverford.edu returns a Cloudflare bot check (HTTP 403) to automated requests and catalog.haverford.edu refused connections; not bypassed, so no Haverford page could be opened; set to null rather than filled from memory",
+   "commonApp: not confirmed on an opened Haverford page",
+   "url: official admissions URL, not openable by automated tools (403)",
+   "city/lat/lon: OpenStreetMap Nominatim point (Haverford Township, PA)"
+  ]
+ },
+ {
+  "id": "cmc",
+  "name": "Claremont McKenna",
+  "full": "Claremont McKenna College",
+  "public": false,
+  "commonApp": true,
+  "city": "Claremont",
+  "state": "CA",
+  "lat": 34.1,
+  "lon": -117.7062,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "by December 15",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-10",
+    "notify": "by February 15",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-10",
+    "notify": "by April 1",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding (applicant, parent and counselor sign the agreement): if admitted you enroll, withdraw all other applications and start no new ones. CMC's pages do not address EA elsewhere.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "Merit scholarships are open to all first-year applicants, chosen during admission review with no separate form: McKenna Achievement Award ($15,000 a year) and Seaver Leadership Scholarship (full tuition). Apply by Dec 1 for priority.",
+  "aidForms": [
+   "CMC Financial Aid Application for International Students (applicant portal, after applying)",
+   "International Student Certification of Finances (listed in CDS H7)",
+   "CMC does not accept the CSS Profile or ISFAA from international applicants"
+  ],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for the fall 2027 entry cycle; CMC returns to test-required for the fall 2028 cycle (high-school class of 2028). Official or self-reported scores; you may change your choice once within 7 days of submitting.",
+  "english": "Required if English is not your first language and you have had under 3 years of English-medium schooling. Recommended minimums: TOEFL iBT 100 (before Jan 21, 2026) or 5.5 after, IELTS 7.5, Cambridge C1/C2 190, Duolingo 130 (official). TOEFL Essentials not accepted; waiver form in the portal.",
+  "cogsci": "No cognitive science major listed; options are the Psychological Science major and the Integrated Sciences major's Brain, Learning, and Decision Sciences track (Kravis Department of Integrated Sciences).",
+  "interview": "Evaluative and highly recommended (virtual or on campus, May to mid-December; ED I by mid-November). Internationals should use InitialView (preferred) or Vericant and may have additional interview requirements.",
+  "url": "https://www.cmc.edu/admission/international",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.cmc.edu/sites/default/files/CDS_2025-26_Annotated(Updated20260605).pdf",
+   "applied": 6939,
+   "admitted": 655,
+   "admitRate": 9.4,
+   "ed": {
+    "applied": 978,
+    "admitted": 216,
+    "rate": 22.1
+   },
+   "ea": null,
+   "intl": {
+    "applied": 2344,
+    "admitted": 115,
+    "rate": 4.9
+   },
+   "satSubmitPct": 34,
+   "satEBRW": [
+    730,
+    740,
+    760
+   ],
+   "satMath": [
+    740,
+    770,
+    790
+   ],
+   "firstYearTotal": 335,
+   "intlFirstYear": 43,
+   "intlAidCount": 50,
+   "intlAidAvg": 72273,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 75300,
+    "fees": 420,
+    "housing": 23270,
+    "direct": 98990,
+    "total": 101990,
+    "source": "https://www.cmc.edu/financial-aid/college-costs-and-payments",
+    "note": "Housing $12,490 + food $10,780; fee = ASCMC student activity fee. Total adds $3,000 for books, transportation and miscellaneous. Excludes the one-time $500 orientation fee and health insurance ($3,312 unless waived)."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Self-report all subsections from each test date; CMC superscores within the SAT or within the ACT but not across the two.",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Latest accepted test dates not published. Enrolling students who submitted scores must send official reports before classes start."
+  },
+  "req": {
+   "application": "Common App or Coalition (QuestBridge also accepted)",
+   "fee": 70,
+   "feeWaiver": "$70 or a waiver through the Common App or Coalition; CMC has limited fee waivers.",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "One teacher recommendation from a core academic area (English, math, foreign language, science or social science)."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Evaluative, highly recommended; interviews run May to mid-December (ED I by mid-November); internationals use InitialView (preferred) or Vericant.",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "With CMC's mission of preparing responsible leaders in mind, explain why you want to attend."
+    },
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Tied to CMC's Open Academy, describe a conversation that changed your (or someone else's) view or behavior, what caused it, and how it shapes how you engage with others."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional two-minute video emailed after applying, on one of four prompts (leadership, a policy issue, an Athenaeum speaker, a collaboration challenge)."
+    }
+   ],
+   "supplementsUrl": "https://www.cmc.edu/admission/first-year-application-instructions",
+   "portfolio": null,
+   "cssCode": "4054",
+   "netPriceUrl": "https://npc.collegeboard.org/app/claremontmckenna",
+   "netPriceIntl": null,
+   "appFormat": "Common App/Coalition with two required CMC essays, school report and counselor recommendation, one teacher recommendation, mid-year transcript; test-optional for fall 2027; interview strongly encouraged; optional video.",
+   "sources": [
+    "https://www.cmc.edu/admission/first-year-application-instructions",
+    "https://www.cmc.edu/admission/first-year-application-instructions/test-optional-policy-faq",
+    "https://www.cmc.edu/financial-aid/applications-and-deadlines-prospective-and-new-students"
+   ],
+   "uncertain": [
+    "supplements: CMC's page gives no word limits",
+    "cssCode: 4054 is for domestic applicants; internationals do not file the CSS Profile",
+    "netPriceIntl: not stated"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "track",
+    "name": "Computer Science sequence (major possible through Harvey Mudd College)",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No CMC computer science major; CMC offers a CS sequence, and students may complete a CS major through Harvey Mudd College with the sponsoring department's approval."
+   },
+   "eng": {
+    "offered": "track",
+    "name": "3+2 Dual Degree in engineering (Economics or Integrated Sciences pathway)",
+    "college": null,
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Three years at CMC, two at a partner engineering school: BA from CMC plus BS in engineering."
+   },
+   "bio": {
+    "offered": "track",
+    "name": "Integrated Sciences major (KDIS) tracks such as Genomics and Systems Biology, and Health",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No standalone biology major listed at CMC; biology is studied through Integrated Sciences tracks in the Kravis Department of Integrated Sciences."
+   },
+   "neuro": {
+    "offered": "track",
+    "name": "Integrated Sciences: Brain, Learning, and Decision Sciences track",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Offered within the Integrated Sciences major (KDIS)."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not listed among CMC majors; the nearest options are the KDIS Brain, Learning, and Decision Sciences track and Psychological Science."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological Science",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "CMC Psychological Science department."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (also Economics-Accounting)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Robert Day School of Economics and Finance."
+   }
+  },
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Claremont",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Claremont",
+   "note": "Name search of the QS 2027 and THE 2027 tables on the xuanxiao.org mirror returned no match (a control search for Princeton returned it), so treated as not ranked."
+  },
+  "sources": [
+   "https://www.cmc.edu/sites/default/files/CDS_2025-26_Annotated(Updated20260605).pdf",
+   "https://www.cmc.edu/admission",
+   "https://www.cmc.edu/admission/first-year-application-instructions",
+   "https://www.cmc.edu/admission/first-year-application-instructions/test-optional-policy-faq",
+   "https://www.cmc.edu/admission/international",
+   "https://www.cmc.edu/admission/scholarships",
+   "https://www.cmc.edu/financial-aid/applications-and-deadlines",
+   "https://www.cmc.edu/financial-aid/applications-and-deadlines-prospective-and-new-students",
+   "https://www.cmc.edu/financial-aid/college-costs-and-payments",
+   "https://www.cmc.edu/financial-aid/frequently-asked-questions",
+   "https://www.cmc.edu/academics",
+   "https://www.cmc.edu/academic/departments-majors-programs",
+   "https://nominatim.openstreetmap.org/search?q=Claremont+McKenna+College&format=json&limit=3",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Claremont",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Claremont"
+  ],
+  "uncertain": [
+   "plans.deadline: first-year page lists Nov 1 / Jan 10 / Jan 10 without a year; the aid page labels ED rounds for Fall 2027 entry",
+   "meetsNeed: CMC says it is 'committed to meeting demonstrated need as determined at the time of admission' for admitted internationals; no 100% figure and awards are fixed for four years",
+   "aidDeadlines: no international aid deadline listed (domestic CSS/FAFSA: Nov 8 ED I, Jan 17 ED II/RD); the international RD row on the aid page is mislabelled 2026-2027",
+   "aidForms: CDS H7 also ticks CSS Profile, but the admissions and aid pages say CMC does not accept the CSS Profile from internationals",
+   "stats.intl: CDS C1 residency 'International' column (by address); intlFirstYear is CDS B2 nonresident first-years (43) while C1 international enrolled is 57",
+   "rank: searched 'Claremont' (only Clermont Auvergne matched in THE, nothing in QS)",
+   "majors.restricted: 'open' means no cap or separate application was found on the pages checked; not explicitly confirmed by the college"
+  ]
+ }
+]

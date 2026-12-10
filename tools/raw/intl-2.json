@@ -1,0 +1,152 @@
+{
+ "new": [
+  {
+   "id": "waterloo",
+   "name": "University of Waterloo",
+   "country": "Canada",
+   "city": "Waterloo, Ontario",
+   "cycle": "fall 2027 entry values (fall 2028 not yet published)",
+   "appOpen": "mid-September 2026 (OUAC)",
+   "deadline": "2027-02-01",
+   "deadlineNote": "most programs; documents incl. Admission Information Form (AIF) by 2027-02-15. Engineering (except Architecture): apply by 2027-01-15, documents incl. AIF by 2027-02-01. Earlier: Optometry 2026-11-12, Pharmacy 2027-01-06. International applicants share these deadlines; remaining offers go out by mid-May 2027",
+   "programs": "100+ English-taught programs, many with co-op. Psychology: yes (BA and BSc). Computer Science: yes (Faculty of Mathematics). Economics: yes. Engineering: yes, 14 programs incl. Software, Computer, Electrical, Mechanical, Mechatronics, Systems Design, Biomedical, Civil, Chemical",
+   "apAccepted": "Yes. US-system applicants need a diploma from a school with recognized US regional accreditation and prerequisites at AP or Grade 12 level; SAT/ACT not required (stated on CS and Engineering pages). CS: AP Calculus exam 4+, Pre-Calculus, Grade 12 English, 90% overall average, AIF. Engineering (e.g. Mechanical): AP Calculus and AP Physics (or equivalent), Pre-Calculus, Chemistry, Grade 12 English, 88% across six required courses, AP scores encouraged, AIF plus online interview. Honours Arts (Economics, Psychology BA): Grade 12 English 75%, average in the low 80s",
+   "english": "Required unless the last four years of full-time study were in an English-language school system (proved by transcript or principal letter). TOEFL iBT 90 (W 25, S 25) for tests before 2026-01-21, or 4.5 (W 5, S 5) on the new scale; IELTS Academic 6.5 (W 6.5, S 6.5, R 6.0, L 6.0); Duolingo 120 (Literacy and Production 125); PTE 63; tests before 2025-05-01 not accepted",
+   "cost": "International estimates for two terms (tuition plus incidental fees, students starting Sept 2026): CA$73,000 Computer Science, CA$75,000 Engineering incl. Software Engineering, CA$58,000 Arts, CA$54,000 Science; co-op fee CA$836 per term",
+   "scholarship": "Automatic, by admission average (no citizenship limit stated): President's Scholarship of Distinction (95%+) CA$2,000 plus optional CA$1,500 International Experience and/or Research Award; President's Scholarship (90-94.9%) CA$2,000; Merit Scholarship (85-89.9%) CA$1,000. International-only: new CA$10,000 international student scholarships for most programs (application); Faculty of Science International Student Scholarships, up to 15 awards of CA$25,000-80,000. Faculty awards, e.g. Mathematics National and Global Scholarships CA$10,000-40,000",
+   "notes": "No SAT is needed, but CS and Engineering hinge on AP Calculus (and AP Physics for Engineering) and on the AIF, so plan those AP exams before senior year.",
+   "url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+   "sources": [
+    "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+    "https://uwaterloo.ca/future-students/applicants/important-dates",
+    "https://uwaterloo.ca/future-students/programs",
+    "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/high-school/international-system/american-system",
+    "https://uwaterloo.ca/future-students/admissions/admission-requirements/mechanical-eng/high-school/international-system/american-system",
+    "https://uwaterloo.ca/future-students/admissions/admission-requirements/honours-arts/high-school/international-system/american-system",
+    "https://uwaterloo.ca/future-students/admissions/english-language-requirements",
+    "https://uwaterloo.ca/future-students/financing/tuition",
+    "https://uwaterloo.ca/future-students/financing/scholarships"
+   ],
+   "uncertain": [
+    "appOpen: 'mid-September' comes from Waterloo's important-dates page; the OUAC site refused automated access, so the exact date was not read",
+    "cost: figures are 2026-27 estimates; 2027-28 international fees not published on the page read",
+    "apAccepted: Economics and Psychology rules taken from the Honours Arts page, which does not name those majors; Psychology BSc (Science) requirements not read",
+    "scholarship: number of CA$10,000 international scholarships not stated; the page does not say every faculty award is open to international students"
+   ]
+  },
+  {
+   "id": "waseda",
+   "name": "Waseda University (English-based undergraduate programs)",
+   "country": "Japan",
+   "city": "Tokyo",
+   "cycle": "September 2027 entry values (2028 not yet published)",
+   "appOpen": "2027-01-07",
+   "deadline": "2027-01-28",
+   "deadlineNote": "single online window for all English-based programs (10:00 Jan 7 to 17:00 Jan 28, JST); September entry only. SILS also has an early round closing 2027-01-12 (early decision 2027-03-09, regular results 2027-04-13)",
+   "programs": "Six schools teach full degrees in English: Political Science and Economics (Political Science, Economics, Global Political Economy), Social Sciences (TAISI), International Liberal Studies (SILS, 150 places), Culture, Media and Society (JCulP), Fundamental Science and Engineering (Mathematical Sciences; Computer Science and Communications Engineering), Creative Science and Engineering (Mechanical Engineering; Civil and Environmental Engineering). Psychology: no English-based degree. Computer science: yes. Economics: yes. Engineering: yes",
+   "apAccepted": "SAT, ACT, IB, A-level and national exams (incl. Korean CSAT) accepted; no minimum scores and no superscoring. PSE: SAT or ACT, results must include math, AP counts only as part of the transcript. Science and Engineering: scores in math, physics and chemistry expected (ACT with Science strongly recommended). SILS: no minimum test score; SAT/ACT taken in one sitting",
+   "english": "No minimum scores. PSE accepts TOEFL iBT or IELTS Academic, with an exemption for native English speakers or English-medium study; SILS and the science/engineering schools set no minimum",
+   "cost": "AY2027 annual cost (first-year JPY 200,000 registration fee plus tuition, spread evenly over 4 years): JPY 1,281,000 PSE, JPY 1,251,000 Social Sciences, JPY 1,690,000 SILS, JPY 1,291,000 Culture, Media and Society, JPY 1,784,000 Science and Engineering plus lab fee about JPY 72,000-104,000 (AY2026 figure)",
+   "scholarship": "All Waseda scholarships are partial grants. Merit-based pre-enrollment scholarships go to some admitted applicants with no separate application; need- and/or merit-based scholarships open after enrollment (about one in four international students receive one). SILS does not accept MEXT scholarship students; MEXT and JASSO full coverage are for graduate study only",
+   "notes": "One January window covers every English-based program, and no test minimums are set, but science and engineering applicants should show math, physics and chemistry scores.",
+   "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+   "sources": [
+    "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+    "https://www.waseda.jp/fire/sils/en/applicants/admission/",
+    "https://www.waseda.jp/fire/sils/en/applicants/faq/",
+    "https://www.waseda.jp/fpse/pse/en/applicants/admission-faq/",
+    "https://www.waseda.jp/fsci/en/admissions_us/admissions_us/",
+    "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/Waseda_EDP_Tuition_AY2027.pdf",
+    "https://www.waseda.jp/inst/cie/en/life/aid"
+   ],
+   "uncertain": [
+    "apAccepted: whether a test score is mandatory for every school, and score-validity rules, are in PDF guides (List of Application Documents by Education System, school guides) that refused automated access; summary built from FAQ pages",
+    "english: exemption criteria for SILS, Social Sciences and CMS not read",
+    "cost: AY2027 lab, library and association fees undecided; Waseda lists AY2026 amounts for reference",
+    "scholarship: amounts and number of pre-enrollment scholarships not stated",
+    "deadline: Social Sciences (TAISI) may run separate rounds; not verified on an HTML page"
+   ]
+  },
+  {
+   "id": "keio",
+   "name": "Keio University (PEARL and GIGA English-taught programs)",
+   "country": "Japan",
+   "city": "Tokyo / Fujisawa (GIGA at Shonan Fujisawa Campus)",
+   "cycle": "September 2027 entry values (2028 not yet published)",
+   "appOpen": "2026-10-21",
+   "deadline": "2026-12-02",
+   "deadlineNote": "PEARL Round I (15:00 JST, results 2027-01-25); Round II 2026-12-04 to 2027-01-27 (results 2027-03-04); Round III 2027-02-24 to 2027-04-07 (results 2027-05-24). GIGA Winter AO: 2026-12-08 to 2027-01-22 (results 2027-03-12). Application fee JPY 35,000 each",
+   "programs": "Two 4-year degrees taught in English: PEARL (Faculty of Economics, BA in Economics, about 100 places over three rounds, documents only) and GIGA (BA in Policy Management or BA in Environment and Information Studies at SFC, about 50 places, 25 per faculty, documents only). Psychology: no. Computer science: no dedicated CS degree; GIGA's Environment and Information Studies side works through technology and design. Economics: yes (PEARL). Engineering: no",
+   "apAccepted": "PEARL: SAT (or IB) required; ACT no longer accepted from September 2027 entry; no cut-off, no superscore, scores from 2023-10-01 or later; nothing else substitutes. GIGA: for a 12-year school abroad taught in English, SAT/ACT/IB scores are strongly encouraged but not required; tests within two years of the deadline. AP not listed as a qualifying test for either",
+   "english": "PEARL: TOEFL iBT and/or IELTS Academic required from every applicant, including native speakers; no cut-off; old and new TOEFL scales accepted; Home Edition and IELTS Online not accepted. GIGA: not required if the last years of secondary school were taught in English or English is the first language; otherwise TOEFL or IELTS (Duolingo only if certified by the high school)",
+   "cost": "AY2027 fees: Faculty of Economics (PEARL) JPY 1,558,350 first year incl. JPY 200,000 admission fee, then JPY 1,358,250 per year; Policy Management / Environment and Information Studies (GIGA) JPY 1,841,350 first year, then JPY 1,641,250 per year; fees rise yearly on a sliding scale",
+   "scholarship": "GIGA, September entrants who are foreign nationals, applied for with the GIGA application: MEXT (Japanese Government) 6 places, JPY 1,404,000 per year plus travel and all fees, up to 4 years, min GPA 2.30/3.00; Mentor Mitakai (1) and Yoshiaki Ishii (2) cover academic and admission fees; Masatada Kobayashi (1) covers year-1 fees then JPY 1,000,000 per year; one award per person. PEARL: MEXT not available; general Keio options include JASSO Honors Scholarship (JPY 48,000 per month, one year), Keio University Scholarship and the Design the Future Award",
+   "notes": "PEARL now takes only the SAT or IB (ACT dropped), so sit the SAT in time for Round I or II; GIGA is the only Keio route that offers a full scholarship at the time of applying.",
+   "url": "https://www.keio.ac.jp/en/admissions/faculty/examinations/pearl/",
+   "sources": [
+    "https://www.keio.ac.jp/en/admissions/faculty/examinations/pearl/",
+    "https://www.keio.ac.jp/fixed-files/PEARL_ApplicationGuidebook_2027.pdf",
+    "https://www.keio.ac.jp/en/admissions/faculty/faq/pearl/",
+    "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/",
+    "https://www.keio.ac.jp/files/a4a9f182205773d65b21fc9a316f71e05740cfc37eeda152fe5d0e00c40e4b81",
+    "https://www.keio.ac.jp/en/sfc-pem/admission/financial-aid/undergrad/",
+    "https://www.keio.ac.jp/files/205040b020633e222afad11fab1e0b3800a16113863f41a4a6b1886882d5ff5b",
+    "https://www.keio.ac.jp/en/admissions/scholarship/"
+   ],
+   "uncertain": [
+    "programs: GIGA course list (e.g. how much computer science is taught in English) not read from a curriculum page",
+    "cost: the AY2027 table is per faculty and has no separate line for September (PEARL/GIGA) entrants",
+    "scholarship: Design the Future Award amounts and PEARL eligibility not stated; Mentor Mitakai/Ishii coverage beyond year 1 not clear in the table",
+    "city: PEARL campus not stated on the pages read"
+   ]
+  },
+  {
+   "id": "utokyo-peak",
+   "name": "University of Tokyo, PEAK (closed to new students) / successor UTokyo College of Design",
+   "country": "Japan",
+   "city": "Tokyo",
+   "cycle": "September 2027 entry; PEAK took its last first-year class in fall 2026, so values are for its successor, UTokyo College of Design (2028 not yet published)",
+   "appOpen": "2026-10-15",
+   "deadline": "2026-11-05",
+   "deadlineNote": "UTokyo College of Design window (17:00 JST), Route A and Route B; video task 2026-11-13 to 11-16; Route B first-screening results 2026-12-22, online interviews 2027-01-13 to 01-22; decisions 2027-02-20; term starts 2027-09-01. PEAK itself has no 2027 intake",
+   "programs": "PEAK (Programs in English at Komaba; senior courses Japan in East Asia and Environmental Sciences) stopped recruiting after its fall 2026 intake. Its English-taught successor, UTokyo College of Design (first intake Sept 2027, about 100 places), is a 5-year combined bachelor's and master's program taught fully in English, project-based, with year-2 electives in Environment & Sustainability, Technology Frontiers & AI, Governance & Markets, Healthcare & Well-being, and Culture & Society. Psychology, computer science, economics, engineering: no such major in PEAK or the College of Design",
+   "apAccepted": "College of Design Route B (schools abroad): SAT 1480+ (no superscore) or ACT composite 33+, taken within five years; AP optional but advised; a US diploma alone does not satisfy Route B; 12 years at an officially recognized or accredited school (e.g. WASC, Cognia) completed by 2027-08-31. Route A instead requires Japan's Common Test (January 2027)",
+   "english": "Expected levels, not cut-offs: TOEFL iBT above 80 (tests before 2026-01-21) or above 4 (new scale), IELTS Academic above 6.0, Duolingo above 110, Cambridge above 169, EIKEN above 2,400; tests from 2025-01-01; Route B applicants exempt after English-medium schooling in at least 3 of the final 4 years",
+   "cost": "JPY 642,960 per year tuition plus JPY 282,000 admission fee (fees as of 2026); first-year residence at Mejirodai International Village required (about JPY 82,300 per month)",
+   "scholarship": "UTokyo Design Scholarship (grants; about 20% of students): need-based JPY 2,400,000 per year plus admission-fee amount and one-way travel, up to 5 years, any nationality, applied for together with admission; merit-based JPY 600,000 per year, up to 5 years, year-1 recipients picked from admission results. Need-based recipients cannot also get the fee exemption",
+   "notes": "PEAK is no longer an option; the College of Design is UTokyo's English-taught route, and its applicants cannot apply to other UTokyo April-entry programs in the same cycle.",
+   "url": "https://design.adm.u-tokyo.ac.jp/admissions/application-guidelines-2027/route-b/",
+   "sources": [
+    "https://www.c.u-tokyo.ac.jp/eng_site/info/topnews/20250512_PEAK.pdf",
+    "https://design.adm.u-tokyo.ac.jp/admissions/application-guidelines-2027/route-b/",
+    "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "https://design.adm.u-tokyo.ac.jp/faq",
+    "https://design.adm.u-tokyo.ac.jp/program",
+    "https://design.adm.u-tokyo.ac.jp/admissions/scholarships/"
+   ],
+   "uncertain": [
+    "appOpen/deadline/apAccepted/english/cost/scholarship: values are for UTokyo College of Design, PEAK's successor; PEAK accepts no 2027 entrants",
+    "PEAK closure: peak.c.u-tokyo.ac.jp would not load; closure confirmed from the College of Arts and Sciences notice PDF (May 2025)",
+    "programs: specific computer science, economics, psychology or engineering courses not confirmed beyond the elective domain names; the 2027 overview page still said the plan was under MEXT review",
+    "cost: fees listed as of 2026 and may change for 2027 entrants",
+    "deadline: 2028-entry dates not published"
+   ]
+  }
+ ],
+ "extra": [
+  {"id": "hku", "lat": 22.2829, "lon": 114.1379, "rank": {"qs": "11", "the": "33", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "hkust", "lat": 22.3361, "lon": 114.2657, "rank": {"qs": "33", "the": "58", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "cuhk", "lat": 22.4202, "lon": 114.2079, "rank": {"qs": "18", "the": "42", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "nus", "lat": 1.2962, "lon": 103.7769, "rank": {"qs": "10", "the": "15", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "ntu", "lat": 1.3484, "lon": 103.6829, "rank": {"qs": "12", "the": "28", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "uoft", "lat": 43.6635, "lon": -79.3968, "rank": {"qs": "32", "the": "22", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "ubc", "lat": 49.2647, "lon": -123.2528, "rank": {"qs": "=45", "the": "44", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "mcgill", "lat": 45.5069, "lon": -73.5787, "rank": {"qs": "30", "the": "43", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "yonsei-uic", "lat": 37.5678, "lon": 126.9394, "rank": {"qs": "42", "the": "80", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "kaist", "lat": 36.3703, "lon": 127.3620, "rank": {"qs": "65", "the": "64", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "waterloo", "lat": 43.4702, "lon": -80.5452, "rank": {"qs": "=113", "the": "178", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "waseda", "lat": 35.7092, "lon": 139.7197, "rank": {"qs": "=201", "the": "801-1000", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "keio", "lat": 35.6488, "lon": 139.7428, "rank": {"qs": "=213", "the": "801-1000", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}},
+  {"id": "utokyo-peak", "lat": 35.7117, "lon": 139.7637, "rank": {"qs": "39", "the": "27", "qsSource": "https://www.topuniversities.com/world-university-rankings", "theSource": "https://www.timeshighereducation.com/world-university-rankings/2027/world-ranking"}}
+ ]
+}

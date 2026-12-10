@@ -17,13 +17,26 @@
   const ESSAY_ST = [['', '아직'], ['idea', '주제'], ['draft', '초안'], ['edit', '고치는 중'], ['done', '완성']];
   const SUPP_ST = [['', '아직'], ['draft', '초안'], ['done', '완성']];
 
+  // 커먼앱 2026-27 본 에세이 질문 7개 (2025-26과 같음). 원문은 커먼앱 사이트, 여기는 한국어로 풀어 쓴 것
+  const PROMPTS = [
+    '나를 설명하는 데 빠질 수 없는 배경, 정체성, 관심사, 재능',
+    '어려움, 좌절, 실패를 겪은 일과 그 일이 남긴 것, 배운 것',
+    '어떤 믿음이나 생각에 의문을 품거나 맞섰던 일, 그 계기와 결과',
+    '누군가 해 준 일이 고맙고 뜻밖이었던 경험, 그것이 나를 어떻게 바꿨는지',
+    '나와 남을 새롭게 이해하게 된 일, 성장의 계기가 된 깨달음이나 사건',
+    '시간 가는 줄 모르고 빠져드는 주제나 생각, 더 알고 싶을 때 찾아가는 곳',
+    '자유 주제 (직접 정한 질문, 다른 글에 썼던 글도 가능)',
+  ];
+  const PROMPT_URL = 'https://www.commonapp.org/apply/essay-prompts';
+  const SUBS = ['acts', 'honors', 'essay', 'addl', 'supp', 'docs', 'other'];
+
   const filledAct = a => !!(a.org || a.position || a.desc || a.memo);
   const filledHonor = h => !!(h.title || h.memo);
 
   function suppSchools() {
     const c = E.chosen().filter(s => s.req && s.commonApp !== false);
     if (c.length) return c;
-    return E.live().filter(s => s.req && E.isStar(s) && s.commonApp !== false);
+    return E.myList().filter(s => s.req && s.commonApp !== false);
   }
 
   function suppItems() {
@@ -45,13 +58,15 @@
     const a = st.apply;
     const items = suppItems();
     const doneSupp = items.filter(i => i.status === 'done').length;
-    const other = E.live().filter(s => s.req && s.req.appFormat);
+    const other = E.myList().filter(s => s.req && s.req.appFormat);
+    const dm = docMatrix();
     const rows = [
       ['acts', '활동', `${a.acts.filter(filledAct).length}/10`],
       ['honors', '수상', `${a.honors.filter(filledHonor).length}/5`],
       ['essay', '본 에세이', `${C.words(a.essay.text)}단어`],
       ['addl', '추가 정보', `${C.words(a.addl.text)}단어`],
       ['supp', '보충 에세이', items.length ? `${doneSupp}/${items.length}` : '—'],
+      ['docs', '서류 현황', dm.total ? `${dm.done}/${dm.total}` : '—'],
     ];
     if (other.length) rows.push(['other', '다른 지원서', other.map(s => s.name).join(', ')]);
     return rows.map(([k, l, v]) => `<a class="row${sel === k ? ' on' : ''}" href="#apply/${k}"><span></span><span class="nm">${l}</span><span></span><span></span><span class="dd">${esc(v)}</span></a>`).join('');
@@ -133,7 +148,11 @@
   /* ───── 에세이 ───── */
   function essayHtml() {
     const e = st.apply.essay;
-    return `<h2 class="ph">본 에세이 <span class="fine">250~650단어</span></h2>
+    const pi = e.prompt == null ? null : Number(e.prompt);
+    const prompts = `<div class="prompts">${PROMPTS.map((t, i) => `<button type="button" class="prm${pi === i ? ' on' : ''}" data-prompt="${i}"><b>${i + 1}</b><span>${esc(t)}</span></button>`).join('')}</div>
+      <p class="fine">질문은 ${E.season()}-${String(E.season() + 1).slice(2)} 시즌에도 보통 그대로예요. <a class="lnk" href="${PROMPT_URL}" target="_blank" rel="noopener">커먼앱 원문 ↗</a></p>`;
+    return `<h2 class="ph">본 에세이 <span class="fine">250~650단어, 7개 중 하나</span></h2>
+      <details class="more2"${pi == null || st.open.prompts ? ' open' : ''}><summary>질문 ${pi == null ? '고르기' : `${pi + 1}번: ${esc(PROMPTS[pi])}`}</summary>${prompts}</details>
       <div class="ed flat" data-essay>
         <label class="lbl">주제 메모</label>
         <input type="text" data-f="topic" value="${esc(e.topic)}">
@@ -157,7 +176,7 @@
     const items = suppItems();
     const schools = suppSchools();
     if (!items.length) {
-      return `<h2 class="ph">보충 에세이</h2><p class="empty">${schools.length ? '고른 학교에 확인된 보충 에세이가 없어요' : '학교 탭에서 지원 방식을 고르면 여기에 모여요'}</p>`;
+      return `<h2 class="ph">보충 에세이</h2><p class="empty">${schools.length ? '내 학교에 확인된 보충 에세이가 없어요' : '내 목록에 자세한 정보가 있는 학교를 넣으면 여기에 모여요'}</p>`;
     }
     const long = items.filter(i => (i.x.words || 0) >= 150 || (i.x.chars || 0) >= 1000);
     const short = items.filter(i => !long.includes(i));
@@ -181,7 +200,7 @@
         body += `<div class="sg"><h3><a href="#s/${encodeURIComponent(s.id)}">${esc(s.name)}</a> ${E.pickOf(s) ? chip(E.pickOf(s)) : ''}${s.req.supplementsUrl ? `<a class="lnk fine" href="${esc(s.req.supplementsUrl)}" target="_blank" rel="noopener">원문 ↗</a>` : ''}</h3>${g.length ? `<ul class="supps">${g.map(row).join('')}</ul>` : '<p class="fine">없음 또는 확인 못 함</p>'}</div>`;
       }
     }
-    return `<h2 class="ph">보충 에세이 <span class="fine">${E.chosen().length ? '고른 학교' : '드림 학교'} 기준, 2026-27 질문</span></h2>
+    return `<h2 class="ph">보충 에세이 <span class="fine">${E.chosen().filter(x => x.req).length ? '방식 정한 학교' : '내 목록'} 기준, 2026-27 질문</span></h2>
       <div class="tiles">
         <div class="tile"><div class="tk">긴 글</div><div class="tv">${long.length}편</div><div class="ts">150단어 이상</div></div>
         <div class="tile"><div class="tk">짧은 답</div><div class="tv">${short.length}개</div></div>
@@ -191,8 +210,40 @@
       ${body}`;
   }
 
+  /* ───── 서류 현황: 학교 × 서류 ───── */
+  const DOC_COLS = [['supp', '에세이'], ['rec', '추천서'], ['eng', '영어'], ['test', '점수'], ['aid', '재정'], ['intv', '인터뷰'], ['fee', '원서비']];
+  function docMatrix() {
+    const list = (E.chosen().length ? E.chosen() : E.myList()).filter(s => E.docsFor);
+    let done = 0;
+    let total = 0;
+    const rows = list.map(s => {
+      const have = new Map((E.docsFor ? E.docsFor(s) : []).map(([k, l]) => [k, l]));
+      const cells = DOC_COLS.map(([k]) => {
+        if (!have.has(k)) return { k, na: true };
+        const on = !!(st.todo[s.id] && st.todo[s.id][k]);
+        total++;
+        if (on) done++;
+        return { k, on, title: have.get(k) };
+      });
+      return { s, cells };
+    });
+    return { rows, done, total };
+  }
+  function docsHtml() {
+    const dm = docMatrix();
+    if (!dm.rows.length) return '<h2 class="ph">서류 현황</h2><p class="empty">내 목록에 학교를 넣으면 학교별 서류가 모여요</p>';
+    const head = DOC_COLS.map(([, l]) => `<th>${l}</th>`).join('');
+    const body = dm.rows.map(r => `<tr><td><a href="#s/${encodeURIComponent(r.s.id)}">${esc(r.s.name)}</a>${E.pickOf(r.s) ? ` ${chip(E.pickOf(r.s))}` : ''}</td>${r.cells.map(c => (c.na
+      ? '<td class="na">—</td>'
+      : `<td><button type="button" class="ck${c.on ? ' on' : ''}" data-dtodo="${esc(r.s.id)}|${c.k}" title="${esc(c.title)}" aria-label="${esc(r.s.name)} ${esc(c.title)}">${c.on ? '✓' : ''}</button></td>`)).join('')}</tr>`).join('');
+    const pct = dm.total ? Math.round((dm.done / dm.total) * 100) : 0;
+    return `<h2 class="ph">서류 현황 <span class="fine">${E.chosen().length ? '방식 정한 학교' : '내 목록'} ${dm.rows.length}곳, ${pct}% 끝남</span></h2>
+      <div class="docWrap"><table class="docT"><thead><tr><th>학교</th>${head}</tr></thead><tbody>${body}</tbody></table></div>
+      <p class="fine costNote">— 는 그 학교에서 안 받는 서류예요. 학교 화면의 서류 스위치와 같이 바뀌어요.</p>`;
+  }
+
   function otherHtml() {
-    const list = E.live().filter(s => s.req && s.req.appFormat);
+    const list = E.myList().filter(s => s.req && s.req.appFormat);
     return `<h2 class="ph">다른 지원서</h2>${list.map(s => `<div class="sg"><h3><a href="#s/${encodeURIComponent(s.id)}">${esc(s.name)}</a> <span class="fine">${esc(s.req.application || '')}</span></h3><p class="orig">${esc(s.req.appFormat)}</p></div>`).join('')}`;
   }
 
@@ -227,8 +278,8 @@
 
   E.views.apply = {
     render(r) {
-      const sel = ['acts', 'honors', 'essay', 'addl', 'supp', 'other'].includes(r.sub) ? r.sub : 'acts';
-      const body = { acts: actsHtml, honors: honorsHtml, essay: essayHtml, addl: addlHtml, supp: suppHtml, other: otherHtml }[sel]();
+      const sel = SUBS.includes(r.sub) ? r.sub : 'acts';
+      const body = { acts: actsHtml, honors: honorsHtml, essay: essayHtml, addl: addlHtml, supp: suppHtml, docs: docsHtml, other: otherHtml }[sel]();
       $('#view-apply').innerHTML = `<aside class="side">
           <p class="rule">커먼앱 규정: AI가 만든 글을 내 글로 내면 부정행위</p>
           ${nav(sel)}
@@ -255,6 +306,10 @@
         const sp = t.closest('[data-stp]');
         if (sp && obj) { const k = sp.dataset.stp; const max = k === 'hrs' ? 40 : 52; obj[k] = Math.max(0, Math.min(max, (obj[k] || 0) + Number(sp.dataset.d))); E.save(); E.render(); return; }
         if (t.closest('[data-college]') && obj) { obj.college = !obj.college; E.save(); E.render(); return; }
+        const pr = t.closest('[data-prompt]');
+        if (pr) { const i = Number(pr.dataset.prompt); st.apply.essay.prompt = st.apply.essay.prompt === i ? null : i; st.open.prompts = false; E.save(); E.render(); return; }
+        const dt = t.closest('[data-dtodo]');
+        if (dt) { const [id, k] = dt.dataset.dtodo.split('|'); st.todo[id] = st.todo[id] || {}; st.todo[id][k] = !st.todo[id][k]; E.save(); E.render(); return; }
         const es = t.closest('[data-est]');
         if (es) { st.apply.essay.status = es.dataset.est; E.save(); E.render(); return; }
         const mv = t.closest('[data-move]');
@@ -307,6 +362,6 @@
 
   function navCurrent() {
     const r = E.route();
-    return nav(['acts', 'honors', 'essay', 'addl', 'supp', 'other'].includes(r.sub) ? r.sub : 'acts');
+    return nav(SUBS.includes(r.sub) ? r.sub : 'acts');
   }
 })();

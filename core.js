@@ -15,12 +15,26 @@
     return new Date(y, m - 1, d);
   }
 
-  // 학교 자료는 2026-27 시즌 날짜라 지원할 시즌(1년 뒤)로 옮겨서 보여준다.
-  // 직접 추가한 학교(own)는 입력한 날짜 그대로.
+  // 학교 자료는 2026-27 시즌(2026년 가을에 원서를 내는 시즌) 날짜다.
+  // 지원할 시즌이 그보다 n년 뒤면 날짜를 n년 옮겨서 보여준다. 직접 넣은 날짜(own)는 그대로.
+  const DATA_YEAR = 2026;
+  let SHIFT = 0;
+  function setShift(n) { SHIFT = Number(n) || 0; }
+  function getShift() { return SHIFT; }
   function shifted(iso, own) {
     const d = parse(iso);
-    if (d && !own) d.setFullYear(d.getFullYear() + 1);
+    if (d && !own && SHIFT) d.setFullYear(d.getFullYear() + SHIFT);
     return d;
+  }
+
+  // 지원 시즌: 원서를 내는 해(가을). 민사고는 3월에 학년이 바뀌고 3학년 가을에 원서를 낸다.
+  // profile.season 이 있으면 그 해, 학년이 있으면 학년으로, 둘 다 없으면 다음 시즌.
+  function seasonOf(profile, today) {
+    if (profile && profile.season) return Number(profile.season);
+    const y = today.getMonth() >= 2 ? today.getFullYear() : today.getFullYear() - 1;
+    const g = profile && Number(profile.grade);
+    if (g >= 1 && g <= 3) return y + (3 - g);
+    return y + 1; // 학년을 모르면 다음 시즌(2학년 기준)
   }
 
   function dday(date, today) {
@@ -154,16 +168,40 @@
   /* ───── 가능성 판정 (규칙 기반, 퍼센트 없음) ───── */
 
   const TIERS = ['매우 어려움', '어려움', '도전', '적정', '안정'];
-  const MAJORS = [['cogsci', '인지과학'], ['neuro', '신경과학'], ['psych', '심리학'], ['cs', '컴퓨터과학/AI'], ['bio', '생명과학/의예']];
+  const MAJORS = [
+    ['cs', '컴퓨터과학/AI'], ['eng', '공학'], ['math', '수학/통계'], ['phys', '물리/화학'], ['bio', '생명과학/의예'],
+    ['neuro', '신경과학'], ['cogsci', '인지과학'], ['psych', '심리학'], ['econ', '경제학'], ['poli', '정치/국제관계'],
+    ['biz', '경영'], ['hum', '인문학'], ['arts', '예술/디자인'], ['comm', '미디어'], ['health', '보건/간호'], ['arch', '건축'],
+  ];
   const MAJOR_KO = Object.fromEntries(MAJORS);
   const HAS = ['major', 'track'];
+  // College Scorecard 졸업생 전공 비율 묶음 (tools/scorecard.py PC_KEYS 와 같은 순서)
+  const PC_KEYS = ['cs', 'eng', 'math', 'phys', 'bio', 'psych', 'soc', 'biz', 'hum', 'arts', 'comm', 'health', 'arch'];
+  const PC_OF = { cs: 'cs', eng: 'eng', math: 'math', phys: 'phys', bio: 'bio', psych: 'psych', econ: 'soc', poli: 'soc', biz: 'biz', hum: 'hum', arts: 'arts', comm: 'comm', health: 'health', arch: 'arch' };
+  const PC_KO = { soc: '사회과학' };
 
-  // 고른 전공 중 이 학교에 있는 것 (전공 또는 트랙). 자료가 없으면 null
+  // 한 전공이 이 학교에 있는지: { has: true|false|null, src: 'school'|'sc', share }
+  // 학교 조사 자료(majors)가 먼저, 없으면 졸업생 전공 비율(0%면 없음으로 봄)
+  function majorState(s, k) {
+    const m = s.majors && s.majors[k];
+    if (m && m.offered) return { has: HAS.includes(m.offered), src: 'school', m };
+    const pk = PC_OF[k];
+    if (pk && Array.isArray(s.pc)) {
+      const v = s.pc[PC_KEYS.indexOf(pk)];
+      if (v != null) return { has: v > 0, src: 'sc', share: v, group: pk };
+    }
+    return { has: null };
+  }
+  // 고른 전공 중 하나라도 있으면 true, 아는 것이 모두 없으면 false, 모르면 null
   function majorHas(s, keys) {
-    if (!keys || !keys.length || !s.majors) return null;
-    const known = keys.filter(k => s.majors[k] && s.majors[k].offered);
-    if (!known.length) return null;
-    return keys.some(k => s.majors[k] && HAS.includes(s.majors[k].offered));
+    if (!keys || !keys.length) return null;
+    let known = false;
+    for (const k of keys) {
+      const r = majorState(s, k);
+      if (r.has === true) return true;
+      if (r.has === false) known = true;
+    }
+    return known ? false : null;
   }
   // 고른 전공 순서대로 처음 나오는, 학교가 공개한 전공별 합격률
   function majorRate(s, keys) {
@@ -218,10 +256,14 @@
   function chance(s, st, profile, planType) {
     const reasons = [];
     if (!st || st.admitRate == null) return { tier: null, label: '자료 없음', reasons: ['합격률 자료 없음'] };
+    // 미국 시민권자/영주권자는 국내 지원자: 전체 합격률, 국제학생 재정지원 규칙은 해당 없음
+    const domestic = !!(profile && (profile.citizen === 'us' || profile.citizen === 'pr'));
     // 국제학생 합격률(CDS C1 국제학생 줄)이 있으면 그걸 기준으로
-    const useIntl = !!(st.intl && st.intl.rate != null);
+    const useIntl = !domestic && !!(st.intl && st.intl.rate != null);
     let r = useIntl ? st.intl.rate : st.admitRate;
-    reasons.push(useIntl ? `국제학생 합격률 ${r}% (전체 ${st.admitRate}%)` : `전체 합격률 ${r}%`);
+    const fed = st.src === 'sc' ? ' (연방 자료)' : '';
+    reasons.push(useIntl ? `국제학생 합격률 ${r}% (전체 ${st.admitRate}%)` : `전체 합격률 ${r}%${fed}`);
+    if (domestic) reasons.push('미국 시민권/영주권: 국내 지원자 기준');
     // 전공(단과대)별 합격률을 학교가 공개했으면, 더 낮은 쪽을 기준으로
     const keys = profile && profile.majors;
     const mr = majorRate(s, keys);
@@ -259,7 +301,7 @@
       reasons.push('점수를 안 내면 SAT는 판단에서 빠져요');
     }
 
-    if (profile && profile.needAid) {
+    if (profile && profile.needAid && !domestic) {
       if (s.intlAid === 'need-aware') { adj -= 1; reasons.push('국제학생 need-aware인데 재정지원 신청'); }
       else if (s.intlAid === 'limited' && !s.public) { adj -= 1; reasons.push('국제학생 재정지원이 적어 신청자 합격이 더 어려움'); }
       else if (s.intlAid === 'none' || (s.intlAid === 'limited' && s.public)) reasons.push('합격해도 국제학생 필요 기반 재정지원은 거의 없음 (장학금은 따로)');
@@ -275,7 +317,8 @@
       reasons.push(`${planType} 합격률 ${st.ea.rate}%`);
     }
 
-    if (!useIntl) reasons.push('국제학생 합격률 자료가 없어요. 보통 전체보다 낮아요');
+    if (!useIntl && !domestic) reasons.push(s.public ? '국제학생 합격률 자료가 없어요. 공립대는 보통 주 밖 지원자에게 더 어려워요' : '국제학생 합격률 자료가 없어요. 사립대는 보통 전체보다 낮아요');
+    if (profile && profile.needAid && !domestic && s.intlAid == null && s.tier === 'broad') reasons.push('국제학생 재정지원 자료 없음 (학교 확인)');
 
     let tier = Math.max(0, Math.min(4, base + adj));
     if (r < 15) tier = Math.min(tier, 2);
@@ -416,6 +459,134 @@
     return { tier, label: TIERS[tier], reasons };
   }
 
+  /* ───── 나와 맞는 정도 (추천순) ───── */
+  // 점수는 정렬용. reasons: [{ t: 문장, v: +1 | -1 }]
+  const SIZE_OF = n => (n == null ? null : n < 5000 ? 'small' : n < 15000 ? 'mid' : 'large');
+  function fit(s, profile, ch) {
+    const p = profile || {};
+    const reasons = [];
+    let score = 50;
+    const add = (v, t, pts) => { score += pts; if (t) reasons.push({ t, v }); };
+    const keys = p.majors || [];
+    if (keys.length) {
+      const mh = majorHas(s, keys);
+      if (mh === true) {
+        const k = keys.find(x => majorState(s, x).has === true);
+        add(1, `${MAJOR_KO[k]} 있음`, 20);
+      } else if (mh === false) add(-1, '고른 전공이 없음', -45);
+    }
+    const loc = s.loc || {};
+    if (p.regions && p.regions.length && loc.region) {
+      if (p.regions.includes(loc.region)) add(1, REGION_KO[loc.region], 8); else add(-1, `${REGION_KO[loc.region]} (원하는 지역 아님)`, -10);
+    }
+    if (p.kind && s.kind) {
+      if (p.kind === s.kind) add(1, s.kind === 'lac' ? '리버럴 아츠' : '종합대', 8); else add(-1, s.kind === 'lac' ? '리버럴 아츠' : '종합대', -8);
+    }
+    const sz = SIZE_OF(s.size);
+    if (p.size && sz) {
+      if (p.size === sz) add(1, SIZE_KO[sz], 5); else add(-1, SIZE_KO[sz], -5);
+    }
+    if (p.setting && s.set) {
+      const want = p.setting === 'rural' ? ['town', 'rural'] : [p.setting];
+      if (want.includes(s.set)) add(1, SET_KO[s.set], 5); else add(-1, SET_KO[s.set], -5);
+    }
+    const domestic = p.citizen === 'us' || p.citizen === 'pr';
+    if (p.needAid && !domestic) {
+      if (s.intlAid === 'need-blind' && s.meetsNeed !== false) add(1, '국제학생 need-blind', 18);
+      else if (s.meetsNeed === true) add(1, '필요 금액 전액 충족', 12);
+      else if (s.intlAid === 'need-aware') add(0, null, 4);
+      else if (s.intlAid === 'limited') add(-1, '국제학생 재정지원 적음', -15);
+      else if (s.intlAid === 'none') add(-1, '국제학생 재정지원 없음', -30);
+      else add(0, null, -8);
+    }
+    const cost = s.stats && s.stats.coa && (s.stats.coa.direct || s.stats.coa.total);
+    if (p.budget && cost && !(p.needAid && !domestic && (s.intlAid === 'need-blind' || s.meetsNeed === true))) {
+      if (cost <= p.budget) add(1, '예산 안', 10);
+      else if (cost > p.budget * 1.25) add(-1, '예산보다 비쌈', -18);
+    }
+    if (ch && ch.tier != null) add(0, null, [-6, -2, 3, 6, 4][ch.tier]);
+    if (s.tier === 'deep') add(0, null, 4);
+    return { score, reasons };
+  }
+  const REGION_KO = { ne: '동북부', mw: '중서부', s: '남부', w: '서부' };
+  const SIZE_KO = { small: '작은 학교', mid: '중간 규모', large: '큰 학교' };
+  const SET_KO = { city: '도시', suburb: '교외', town: '소도시', rural: '시골' };
+
+  /* ───── 마감 시각을 한국 시간으로 ───── */
+  // 미국 서머타임: 3월 둘째 일요일 ~ 11월 첫째 일요일, 영국: 3월 마지막 일요일 ~ 10월 마지막 일요일
+  function nthSunday(y, m, n) { const d = new Date(Date.UTC(y, m, 1)); const first = (7 - d.getUTCDay()) % 7; return 1 + first + (n - 1) * 7; }
+  function lastSunday(y, m) { const d = new Date(Date.UTC(y, m + 1, 0)); return d.getUTCDate() - d.getUTCDay(); }
+  function usDst(y, m, day) {
+    const a = nthSunday(y, 2, 2);
+    const b = nthSunday(y, 10, 1);
+    const v = m * 100 + day;
+    return v >= 200 + a && v < 1000 + b;
+  }
+  function ukDst(y, m, day) {
+    const v = m * 100 + day;
+    return v >= 200 + lastSunday(y, 2) && v < 900 + lastSunday(y, 9);
+  }
+  // date(그 학교 마감일), 기준 시각 → 한국 시각 Date (UTC+9). zone: 'kst' | 'pt' | 'et' | 'uk'
+  function toKst(date, zone, hh, mm) {
+    if (!date) return null;
+    const y = date.getFullYear(), m = date.getMonth(), d = date.getDate();
+    let off;
+    if (zone === 'kst') off = 9;
+    else if (zone === 'pt') off = usDst(y, m, d) ? -7 : -8;
+    else if (zone === 'et') off = usDst(y, m, d) ? -4 : -5;
+    else if (zone === 'uk') off = ukDst(y, m, d) ? 1 : 0;
+    else return null;
+    const utc = Date.UTC(y, m, d, hh, mm) - off * 3600000;
+    const k = new Date(utc + 9 * 3600000);
+    return new Date(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate(), k.getUTCHours(), k.getUTCMinutes());
+  }
+  // 학교 마감 규칙: 커먼앱은 지원자 시간 밤 11:59, UC 원서는 태평양 시간, UCAS 는 영국 시간 18:00
+  function deadlineRule(s) {
+    const app = String((s.req && s.req.application) || '');
+    if (/UC Application/i.test(app) || (s.commonApp === false && /^(ucla|ucsd|ucdavis|uci|ucsb|berkeley)$/.test(s.id))) return { zone: 'pt', hh: 23, mm: 59, basis: '태평양 시간 밤 11:59' };
+    if (s.ucasInst || String(s.id).startsWith('uk-')) return { zone: 'uk', hh: 18, mm: 0, basis: '영국 시간 오후 6시' };
+    if (s.commonApp === true) return { zone: 'kst', hh: 23, mm: 59, basis: '커먼앱은 지원자 시간 기준' };
+    return null;
+  }
+  function kstLabel(k) {
+    if (!k) return '';
+    const h = k.getHours();
+    const ap = h < 12 ? '오전' : h >= 18 ? '밤' : '오후';
+    const h12 = h % 12 === 0 ? 12 : h % 12;
+    return `${k.getMonth() + 1}/${k.getDate()} ${ap} ${h12}:${String(k.getMinutes()).padStart(2, '0')}`;
+  }
+
+  /* ───── 달력 파일 (.ics) ───── */
+  function icsEsc(t) { return String(t || '').replace(/\\/g, '\\\\').replace(/[,;]/g, m => `\\${m}`).replace(/\n/g, '\\n'); }
+  function ymd(d) { return `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`; }
+  // 한국 시각(필드값) -> UTC "YYYYMMDDTHHMMSSZ" (한국은 서머타임이 없어 늘 UTC+9)
+  function utcOfKst(k, addMin) {
+    const t = new Date(Date.UTC(k.getFullYear(), k.getMonth(), k.getDate(), k.getHours(), k.getMinutes() + (addMin || 0)) - 9 * 3600000);
+    const p2 = n => String(n).padStart(2, '0');
+    return `${t.getUTCFullYear()}${p2(t.getUTCMonth() + 1)}${p2(t.getUTCDate())}T${p2(t.getUTCHours())}${p2(t.getUTCMinutes())}00Z`;
+  }
+  // events: [{ uid, title, date: Date, time: Date(한국 시각 필드) | null, desc }], stamp: 지금(한국 시각)
+  function ics(events, stamp) {
+    const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//early-round//college-planner//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:대학 지원 마감'];
+    const ds = utcOfKst(stamp);
+    for (const e of events) {
+      L.push('BEGIN:VEVENT', `UID:${e.uid}@early-round`, `DTSTAMP:${ds}`);
+      if (e.time) {
+        L.push(`DTSTART:${utcOfKst(e.time)}`, `DTEND:${utcOfKst(e.time, 30)}`);
+      } else {
+        const n = new Date(e.date.getFullYear(), e.date.getMonth(), e.date.getDate() + 1);
+        L.push(`DTSTART;VALUE=DATE:${ymd(e.date)}`, `DTEND;VALUE=DATE:${ymd(n)}`);
+      }
+      L.push(`SUMMARY:${icsEsc(e.title)}`);
+      if (e.desc) L.push(`DESCRIPTION:${icsEsc(e.desc)}`);
+      L.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEsc(e.title)}`, 'TRIGGER:-P7D', 'END:VALARM');
+      L.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEsc(e.title)}`, 'TRIGGER:-P1D', 'END:VALARM');
+      L.push('END:VEVENT');
+    }
+    L.push('END:VCALENDAR');
+    return L.join('\r\n') + '\r\n';
+  }
+
   /* ───── 글자 수 ───── */
   function chars(str) { return [...String(str || '')].length; }
   function words(str) { const t = String(str || '').trim(); return t ? t.split(/\s+/).length : 0; }
@@ -424,6 +595,8 @@
     EARLY, RESTRICT, BINDING, ORDER, SLOTS, TIERS, parse, shifted, dday, md, notifyKo, plan, sortPlans, check, slotOf,
     wouldConflict, satOf, submitAdvice, sectionPos, chance, balance, scenarios, chars, words,
     monthOf, satCountsForEarly, FEES, usesCSS, appCost, MAJORS, MAJOR_KO, majorHas, majorRate, rankNum, vsRef, ucasCheck, ukChance,
+    DATA_YEAR, setShift, getShift, seasonOf, PC_KEYS, PC_OF, PC_KO, majorState, fit, REGION_KO, SIZE_KO, SET_KO, SIZE_OF,
+    toKst, deadlineRule, kstLabel, ics,
   };
   root.Core = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

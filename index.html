@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>얼리 플랜</title>
-  <meta name="description" content="미국 대학 얼리 지원 정리: 얼리 방식과 마감, 같이 쓸 수 있는 조합, 합격 통계, 국제학생 재정지원, 커먼앱 지원서 칸, 지도">
+  <title>대학 지원 플래너</title>
+  <meta name="description" content="해외 대학 지원 플래너: 미국, 영국, 캐나다와 아시아 대학 찾기, 나와 맞는 학교, 얼리 조합, 한국 시간 마감과 달력, 지원서와 서류 정리">
   <meta name="theme-color" content="#F5F4EF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 4v24' stroke='%231C1E21' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M9.5 5.5h16l-4.5 6 4.5 6h-16z' fill='%23B3261E'/%3E%3C/svg%3E">
@@ -12,19 +12,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css?v=2">
-  <link rel="stylesheet" href="v2.css?v=6">
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="v2.css?v=7">
+  <link rel="stylesheet" href="v3.css?v=1">
 </head>
 <body>
   <header class="bar">
     <div class="brand">
-      <h1>얼리 플랜</h1>
-      <span class="season">2027 가을 지원</span>
+      <h1>대학 지원 플래너</h1>
+      <span class="season" id="seasonTag"></span>
     </div>
     <nav class="tabs" role="tablist">
-      <a href="#" data-tab="schools" role="tab"><span>학교</span></a>
-      <a href="#map" data-tab="map" role="tab"><span>지도</span></a>
-      <a href="#board" data-tab="board" role="tab"><span>전략</span></a>
+      <a href="#" data-tab="schools" role="tab"><span>찾기</span></a>
+      <a href="#board" data-tab="board" role="tab"><span>내 목록</span></a>
       <a href="#plan" data-tab="plan" role="tab"><span>일정</span></a>
       <a href="#apply" data-tab="apply" role="tab"><span>지원서</span></a>
       <a href="#me" data-tab="me" role="tab"><span>나</span></a>
@@ -34,7 +34,8 @@
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
       </button>
       <div class="menu" id="menu" hidden>
-        <button type="button" data-act="add">학교 추가</button>
+        <button type="button" data-act="setup">처음 설정</button>
+        <button type="button" data-act="add">학교 직접 추가</button>
         <button type="button" data-act="export">백업 저장</button>
         <button type="button" data-act="import">불러오기</button>
       </div>
@@ -59,17 +60,18 @@
   <div class="tip" id="tip" hidden></div>
   <div class="toast" id="toast" hidden></div>
 
-  <script src="data.js?v=7"></script>
-  <script src="timeline.js?v=3"></script>
-  <script src="core.js?v=7"></script>
-  <script src="app.js?v=6"></script>
-  <script src="v-schools.js?v=7"></script>
-  <script src="v-map.js?v=5"></script>
-  <script src="v-board.js?v=6"></script>
-  <script src="v-plan.js?v=4"></script>
-  <script src="v-apply.js?v=2"></script>
-  <script src="v-me.js?v=6"></script>
-  <script src="v-uk.js?v=1"></script>
+  <script src="data.js?v=8"></script>
+  <script src="timeline.js?v=4"></script>
+  <script src="core.js?v=8"></script>
+  <script src="app.js?v=7"></script>
+  <script src="v-schools.js?v=8"></script>
+  <script src="v-map.js?v=6"></script>
+  <script src="v-board.js?v=7"></script>
+  <script src="v-plan.js?v=5"></script>
+  <script src="v-apply.js?v=3"></script>
+  <script src="v-me.js?v=7"></script>
+  <script src="v-uk.js?v=2"></script>
+  <script src="v-onboard.js?v=1"></script>
   <script>window.EP.start();</script>
 </body>
 </html>

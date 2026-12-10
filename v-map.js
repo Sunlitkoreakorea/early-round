@@ -46,8 +46,8 @@
 
   function cls(s) {
     const p = E.pickOf(s);
-    if (!p) return 'pt-none';
-    return `pt-${p}`;
+    if (p && p !== 'X') return `pt-${p}`;
+    return E.inList(s) ? 'pt-none' : 'pt-other';
   }
 
   function dotsSvg(list, proj, r, withLabels) {
@@ -57,10 +57,13 @@
       if (!xy) continue;
       const [x, y] = xy;
       const star = E.isStar(s);
-      out += `<g class="pt ${cls(s)}${star ? ' dream' : ''}${s.group === 'candidate' && !E.pickOf(s) ? ' cand' : ''}${C.majorHas(s, E.st.profile.majors) === false ? ' nomaj' : ''}" data-pt="${esc(s.id)}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
-        <circle class="hit" r="${r + 7}"></circle>
-        <circle class="mk" r="${r}"></circle>
-        ${withLabels ? `<text x="${s.loc.lx ?? r + 4}" y="${s.loc.ly ?? 4}" text-anchor="${s.loc.la || 'start'}">${esc(s.name)}${star ? ' ★' : ''}</text>` : ''}
+      const mine = E.inList(s);
+      const rr = mine ? r : Math.max(2.5, r * 0.55);
+      const lab = withLabels && (mine || list.length <= LABEL_ALL);
+      out += `<g class="pt ${cls(s)}${star ? ' dream' : ''}${C.majorHas(s, E.st.profile.majors) === false ? ' nomaj' : ''}" data-pt="${esc(s.id)}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <circle class="hit" r="${rr + 5}"></circle>
+        <circle class="mk" r="${rr}"></circle>
+        ${lab ? `<text x="${s.loc.lx ?? rr + 4}" y="${s.loc.ly ?? 4}" text-anchor="${s.loc.la || 'start'}">${esc(s.name)}${star ? ' ★' : ''}</text>` : ''}
       </g>`;
     }
     return out;
@@ -68,7 +71,9 @@
 
   function draw() {
     const d3 = window.d3;
-    const list = E.live().filter(s => s.loc);
+    // 찾기 탭 조건을 그대로 따름. 내 목록 학교는 크게, 나머지는 작은 점
+    const list = (E.findFiltered ? E.findFiltered().filter(it => it.t === 'us').map(it => it.s) : E.live()).filter(s => s.loc && s.loc.lat != null)
+      .sort((a, b) => E.inList(a) - E.inList(b));
     const neList = list.filter(s => s.loc.region === 'ne');
     const other = list.filter(s => s.loc.region !== 'ne');
 
@@ -112,11 +117,14 @@
 
     const legend = `<div class="legend mapLegend">
       <span><i class="lg pt-ED"></i>ED</span><span><i class="lg pt-REA"></i>REA, SCEA</span><span><i class="lg pt-EA"></i>EA</span>
-      <span><i class="lg pt-ED2"></i>ED2</span><span><i class="lg pt-RD"></i>정시</span><span><i class="lg pt-none"></i>미정</span>
+      <span><i class="lg pt-ED2"></i>ED2</span><span><i class="lg pt-RD"></i>정시</span><span><i class="lg pt-none"></i>내 목록</span><span><i class="lg pt-other"></i>그 밖</span>
     </div>`;
+    const top = `<div class="mapTop"><div class="mini sm" role="group" aria-label="보기"><a href="#" data-mlist>목록</a><button type="button" class="on">지도</button></div>
+      <span class="fine">${list.length}곳${list.length < (window.SCHOOLS || []).length ? ', 찾기 조건대로' : ''}</span></div>`;
 
+    const mineList = list.filter(E.inList);
     const regions = ['ne', 'mw', 's', 'w'].map(rg => {
-      const items = list.filter(s => s.loc.region === rg).sort((a, b) => a.name.localeCompare(b.name));
+      const items = mineList.filter(s => s.loc.region === rg).sort((a, b) => a.name.localeCompare(b.name));
       if (!items.length) return '';
       return `<div class="rgn"><h3>${REGION[rg]} <span class="fine">${items.length}</span></h3><div class="rgnList">${items.map(s => {
         const p = E.pickOf(s);
@@ -126,16 +134,17 @@
 
     const own = E.st.custom.length ? `<p class="fine noLoc">직접 추가한 학교는 지도에 없어요</p>` : '';
 
-    $('#view-map').innerHTML = `${legend}<div class="maps"><div class="mapMain">${main}</div><div class="mapNE"><div class="neTag">동북부 확대</div>${inset}</div></div><div class="rgns">${regions}</div>${own}`;
+    $('#view-map').innerHTML = `${top}${legend}<div class="maps"><div class="mapMain">${main}</div><div class="mapNE"><div class="neTag">동북부 확대</div>${inset}</div></div><div class="rgns">${regions}</div>${own}`;
   }
 
+  const LABEL_ALL = 30;
   function tipHtml(s) {
     const p = E.pickOf(s);
     const kp = E.keyPlan(s);
     const d = kp ? E.due(s, kp) : null;
     const ch = E.chanceOf(s);
     return `<div class="tipName">${esc(s.name)}${E.isStar(s) ? ' <span class="tstar">★</span>' : ''}</div>
-      <div class="tipSub">${esc(s.loc.city)}, ${esc(s.loc.state)}</div>
+      <div class="tipSub">${esc(s.loc.city)}, ${esc(s.loc.state)}${s.stats && s.stats.admitRate != null ? `, 합격 ${s.stats.admitRate}%` : ''}</div>
       <div class="tipRow">${p ? chip(p) : ''}${d ? `<span>${C.md(d)} ${ddTxt(C.dday(d, E.today()))}</span>` : ''}${tierChip(ch.tier, ch.label)}</div>
       <a class="tipGo" href="#s/${encodeURIComponent(s.id)}">학교 보기 ›</a>`;
   }
@@ -165,6 +174,7 @@
         if (g && !g.contains(e.relatedTarget)) E.hideTip();
       });
       root.addEventListener('click', e => {
+        if (e.target.closest('[data-mlist]')) { E.st.find.view = 'list'; E.save(); return; }
         const g = e.target.closest('[data-pt]');
         if (!g) return;
         e.stopPropagation();

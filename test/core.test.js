@@ -61,10 +61,14 @@ assert.strictEqual(C.wouldConflict(schools, { amherst: 'ED' }, 'mit', 'EA'), fal
 assert.strictEqual(C.wouldConflict(schools, { amherst: 'ED' }, 'brown', 'ED'), true);
 
 // 날짜: 1년 뒤로, 직접 추가한 학교는 그대로
+C.setShift(1);
 assert.strictEqual(C.shifted('2026-11-01').getFullYear(), 2027);
 assert.strictEqual(C.shifted('2027-11-01', true).getFullYear(), 2027);
 assert.strictEqual(C.dday(C.shifted('2026-11-01'), new Date(2026, 10, 25)), 341);
 assert.strictEqual(C.md(new Date(2027, 0, 5)), '1/5');
+C.setShift(0);
+assert.strictEqual(C.shifted('2026-11-01').getFullYear(), 2026);
+C.setShift(1);
 
 // 발표 시기 한국어
 assert.strictEqual(C.notifyKo({ notify: 'mid-December' }), '12월 중순');
@@ -256,4 +260,29 @@ assert.strictEqual(C.vsRef('unranked', '56'), null);
   assert.strictEqual(c2.tier, null);
 }
 
+
+// 지원 시즌: 학교 학년도는 3월에 바뀜
+{
+  const t = new Date(2026, 11, 10);
+  assert.strictEqual(C.seasonOf({ grade: 3 }, t), 2026);
+  assert.strictEqual(C.seasonOf({ grade: 2 }, t), 2027);
+  assert.strictEqual(C.seasonOf({ grade: 1 }, t), 2028);
+  assert.strictEqual(C.seasonOf({}, t), 2027);
+  assert.strictEqual(C.seasonOf({ grade: 3 }, new Date(2027, 2, 5)), 2027);
+  assert.strictEqual(C.seasonOf({ grade: 3, season: 2030 }, t), 2030);
+  // 한국 시간: UC 11/30 밤 11:59 PT = 12/1 오후 4:59, UCAS 10/15 18:00 BST = 10/16 02:00
+  assert.strictEqual(C.kstLabel(C.toKst(new Date(2026, 10, 30), 'pt', 23, 59)), '12/1 오후 4:59');
+  assert.strictEqual(C.kstLabel(C.toKst(new Date(2026, 9, 15), 'uk', 18, 0)), '10/16 오전 2:00');
+  assert.strictEqual(C.kstLabel(C.toKst(new Date(2027, 0, 13), 'uk', 18, 0)), '1/14 오전 3:00');
+  // 달력 파일: 한국 11/1 23:59 = UTC 14:59
+  const out = C.ics([{ uid: 'a', title: 'Yale, ED', date: new Date(2027, 10, 1), time: C.toKst(new Date(2027, 10, 1), 'kst', 23, 59) }], new Date(2026, 11, 10, 9, 0));
+  assert.ok(out.includes('DTSTART:20271101T145900Z'));
+  assert.ok(out.includes('SUMMARY:Yale\\, ED'));
+  assert.ok(out.includes('\r\n'));
+  // 전공: 졸업생 비율 자료로 판단
+  const s = { pc: [10, 0, 1, 1, 5, 4, 8, 0, 6, 2, 0, 0, 0] };
+  assert.strictEqual(C.majorHas(s, ['cs']), true);
+  assert.strictEqual(C.majorHas(s, ['eng']), false);
+  assert.strictEqual(C.majorHas(s, ['neuro']), null);
+}
 console.log('core tests passed');
