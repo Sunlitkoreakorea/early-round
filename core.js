@@ -168,27 +168,174 @@
   /* ───── 가능성 판정 (규칙 기반, 퍼센트 없음) ───── */
 
   const TIERS = ['매우 어려움', '어려움', '도전', '적정', '안정'];
-  const MAJORS = [
-    ['cs', '컴퓨터과학/AI'], ['eng', '공학'], ['math', '수학/통계'], ['phys', '물리/화학'], ['bio', '생명과학/의예'],
-    ['neuro', '신경과학'], ['cogsci', '인지과학'], ['psych', '심리학'], ['econ', '경제학'], ['poli', '정치/국제관계'],
-    ['biz', '경영'], ['hum', '인문학'], ['arts', '예술/디자인'], ['comm', '미디어'], ['health', '보건/간호'], ['arch', '건축'],
+  // 관심 전공: [키, 한국어, 영어, 검색어(|로 나눔), 연방 자료 묶음(빈칸으로 나눔), 'x' = 묶음이 곧 그 전공, 영국 과정 키]
+  // 앞 16개는 예전부터 있던 키(저장된 기록이 씀)이고 검색어가 비었을 때 바로 누르는 칩으로도 보임
+  const MAJOR_ROWS = [
+    ['cs', '컴퓨터과학/AI', 'Computer Science', '컴공|컴퓨터|소프트웨어|코딩|프로그래밍|software|ai', 'cs', 'x'],
+    ['eng', '공학', 'Engineering', '엔지니어링|공대', 'eng', 'x'],
+    ['math', '수학/통계', 'Mathematics, Statistics', '수학|통계|math|stats', 'math', 'x'],
+    ['phys', '물리/화학', 'Physics, Chemistry', '물리|화학|자연과학|physical science', 'phys', 'x'],
+    ['bio', '생명과학/의예', 'Biology, Pre-med', '생물|생명|의대|의예|premed|바이오', 'bio', 'x'],
+    ['neuro', '신경과학', 'Neuroscience', '뇌과학|뇌|신경', 'bio psych multi', ''],
+    ['cogsci', '인지과학', 'Cognitive Science', '인지|cogsci', 'psych multi', ''],
+    ['psych', '심리학', 'Psychology', '심리', 'psych', 'x'],
+    ['econ', '경제학', 'Economics', '경제|econ', 'soc', ''],
+    ['poli', '정치/국제관계', 'Political Science, International Relations', '정치|정외|국제관계|외교|government|ir', 'soc multi', ''],
+    ['biz', '경영', 'Business', '경영|비즈니스|business', 'biz', 'x'],
+    ['hum', '인문학', 'Humanities', '인문', 'hum', 'x'],
+    ['arts', '예술/디자인', 'Art, Design', '미술|디자인|예술', 'arts', 'x'],
+    ['comm', '미디어', 'Communication, Media', '미디어|언론|커뮤니케이션|신방|신문방송', 'comm', 'x'],
+    ['health', '보건/간호', 'Health, Nursing', '보건|간호', 'health', 'x'],
+    ['arch', '건축', 'Architecture', '건축', 'arch', 'x'],
+    // 컴퓨터, 수학
+    ['ai', '인공지능', 'Artificial Intelligence', '머신러닝|machine learning|딥러닝|ai', 'cs', '', 'cs'],
+    ['ds', '데이터과학', 'Data Science', '데이터|빅데이터|analytics|데이터사이언스', 'cs math multi', '', 'cs'],
+    ['infosci', '정보과학', 'Information Science', '정보학|informatics|information systems|정보시스템', 'cs', '', 'cs'],
+    ['cyber', '사이버보안', 'Cybersecurity', '보안|security|해킹|정보보호', 'cs crim', '', 'cs'],
+    ['stats', '통계학', 'Statistics', '통계|stats', 'math', '', 'math'],
+    ['applmath', '응용수학', 'Applied Mathematics', '응수|applied math', 'math', '', 'math'],
+    ['actuarial', '보험계리', 'Actuarial Science', '계리|보험', 'math biz', '', 'math'],
+    // 자연과학
+    ['physics', '물리학', 'Physics', '물리', 'phys', '', 'phys'],
+    ['chem', '화학', 'Chemistry', '화학', 'phys', '', 'phys'],
+    ['astro', '천문학/천체물리', 'Astronomy, Astrophysics', '천문|우주|천체', 'phys', '', 'phys'],
+    ['earth', '지구과학/지질학', 'Earth Science, Geology', '지질|지구|geology|geoscience', 'phys', '', 'phys'],
+    ['ocean', '해양학', 'Oceanography, Marine Science', '해양|marine science', 'phys bio', ''],
+    ['envsci', '환경과학', 'Environmental Science', '환경|기후|climate|sustainability|지속가능', 'env bio phys multi', ''],
+    // 공학
+    ['ee', '전기전자공학', 'Electrical Engineering', '전자|전기|전전|ece|ee', 'eng', '', 'eng'],
+    ['ce', '컴퓨터공학', 'Computer Engineering', '하드웨어|반도체|computer engineering', 'eng cs', '', 'eng'],
+    ['me', '기계공학', 'Mechanical Engineering', '기계|기공', 'eng', '', 'eng'],
+    ['cheme', '화학공학', 'Chemical Engineering', '화공|화생공', 'eng', '', 'eng'],
+    ['civil', '토목/환경공학', 'Civil, Environmental Engineering', '토목|건설|환경공학|civil', 'eng', '', 'eng'],
+    ['bme', '의공학/생명공학', 'Biomedical Engineering, Bioengineering', '의공학|바이오메디컬|생체공학|bioengineering|bme', 'eng bio', '', 'eng'],
+    ['aero', '항공우주공학', 'Aerospace Engineering', '항공|우주공학|aeronautics', 'eng', '', 'eng'],
+    ['mse', '재료공학', 'Materials Science and Engineering', '재료|신소재|materials', 'eng', '', 'eng'],
+    ['ie', '산업공학', 'Industrial Engineering, Operations Research', '산공|operations research|오퍼레이션', 'eng', '', 'eng'],
+    ['robot', '로봇공학', 'Robotics', '로봇|메카트로닉스|mechatronics', 'eng', '', 'eng'],
+    ['nuclear', '원자력공학', 'Nuclear Engineering', '원자력|핵공학', 'eng', '', 'eng'],
+    // 생명, 의학, 보건
+    ['molbio', '분자생물/생화학', 'Molecular Biology, Biochemistry', '생화학|분자|biochem|유전|genetics|미생물|microbiology', 'bio', '', 'bio'],
+    ['premed', '의대 준비', 'Pre-medicine', '의예|프리메드|premed|의사', 'bio phys', '', 'bio'],
+    ['predent', '치대 준비', 'Pre-dental', '치의예|치과', 'bio health', '', 'bio'],
+    ['ecol', '생태/진화생물학', 'Ecology, Evolutionary Biology', '생태|진화|해양생물|marine biology', 'bio env', '', 'bio'],
+    ['pubhealth', '공중보건', 'Public Health', '역학|epidemiology|global health|보건학', 'health', '', 'health'],
+    ['nursing', '간호학', 'Nursing', '간호', 'health', '', 'health'],
+    ['pharm', '약학', 'Pharmacy, Pharmacology', '약대|약리|pharmaceutical', 'health bio', '', 'health'],
+    ['nutri', '영양/식품학', 'Nutrition, Food Science', '식품영양|영양|dietetics|식품', 'health ag', ''],
+    ['kines', '운동/스포츠과학', 'Kinesiology, Exercise Science', '체육|스포츠|운동|sports science', 'kin health', ''],
+    ['pt', '물리치료 준비', 'Pre-physical therapy', '물리치료|재활', 'health kin', ''],
+    ['speech', '언어치료', 'Speech-Language Pathology', '언어치료|청각|audiology', 'health', ''],
+    ['vet', '수의학 준비/동물학', 'Animal Science, Pre-vet', '수의|동물|animal science', 'ag bio', ''],
+    ['agri', '농학', 'Agriculture', '농업|농학|원예', 'ag', ''],
+    // 사회과학
+    ['polsci', '정치학', 'Political Science', '정치|정외|government', 'soc', '', 'poli'],
+    ['ir', '국제관계/국제학', 'International Relations, Global Studies', '국제학|외교|global studies|국제개발|development', 'soc multi', '', 'poli'],
+    ['pubpol', '공공정책/행정', 'Public Policy, Public Administration', '정책|행정|행정학|public administration', 'pubadm soc multi', '', 'poli'],
+    ['ppe', '철학/정치/경제(PPE)', 'Philosophy, Politics and Economics', 'ppe', 'philo soc multi', '', 'econ'],
+    ['finance', '금융/재무', 'Finance', '금융|재무|투자', 'biz', '', 'biz'],
+    ['acct', '회계', 'Accounting', '회계|세무', 'biz', '', 'biz'],
+    ['marketing', '마케팅/광고', 'Marketing, Advertising', '마케팅|광고|advertising', 'biz comm', '', 'biz'],
+    ['entre', '창업', 'Entrepreneurship', '창업|스타트업|startup', 'biz', '', 'biz'],
+    ['hospitality', '호텔/관광경영', 'Hospitality, Tourism', '호텔|관광|tourism', 'biz kin', '', 'biz'],
+    ['sportmgmt', '스포츠경영', 'Sport Management', '스포츠마케팅', 'biz kin', '', 'biz'],
+    ['soc', '사회학', 'Sociology', '사회', 'soc', ''],
+    ['anthro', '인류학/고고학', 'Anthropology, Archaeology', '인류|고고학|archaeology', 'soc', ''],
+    ['geog', '지리학', 'Geography', '지리|gis', 'soc', ''],
+    ['urban', '도시학/도시계획', 'Urban Studies, Urban Planning', '도시|도시공학|urban planning', 'arch soc multi', ''],
+    ['law', '법학 준비', 'Pre-law, Legal Studies', '법대|로스쿨|법|legal studies|prelaw', 'law soc philo hist', ''],
+    ['crim', '범죄학', 'Criminology, Criminal Justice', '범죄|경찰|형사|criminal justice', 'crim soc', ''],
+    ['socwork', '사회복지학', 'Social Work', '사회복지|복지', 'pubadm', ''],
+    ['edu', '교육학', 'Education', '교육|교사|사범', 'edu', 'x'],
+    ['ling', '언어학', 'Linguistics', '언어', 'lang', ''],
+    // 인문학
+    ['english', '영문학', 'English Literature', '영어영문|영문|문학|literature', 'engl', ''],
+    ['cwrite', '문예창작', 'Creative Writing', '글쓰기|창작|writing', 'engl arts', ''],
+    ['history', '역사학', 'History', '역사|사학', 'hist', 'x'],
+    ['philo', '철학', 'Philosophy', '철학|윤리', 'philo', ''],
+    ['religion', '종교학', 'Religious Studies', '종교', 'philo', ''],
+    ['classics', '고전학', 'Classics', '고전|라틴어|그리스', 'lang', ''],
+    ['lang', '외국어/문학', 'Foreign Languages and Literatures', '외국어|어문|스페인어|프랑스어|독일어', 'lang', 'x'],
+    ['complit', '비교문학', 'Comparative Literature', '비교문학', 'lang engl', ''],
+    ['eastasian', '동아시아학', 'East Asian Studies', '동아시아|아시아학|중국학|일본학|한국학', 'area lang', ''],
+    ['area', '지역/문화 연구', 'Area and Ethnic Studies', '지역학|미국학|american studies|아프리카|라틴아메리카', 'area', ''],
+    ['gender', '젠더학', "Gender and Women's Studies", '여성학|젠더', 'area', ''],
+    ['libarts', '자유전공/학제간', 'Liberal Arts, Interdisciplinary Studies', '자유전공|학제간|교양|자기설계|interdisciplinary', 'hum multi', ''],
+    // 예술, 미디어
+    ['music', '음악', 'Music', '음악|작곡|실용음악|music', 'arts', ''],
+    ['film', '영화/영상', 'Film, Media Production', '영화|영상|필름|cinema', 'arts comm', ''],
+    ['theater', '연극/공연', 'Theater, Performance', '연극|공연|뮤지컬|acting|theatre', 'arts', ''],
+    ['dance', '무용', 'Dance', '무용|춤', 'arts', ''],
+    ['design', '디자인', 'Design', '시각디자인|산업디자인|ux|그래픽|graphic', 'arts', '', 'arts'],
+    ['fineart', '미술/순수미술', 'Studio Art, Fine Arts', '회화|조소|studio art', 'arts', '', 'arts'],
+    ['arthist', '미술사', 'Art History', '미술사', 'arts', ''],
+    ['game', '게임 디자인', 'Game Design', '게임', 'arts cs', ''],
+    ['anim', '애니메이션', 'Animation', '애니|만화', 'arts', ''],
+    ['fashion', '패션', 'Fashion Design', '패션|의상', 'arts', ''],
+    ['journalism', '저널리즘', 'Journalism', '기자|언론', 'comm', '', 'comm'],
+    ['landscape', '조경', 'Landscape Architecture', '조경', 'arch', ''],
   ];
+  const MAJOR_INFO = Object.fromEntries(MAJOR_ROWS.map(([k, ko, en, alias, pc, ex, uk], i) =>
+    [k, { k, ko, en, alias: alias ? alias.split('|') : [], pc: pc ? pc.split(' ') : [], exact: ex === 'x', uk: uk || k, pop: i < 16 }]));
+  const MAJORS = MAJOR_ROWS.map(r => [r[0], r[1]]);
   const MAJOR_KO = Object.fromEntries(MAJORS);
+  const MAJOR_POP = MAJOR_ROWS.slice(0, 16).map(r => r[0]);
   const HAS = ['major', 'track'];
-  // College Scorecard 졸업생 전공 비율 묶음 (tools/scorecard.py PC_KEYS 와 같은 순서)
-  const PC_KEYS = ['cs', 'eng', 'math', 'phys', 'bio', 'psych', 'soc', 'biz', 'hum', 'arts', 'comm', 'health', 'arch'];
-  const PC_OF = { cs: 'cs', eng: 'eng', math: 'math', phys: 'phys', bio: 'bio', psych: 'psych', econ: 'soc', poli: 'soc', biz: 'biz', hum: 'hum', arts: 'arts', comm: 'comm', health: 'health', arch: 'arch' };
-  const PC_KO = { soc: '사회과학' };
+  // College Scorecard 졸업생 전공 비율 묶음 (tools/scorecard.py PC_KEYS 와 같은 순서, data.js 가 같이 줌)
+  // 앞 13개는 서로 겹치지 않아 학교 화면 막대에 쓰고, 뒤는 검색한 세부 전공용(인문학과 겹침)
+  const PC_KEYS = (typeof window !== 'undefined' && Array.isArray(window.PC_KEYS) && window.PC_KEYS.length) ? window.PC_KEYS
+    : ['cs', 'eng', 'math', 'phys', 'bio', 'psych', 'soc', 'biz', 'hum', 'arts', 'comm', 'health', 'arch'];
+  const PC_SHOW = PC_KEYS.slice(0, 13);
+  const PC_OF = Object.fromEntries(MAJOR_ROWS.map(r => [r[0], MAJOR_INFO[r[0]].pc.filter(k => PC_KEYS.includes(k))]));
+  const PC_KO = {
+    cs: '컴퓨터과학', eng: '공학', math: '수학/통계', phys: '물리/화학', bio: '생명과학', psych: '심리학', soc: '사회과학', biz: '경영',
+    hum: '인문학', arts: '예술', comm: '미디어', health: '보건/간호', arch: '건축', ag: '농학', env: '환경/자원', area: '지역/문화 연구',
+    edu: '교육', lang: '외국어/문학', law: '법학', engl: '영문학', multi: '학제간 전공', kin: '운동/여가', philo: '철학/종교', crim: '범죄/보안',
+    pubadm: '행정/사회복지', hist: '역사',
+  };
+
+  // 전공 검색: 한국어, 영어, 검색어, 한글 초성(ㄱㅅ → 경제 같은)으로 찾음
+  const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  const choOf = t => Array.from(t).map(ch => { const c = ch.charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? CHO[Math.floor(c / 588)] : ch; }).join('');
+  const mnorm = t => String(t || '').toLowerCase().replace(/[\s/().,'\-]/g, '');
+  function searchMajors(q, limit) {
+    const n = mnorm(q);
+    if (!n) return [];
+    const onlyCho = /^[ㄱ-ㅎ]+$/.test(n);
+    const out = [];
+    MAJOR_ROWS.forEach((r, i) => {
+      const m = MAJOR_INFO[r[0]];
+      const words = [m.ko, m.en, ...m.alias].map(mnorm);
+      let score = -1;
+      if (onlyCho) {
+        const c = choOf(mnorm(m.ko));
+        if (c.startsWith(n)) score = 3; else if (c.includes(n)) score = 1;
+      } else {
+        for (const w of words) {
+          if (w === n) { score = Math.max(score, 5); }
+          else if (w.startsWith(n)) score = Math.max(score, 4);
+          else if (w.includes(n)) score = Math.max(score, 2);
+        }
+      }
+      if (score >= 0) out.push({ k: r[0], score, i });
+    });
+    out.sort((a, b) => b.score - a.score || a.i - b.i);
+    return out.slice(0, limit || 12).map(x => x.k);
+  }
 
   // 한 전공이 이 학교에 있는지: { has: true|false|null, src: 'school'|'sc', share }
   // 학교 조사 자료(majors)가 먼저, 없으면 졸업생 전공 비율(0%면 없음으로 봄)
   function majorState(s, k) {
     const m = s.majors && s.majors[k];
     if (m && m.offered) return { has: HAS.includes(m.offered), src: 'school', m };
-    const pk = PC_OF[k];
-    if (pk && Array.isArray(s.pc)) {
-      const v = s.pc[PC_KEYS.indexOf(pk)];
-      if (v != null) return { has: v > 0, src: 'sc', share: v, group: pk };
+    const pks = PC_OF[k] || [];
+    if (pks.length && Array.isArray(s.pc)) {
+      const vals = pks.map(pk => s.pc[PC_KEYS.indexOf(pk)]).filter(v => v != null);
+      if (vals.length) {
+        const share = Math.round(vals.reduce((a, b) => a + b, 0) * 100) / 100;
+        const info = MAJOR_INFO[k] || {};
+        return { has: share > 0, src: 'sc', share, group: pks[0], groups: pks, exact: !!info.exact };
+      }
     }
     return { has: null };
   }
@@ -469,11 +616,13 @@
     const add = (v, t, pts) => { score += pts; if (t) reasons.push({ t, v }); };
     const keys = p.majors || [];
     if (keys.length) {
-      const mh = majorHas(s, keys);
-      if (mh === true) {
-        const k = keys.find(x => majorState(s, x).has === true);
-        add(1, `${MAJOR_KO[k]} 있음`, 20);
-      } else if (mh === false) add(-1, '고른 전공이 없음', -45);
+      const states = keys.map(k => [k, majorState(s, k)]);
+      const sure = states.find(([, r]) => r.has === true && (r.src === 'school' || r.exact));
+      const near = states.find(([, r]) => r.has === true);
+      if (sure) add(1, `${MAJOR_KO[sure[0]]} 있음`, 20);
+      else if (near) add(1, `${MAJOR_KO[near[0]]} 관련 분야 있음`, 10);
+      else if (states.some(([, r]) => r.has === false && r.src === 'school')) add(-1, '고른 전공이 없음', -45);
+      else if (states.some(([, r]) => r.has === false)) add(-1, '고른 전공 쪽 졸업생 없음', -30);
     }
     const loc = s.loc || {};
     if (p.regions && p.regions.length && loc.region) {
@@ -594,8 +743,8 @@
   const api = {
     EARLY, RESTRICT, BINDING, ORDER, SLOTS, TIERS, parse, shifted, dday, md, notifyKo, plan, sortPlans, check, slotOf,
     wouldConflict, satOf, submitAdvice, sectionPos, chance, balance, scenarios, chars, words,
-    monthOf, satCountsForEarly, FEES, usesCSS, appCost, MAJORS, MAJOR_KO, majorHas, majorRate, rankNum, vsRef, ucasCheck, ukChance,
-    DATA_YEAR, setShift, getShift, seasonOf, PC_KEYS, PC_OF, PC_KO, majorState, fit, REGION_KO, SIZE_KO, SET_KO, SIZE_OF,
+    monthOf, satCountsForEarly, FEES, usesCSS, appCost, MAJORS, MAJOR_KO, MAJOR_INFO, MAJOR_POP, searchMajors, majorHas, majorRate, rankNum, vsRef, ucasCheck, ukChance,
+    DATA_YEAR, setShift, getShift, seasonOf, PC_KEYS, PC_SHOW, PC_OF, PC_KO, majorState, fit, REGION_KO, SIZE_KO, SET_KO, SIZE_OF,
     toKst, deadlineRule, kstLabel, ics,
   };
   root.Core = api;

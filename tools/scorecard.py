@@ -40,10 +40,14 @@ EXCLUDE = re.compile(r"^United States (Naval|Military|Air Force|Coast Guard|Merc
 TERRITORY = {"PR", "GU", "VI", "AS", "MP", "FM", "MH", "PW"}
 
 # 전공 묶음 -> CIP 2자리 (졸업생 비율 PCIP 합)
-PC_KEYS = ["cs", "eng", "math", "phys", "bio", "psych", "soc", "biz", "hum", "arts", "comm", "health", "arch"]
+# 앞 13개는 학교 화면 막대에 쓰는 겹치지 않는 묶음, 뒤는 관심 전공 검색용 세부 묶음(hum 과 겹침)
+PC_KEYS = ["cs", "eng", "math", "phys", "bio", "psych", "soc", "biz", "hum", "arts", "comm", "health", "arch",
+           "ag", "env", "area", "edu", "lang", "law", "engl", "multi", "kin", "philo", "crim", "pubadm", "hist"]
 PC_CIP = {
     "cs": ["11"], "eng": ["14"], "math": ["27"], "phys": ["40"], "bio": ["26"], "psych": ["42"], "soc": ["45"],
     "biz": ["52"], "hum": ["05", "16", "23", "24", "38", "54"], "arts": ["50"], "comm": ["09"], "health": ["51"], "arch": ["04"],
+    "ag": ["01"], "env": ["03"], "area": ["05"], "edu": ["13"], "lang": ["16"], "law": ["22"], "engl": ["23"],
+    "multi": ["30"], "kin": ["31"], "philo": ["38"], "crim": ["43"], "pubadm": ["44"], "hist": ["54"],
 }
 
 
@@ -132,7 +136,7 @@ def main():
                 vals = [fl(row, f"PCIP{c}") for c in PC_CIP[k]]
                 if any(v is not None for v in vals):
                     have = True
-                pcs.append(round(sum(v for v in vals if v is not None) * 100, 1))
+                pcs.append(round(sum(v for v in vals if v is not None) * 100, 2))  # 졸업생이 아주 적은 전공도 0이 되지 않게 소수 둘째 자리
             loc = row["LOCALE"] or ""
             out.append({
                 "u": unit,

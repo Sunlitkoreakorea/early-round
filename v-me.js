@@ -35,7 +35,7 @@
               <span class="lbl">국적</span>${F.citizen()}
             </section>
             <section class="card2"><h3>점수</h3>${F.scores()}</section>
-            <section class="card2"><h3>관심 전공 <span class="fine">누른 순서가 1지망</span></h3>${F.majors()}</section>
+            <section class="card2"><h3>관심 전공 <span class="fine">고른 순서가 1지망</span></h3>${F.majors()}</section>
             <section class="card2"><h3>재정지원과 예산</h3>${F.aid()}</section>
             <section class="card2"><h3>원하는 학교</h3>${F.prefs()}</section>
             <section class="card2">
@@ -87,7 +87,10 @@
       });
       root.addEventListener('input', e => { E.profileInput(e.target); });
       root.addEventListener('change', e => { if (E.profileChange(e.target)) { E.save(); E.render(); } });
-      root.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('[data-num]')) e.target.blur(); });
+      root.addEventListener('keydown', e => {
+        if (E.profileKey(e)) { E.save(); E.render(); return; }
+        if (e.key === 'Enter' && e.target.matches('[data-num]')) e.target.blur();
+      });
     },
   };
 })();

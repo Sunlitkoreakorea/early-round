@@ -18,6 +18,31 @@
       <div class="step"><button type="button" data-sat="${key}" data-d="-10" aria-label="${label} 10 내리기">−</button><b>${val ?? '—'}</b><button type="button" data-sat="${key}" data-d="10" aria-label="${label} 10 올리기">＋</button></div></div>`;
   }
 
+  /* ───── 관심 전공 고르기: 고른 것(순서대로) + 검색창 + 결과 ───── */
+  let majQ = '';
+  const mko = k => C.MAJOR_KO[k] || k;
+  function majSelHtml() {
+    const sel = st.profile.majors || [];
+    return sel.map((k, i) => `<button type="button" class="mchip on" data-major="${k}" aria-label="${esc(mko(k))} 빼기"><b>${i + 1}</b>${esc(mko(k))}<span class="mx" aria-hidden="true">×</span></button>`).join('');
+  }
+  function majResHtml() {
+    const sel = st.profile.majors || [];
+    const q = majQ.trim();
+    const keys = q ? C.searchMajors(q, 12) : C.MAJOR_POP.filter(k => !sel.includes(k));
+    if (!keys.length) return q ? '<span class="fine">찾는 전공이 없어요</span>' : '';
+    return keys.map(k => {
+      const on = sel.includes(k);
+      const info = C.MAJOR_INFO[k] || {};
+      return `<button type="button" class="mchip${on ? ' on' : ''}" data-major="${k}">${on ? `<b>${sel.indexOf(k) + 1}</b>` : ''}${esc(mko(k))}${q && info.en ? `<small>${esc(info.en)}</small>` : ''}</button>`;
+    }).join('');
+  }
+  function majRefocus() {
+    setTimeout(() => {
+      const q = document.querySelector('.majQ');
+      if (q) { q.focus(); const n = q.value.length; try { q.setSelectionRange(n, n); } catch (e) { /* search 칸은 못 하는 브라우저도 있음 */ } }
+    }, 0);
+  }
+
   /* ───── 조각 ───── */
   const F = {
     grade() {
@@ -48,11 +73,12 @@
         </div>`;
     },
     majors() {
-      const p = st.profile;
-      return `<div class="majChips">${C.MAJORS.map(([k, l]) => {
-        const i = (p.majors || []).indexOf(k);
-        return `<button type="button" class="mchip${i >= 0 ? ' on' : ''}" data-major="${k}">${i >= 0 ? `<b>${i + 1}</b>` : ''}${l}</button>`;
-      }).join('')}</div>`;
+      const sel = st.profile.majors || [];
+      return `<div class="majPick">
+        ${sel.length ? `<div class="majChips majSel">${majSelHtml()}</div>` : ''}
+        <div class="qWrap"><input type="search" class="q majQ" data-majq value="${esc(majQ)}" placeholder="전공 검색 (경제, 신경, design)" autocomplete="off" enterkeyhint="done" aria-label="전공 검색"></div>
+        <div class="majChips majRes">${majResHtml()}</div>
+      </div>`;
     },
     aid() {
       const p = st.profile;
@@ -95,6 +121,8 @@
     if (mj) {
       const k = mj.dataset.major;
       p.majors = p.majors.includes(k) ? p.majors.filter(x => x !== k) : p.majors.concat(k);
+      // 검색 중에 골랐으면 다시 그린 뒤에도 검색창에 커서를 둠 (여러 개 이어서 고르기)
+      if (majQ.trim() && mj.closest('.majRes')) majRefocus();
       return true;
     }
     const me = t.closest('[data-me]');
@@ -102,8 +130,14 @@
     return false;
   }
 
-  // 숫자 칸: 칠 때마다 저장, 화면은 그대로
+  // 숫자 칸: 칠 때마다 저장, 화면은 그대로 / 전공 검색: 결과만 바꿈
   function input(el) {
+    if (el.matches('[data-majq]')) {
+      majQ = el.value;
+      const res = el.closest('.majPick') && el.closest('.majPick').querySelector('.majRes');
+      if (res) res.innerHTML = majResHtml();
+      return true;
+    }
     if (!el.matches('[data-num]')) return false;
     const k = el.dataset.num;
     const raw = el.value.trim().replace(',', '.');
@@ -111,6 +145,18 @@
     const ok = k === 'gpa' ? /^\d(\.\d{0,3})?$/.test(raw) && Number(raw) <= 5 : /^\d{1,3}$/.test(raw) && Number(raw) <= 120;
     el.classList.toggle('bad', !ok);
     if (ok) { st.profile[k] = k === 'gpa' ? Math.round(Number(raw) * 1000) / 1000 : Number(raw); E.save(false); }
+    return true;
+  }
+  // 전공 검색창에서 Enter: 아직 안 고른 첫 결과를 넣고 검색어를 비움 (처리했으면 true, 그리면 됨)
+  function key(e) {
+    if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229 || !e.target.matches('[data-majq]')) return false; // 한글 조합 중 Enter는 글자 확정용
+    e.preventDefault();
+    const sel = st.profile.majors;
+    const k = C.searchMajors(majQ, 12).find(x => !sel.includes(x));
+    if (!k) return false;
+    st.profile.majors = sel.concat(k);
+    majQ = '';
+    majRefocus();
     return true;
   }
   function change(el) {
@@ -124,7 +170,7 @@
     ['몇 학년이에요?', () => F.grade()],
     ['국적', () => F.citizen()],
     ['점수 <span class="fine">아직 없으면 넘어가요</span>', () => F.scores()],
-    ['관심 전공 <span class="fine">누른 순서가 1지망</span>', () => F.majors()],
+    ['관심 전공 <span class="fine">고른 순서가 1지망</span>', () => F.majors()],
     ['원하는 학교', () => `${F.aid()}${F.prefs()}`],
   ];
 
@@ -157,6 +203,7 @@
       };
       parts.forEach(el => el.addEventListener('click', onClick));
       parts[0].addEventListener('input', e => { input(e.target); });
+      parts[0].addEventListener('keydown', e => { if (key(e)) { E.save(); openOnboard(n); E.render(); } });
       parts[0].addEventListener('change', e => { if (change(e.target)) { E.save(); openOnboard(n); E.render(); } });
     }, { cls: 'onb', closeLabel: '나중에', top: true, onClose: () => { finish(); E.render(); } });
   }
@@ -164,6 +211,7 @@
   E.profileForm = F;
   E.profileClick = click;
   E.profileInput = input;
+  E.profileKey = key;
   E.profileChange = change;
   E.openOnboard = openOnboard;
 })();

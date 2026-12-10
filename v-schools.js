@@ -20,7 +20,7 @@
     cogsci: '인지과학', interview: '인터뷰', english: '영어 시험', testing: '시험', testingNote: '시험', ed2Elsewhere: '다른 학교 ED2',
     publicEA: '공립 EA', commonApp: '커먼앱', aidForms: '재정 서류', notifyDate: '발표일', earlyRule: '얼리 규칙', rank: '세계 순위',
   };
-  const PC_NAME = { cs: '컴퓨터과학', eng: '공학', math: '수학/통계', phys: '물리/화학', bio: '생명과학', psych: '심리학', soc: '사회과학', biz: '경영', hum: '인문학', arts: '예술', comm: '미디어', health: '보건/간호', arch: '건축' };
+  const PC_NAME = C.PC_KO;
   const SET_TXT = { city: '도시', suburb: '교외', town: '소도시', rural: '시골' };
 
   // 확인 못 한 칸 이름을 한국어로
@@ -386,7 +386,7 @@
     const keys = st.profile.majors || [];
     if (!keys.length) {
       if (!Array.isArray(s.pc)) return '';
-      const top = C.PC_KEYS.map((k, i) => [k, s.pc[i]]).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      const top = C.PC_SHOW.map((k, i) => [k, s.pc[i]]).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
       if (!top.length) return '';
       return `<section class="sec"><h3>졸업생이 많은 분야 <a class="fine lnk" href="#me">관심 전공 고르기</a></h3>
         <div class="pcBars">${top.map(([k, v]) => `<div class="pcb"><span>${PC_NAME[k]}</span><i style="width:${Math.min(100, v * 2.5)}%"></i><b>${v}%</b></div>`).join('')}</div></section>`;
@@ -404,8 +404,10 @@
         return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td>${off}${m.name && m.offered !== 'none' ? ` <span class="mname">${esc(m.name)}</span>` : ''}${bits ? `<div class="sub">${bits}</div>` : ''}${m.note ? `<div class="sub fine">${esc(m.note)}</div>` : ''}</td></tr>`;
       }
       if (r.src === 'sc') {
-        const grp = C.PC_KO[r.group] ? ` (${C.PC_KO[r.group]} 전체)` : '';
-        return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td><span class="off off-${r.has ? 'major' : 'none'}">${r.has ? '있음' : '졸업생 없음'}</span> <span class="fine">졸업생 중 ${r.share}%${grp}</span></td></tr>`;
+        // 묶음이 곧 그 전공이면 '있음', 넓은 묶음(사회과학 안의 경제학 등)이면 '관련 분야 있음'
+        const names = (r.groups || [r.group]).map(g => C.PC_KO[g]).filter(Boolean).join(', ');
+        const lbl = !r.has ? '졸업생 없음' : r.exact ? '있음' : '관련 분야 있음';
+        return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td><span class="off off-${r.has ? (r.exact ? 'major' : 'track') : 'none'}">${lbl}</span> <span class="fine">졸업생 중 ${r.exact ? '' : `${esc(names)} `}${r.share}%</span></td></tr>`;
       }
       return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td><span class="fine">자료 없음 (학교 전공 목록 확인)</span></td></tr>`;
     }).join('');

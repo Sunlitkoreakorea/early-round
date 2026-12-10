@@ -283,6 +283,23 @@ assert.strictEqual(C.vsRef('unranked', '56'), null);
   const s = { pc: [10, 0, 1, 1, 5, 4, 8, 0, 6, 2, 0, 0, 0] };
   assert.strictEqual(C.majorHas(s, ['cs']), true);
   assert.strictEqual(C.majorHas(s, ['eng']), false);
-  assert.strictEqual(C.majorHas(s, ['neuro']), null);
+  // 신경과학은 묶음이 여럿(생명, 심리, 학제간)이라 하나라도 있으면 '관련 분야 있음'
+  assert.strictEqual(C.majorHas(s, ['neuro']), true);
+  assert.strictEqual(C.majorState(s, 'neuro').exact, false);
+  assert.strictEqual(C.majorState(s, 'cs').exact, true);
+  // 이 시험의 13칸 자료엔 외국어 묶음이 없어 모름
+  assert.strictEqual(C.majorHas(s, ['ling']), null);
+  const fr = C.fit(s, { majors: ['neuro'] }, { tier: 2 }).reasons.map(r => r.t);
+  assert.ok(fr.includes('신경과학 관련 분야 있음'));
+  assert.ok(C.fit(s, { majors: ['eng'] }, { tier: 2 }).reasons.some(r => r.t === '고른 전공 쪽 졸업생 없음'));
+  // 전공 검색: 한국어, 영어, 검색어, 초성
+  assert.strictEqual(C.searchMajors('경제')[0], 'econ');
+  assert.strictEqual(C.searchMajors('Neuro')[0], 'neuro');
+  assert.ok(C.searchMajors('ㄱㅈ').includes('econ'));
+  assert.ok(C.searchMajors('뇌').includes('neuro'));
+  assert.ok(C.searchMajors('machine learning').includes('ai'));
+  assert.deepStrictEqual(C.searchMajors('   '), []);
+  assert.strictEqual(new Set(C.MAJORS.map(m => m[0])).size, C.MAJORS.length);
+  assert.ok(C.MAJORS.length >= 90);
 }
 console.log('core tests passed');

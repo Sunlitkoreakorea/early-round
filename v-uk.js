@@ -14,7 +14,8 @@
       const c = oxList(s.id).find(x => x.key === key.slice(3));
       return c ? Object.assign({ test: c.test, interview: c.interview, url: c.url }, c) : null;
     }
-    return s.courses && s.courses[key];
+    const uk = (C.MAJOR_INFO[key] && C.MAJOR_INFO[key].uk) || key;
+    return s.courses && (s.courses[key] || s.courses[uk]);
   }
   const shiftNote = () => { const n = C.getShift(); return n ? `2027 입학 날짜를 ${n}년 뒤로 옮긴 예상` : '2027 입학 시즌'; };
   const ukById = id => ukAll().find(s => s.id === id);
@@ -30,7 +31,8 @@
     const seen = new Set();
     const out = [];
     for (const k of keys) {
-      const c = s.courses && s.courses[k];
+      const uk = (C.MAJOR_INFO[k] && C.MAJOR_INFO[k].uk) || k;
+      const c = s.courses && (s.courses[k] || s.courses[uk]);
       if (!c || !c.name) continue;
       const id = `${c.name}|${c.ucas || ''}`;
       if (seen.has(id)) continue;
