@@ -269,6 +269,14 @@ def main():
         if missing or extra:
             raise SystemExit(f"{name}: id 확인 필요 missing={missing} extra={extra}")
 
+    # 옥스브리지 과정 통계와 영국 입학시험도 영국 대조(verify-UK*)로 고칠 수 있게 미리 읽음
+    oxb = load_json("uk-oxbridge.json") or {}
+    uk_tests = load_json("uk-tests.json") or []
+    uk_target = dict(uks)
+    uk_target["oxbridge"] = oxb
+    for i, t in enumerate(uk_tests):
+        uk_target[f"uk-test:{i}"] = t
+
     # 두 번째 대조 결과 반영
     applied = []
     verified = {}
@@ -303,7 +311,7 @@ def main():
             stats[sid] = fill
             verified.setdefault(sid, {})["stats"] = "filled"
             applied.append(f"{f.name}: {sid} 통계 채움")
-        target = {"req": reqs, "policy": policies, "summer": summer, "cand": cands, "pub": pubs, "maj": majs, "uk": uks,
+        target = {"req": reqs, "policy": policies, "summer": summer, "cand": cands, "pub": pubs, "maj": majs, "uk": uk_target,
                   "deep": deeps, "intl": intls}.get(kind, stats)
         for c in v.get("corrections", []):
             sid = ALIAS.get(c["id"], c["id"])
@@ -520,6 +528,7 @@ def main():
     snu = ranks.get("snu") or {}
     rank_ref = {"qs": snu.get("qs"), "the": snu.get("the")}
 
+    uk_new = {o["id"] for o in (load_json("uk-3.json") or [])}
     uk_out = []
     for sid, u in uks.items():
         # 순위 표기 통일: "2 (joint with Stanford)" -> "=2"
@@ -529,7 +538,8 @@ def main():
                 m = re.match(r"^=?(\d+)\s*\(joint.*\)$", v.strip(), re.I)
                 if m:
                     u["rank"][k] = "=" + m.group(1)
-        u["checked"] = CHECKED
+        # 12월에 새로 모은 영국 학교(uk-3)는 그날 확인
+        u["checked"] = DEEP_CHECKED if sid in uk_new else CHECKED
         u["verified"] = verified.get(sid, {}).get("uk")
         uk_out.append(u)
 
@@ -600,6 +610,7 @@ def main():
             u["ko"] = ko[u["id"]]
 
     intl = list(intls.values())
+    intl_new = {o["id"] for o in ((intl2.get("new") if isinstance(intl2, dict) else None) or [])}
     extra_intl = {e["id"]: e for e in ((intl2.get("extra") if isinstance(intl2, dict) else None) or [])}
     for o in intl:
         e = extra_intl.get(o["id"])
@@ -607,11 +618,14 @@ def main():
             for k in ("lat", "lon", "rank"):
                 if e.get(k) is not None:
                     o[k] = e[k]
-        o["verified"] = verified.get(o["id"], {}).get("intl")
+        # 12월 대조는 새 4곳만 전부 봤고, 원래 10곳은 순위와 좌표만 봤음: 원래 10곳엔 '확인됨' 표시를 붙이지 않음
+        if o["id"] in intl_new:
+            o["verified"] = verified.get(o["id"], {}).get("intl")
+            o["checked"] = DEEP_CHECKED
+        else:
+            o["verified"] = None
         if ko.get(o["id"]):
             o["ko"] = ko[o["id"]]
-    oxb = load_json("uk-oxbridge.json") or {}
-    uk_tests = load_json("uk-tests.json") or []
     # 대조 정정이 원래 문장을 덮어쓴 것을 합쳐서 다시 씀
     SUMMER_PATCH = {
         "harvard-ssp": {"deadlineNote": "Early Jan 13, 2027 (opens Dec 1, 2026); regular and international Feb 10, 2027; "

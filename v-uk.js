@@ -21,6 +21,9 @@
   const keysOf = () => ((st.profile.majors && st.profile.majors.length) ? st.profile.majors : C.MAJORS.map(m => m[0]));
   const inUcas = (sid, key) => (st.ucas || []).some(x => x.school === sid && x.course === key);
   const due = s => (s.deadline ? C.shifted(s.deadline) : null);
+  // 과정별 자료가 없는 학교(12월에 넓힌 영국 학교들)는 학교 단위로 UCAS 칸에 넣음
+  const noCourses = s => !oxList(s.id).length && !(s.courses && Object.keys(s.courses).length);
+  const courseLabel = (c, key) => (c ? c.name : key === 'any' ? '과정 고르기 전' : key);
 
   // 고른 전공에 맞는 과정 (같은 과정이 여러 전공에 걸치면 한 번만)
   function coursesOf(s, keys) {
@@ -119,7 +122,7 @@
         <div class="title"><h2>${esc(s.name)}</h2><p class="full">${esc(s.full || '')}<span class="loc">${esc(s.city || '')}, 영국</span></p></div>
         ${s.url ? `<a class="ext" href="${esc(s.url)}" target="_blank" rel="noopener">입학처 ↗</a>` : ''}
       </div>
-      <div class="acts"><button type="button" class="saveBtn${st.saved[s.id] ? ' on' : ''}" data-xsave="${esc(s.id)}">${st.saved[s.id] ? '♥ 내 목록에 있음' : '♡ 내 목록에 넣기'}</button></div>
+      <div class="acts"><button type="button" class="saveBtn${st.saved[s.id] ? ' on' : ''}" data-xsave="${esc(s.id)}">${st.saved[s.id] ? '♥ 내 목록에 있음' : '♡ 내 목록에 넣기'}</button>${noCourses(s) ? `<button type="button" class="ghostBtn${inUcas(s.id, 'any') ? ' onBtn' : ''}" data-ucas-add="${esc(s.id)}" data-ucas-key="any">${inUcas(s.id, 'any') ? 'UCAS에서 빼기' : 'UCAS에 넣기'}</button>` : ''}</div>
       <section class="sec">
         <h3>UCAS 마감 <span class="fine">${shiftNote()}</span></h3>
         <div class="facts"><span class="fact"><b>${d ? `${d.getMonth() + 1}월 ${d.getDate()}일` : '미확인'}</b></span>${d ? `<span class="fact">${ddTxt(C.dday(d, E.today()))}</span>` : ''}${s.oxbridge ? '<span class="fact no">Oxford와 Cambridge 중 하나만</span>' : ''}</div>
@@ -169,7 +172,7 @@
     for (const [k, label] of [['qs', 'QS 2027'], ['the', 'THE 2027']]) {
       if (rk[k] == null) continue;
       const cmp = C.vsRef(rk[k], ref[k]);
-      tiles.push(`<div class="tile"><div class="tk">${label} 세계 순위</div><div class="tv">${esc(String(rk[k]).replace(/^=/, '공동 '))}${/^\D/.test(String(rk[k])) ? '' : '위'}</div><div class="ts">${cmp ? vs[cmp] : ''}</div></div>`);
+      tiles.push(`<div class="tile"><div class="tk">${label} 세계 순위</div><div class="tv">${esc(String(rk[k]).replace(/^=/, '공동 '))}${/^=?\d+$/.test(String(rk[k])) || /^\d/.test(String(rk[k])) ? '위' : ''}</div><div class="ts">${cmp ? vs[cmp] : ''}</div></div>`);
     }
     const d = o.deadline && /^\d{4}-\d{2}-\d{2}$/.test(o.deadline) ? C.parse(o.deadline) : null;
     if (d) tiles.push(`<div class="tile"><div class="tk">마감</div><div class="tv">${d.getFullYear()}. ${C.md(d)}</div><div class="ts">${esc(o.cycle || '')}</div></div>`);
@@ -209,7 +212,7 @@
       return `<div class="card" data-go="${esc(s.id)}" role="link" tabindex="0">
         <div class="top"><span class="chip t-REA">UCAS</span></div>
         <div class="nm">${esc(s.name)}</div>
-        <div class="meta"><span>${esc(c ? c.name : x.course)}</span></div>
+        <div class="meta"><span>${esc(courseLabel(c, x.course))}</span></div>
         <div class="meta"><b>${d ? C.md(d) : ''}</b><span>${d ? ddTxt(C.dday(d, E.today())) : ''}</span>${tierChip(ch.tier, ch.label)}</div>
         <button type="button" class="rm" data-ucas-rm="${esc(s.id)}|${esc(x.course)}" aria-label="빼기">×</button>
       </div>`;
@@ -217,7 +220,7 @@
     return `<section class="slot">
       <header><h3>UCAS (영국)</h3><span>최대 5개, ${list.length}/5</span></header>
       ${issues.length ? `<ul class="issues">${issues.map(i => `<li class="${i.level}">${esc(i.msg)}</li>`).join('')}</ul>` : ''}
-      <div class="cards">${cards}${list.length < 5 ? '<button type="button" class="addCard" data-ucas-pick>+ 과정</button>' : ''}</div>
+      <div class="cards">${cards}${list.length < 5 ? '<button type="button" class="addCard" data-ucas-pick>+ 추가</button>' : ''}</div>
     </section>`;
   }
 
@@ -227,12 +230,16 @@
       for (const s of ukAll()) {
         for (const [k, c] of coursesOf(s, keysOf())) rows.push({ s, k, c, on: inUcas(s.id, k), ch: C.ukChance(s, c, st.profile) });
       }
+      // 과정 자료가 없는 학교는 학교 단위로 (목록 뒤쪽)
+      for (const s of ukAll()) {
+        if (noCourses(s)) rows.push({ s, k: 'any', c: { name: courseLabel(null, 'any') }, on: inUcas(s.id, 'any'), ch: C.ukChance(s, null, st.profile) });
+      }
       const body = rows.length ? rows.map(r => `<button type="button" class="pick${r.on ? ' on' : ''}" data-up="${esc(r.s.id)}" data-uk="${r.k}">
           <span class="box">${r.on ? '✓' : ''}</span>
           <span><span class="nm">${esc(r.s.name)}</span><span class="sub"> ${esc(r.c.name)}</span></span>
           <span></span>${tierChip(r.ch.tier, r.ch.label)}
         </button>`).join('') : '<p class="empty">과정 자료가 없어요</p>';
-      E.openSheet('UCAS 과정 고르기', `<div class="body">${body}</div>`, sh => {
+      E.openSheet('UCAS 학교, 과정 고르기', `<div class="body">${body}</div>`, sh => {
         sh.querySelectorAll('[data-up]').forEach(b => b.addEventListener('click', () => { toggle(b.dataset.up, b.dataset.uk); draw(); }));
       });
     };
