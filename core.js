@@ -275,6 +275,42 @@
     ['journalism', '저널리즘', 'Journalism', '기자|언론', 'comm', '', 'comm'],
     ['landscape', '조경', 'Landscape Architecture', '조경', 'arch', ''],
   ];
+  // 전공 -> 연방 전공별 자료(Field of Study)의 CIP 코드. '바로|관련' 순, 2자리는 그 분야 전체, 4자리는 그 과정
+  // 바로 맞는 과정이 있으면 '있음', 관련 과정만 있으면 '관련 분야 있음', 둘 다 없으면 '없음'(최근 학사 졸업생 없음)
+  const MAJOR_CIP = {
+    cs: '1101 1107|11', eng: '14|', math: '27|', phys: '40|', bio: '26|', neuro: '2615|4227 2601', cogsci: '3025|4227 3017',
+    psych: '42|', econ: '4506|5206 3039', poli: '4510 4509|3020', biz: '52|', hum: '05 16 23 24 38 54|', arts: '50|', comm: '09|',
+    health: '51|', arch: '0402|04',
+    ai: '|1101 1107', ds: '3070|1101 1107 2705 2706', infosci: '1104|1101 5212', cyber: '|1110 4304 1101 1107', stats: '2705 2706|2703',
+    applmath: '2703|2701', actuarial: '|5213 2703 2705', physics: '4008|4002', chem: '4005|', astro: '4002|4008', earth: '4006|4004',
+    ocean: '3032|4006 2613', envsci: '0301 3033|03 2613', ee: '1410 1447|', ce: '1409|1447 1101 1107', me: '1419|', cheme: '1407|',
+    civil: '1408 1414|', bme: '1405 1445|2612', aero: '1402|', mse: '1418 4010|', ie: '1435 1437|', robot: '1442|1419 1410',
+    nuclear: '1423|', molbio: '2602 2604 2605 2608|26', premed: '|26 40', predent: '|26 40', ecol: '2613|0301', pubhealth: '5122|51',
+    nursing: '5138|', pharm: '5120 2610|', nutri: '5131 1905 0110 3019|', kines: '3105|', pt: '|3105 5123', speech: '5102|',
+    vet: '0109|2607', agri: '01|', polsci: '4510|', ir: '4509 3020|', pubpol: '4404 4405|4510', ppe: '|3801 4510 4506',
+    finance: '5208|', acct: '5203|', marketing: '5214 0909|', entre: '5207|', hospitality: '5209|', sportmgmt: '|3105 5202',
+    soc: '4511|', anthro: '4502 4503|', geog: '4507|', urban: '0403 4512|', law: '2200|22 4510 3801 5401', crim: '4301 4504|',
+    socwork: '4407|', edu: '13|', ling: '1601|', english: '2301 2314|23', cwrite: '2313|2301', history: '54|', philo: '3801|38',
+    religion: '3802|39', classics: '1612|', lang: '16|', complit: '|1601 2314', eastasian: '1603|0501', area: '05|', gender: '|0502',
+    libarts: '2401 3000|24', music: '5009|', film: '5006|0907', theater: '5005|', dance: '5003|', design: '5004|', fineart: '5007|',
+    arthist: '|5007', game: '|5004 1108 5001', anim: '|5004 1108', fashion: '|5004 1909', journalism: '0904|09', landscape: '0406|',
+  };
+  const CIP_OF = Object.fromEntries(Object.entries(MAJOR_CIP).map(([k, v]) => {
+    const [a, b] = v.split('|');
+    return [k, { exact: a ? a.split(' ') : [], near: b ? b.split(' ') : [] }];
+  }));
+  // 학교의 "CIP4.졸업생,..." 문자열을 한 번만 풀어 둠
+  function cipMap(s) {
+    if (!s.cip) return null;
+    if (!s._cip) s._cip = s.cip.split(',').map(x => { const [c, n] = x.split('.'); return [c, Number(n) || 0]; });
+    return s._cip;
+  }
+  // 코드 묶음에 맞는 과정: { n: 연평균 졸업생 합, hit: 맞은 과정 수 }
+  function cipHits(list, pats) {
+    let n = 0, hit = 0;
+    for (const [c, v] of list) if (pats.some(p => c.startsWith(p))) { n += v; hit++; }
+    return { n, hit };
+  }
   const MAJOR_INFO = Object.fromEntries(MAJOR_ROWS.map(([k, ko, en, alias, pc, ex, uk], i) =>
     [k, { k, ko, en, alias: alias ? alias.split('|') : [], pc: pc ? pc.split(' ') : [], exact: ex === 'x', uk: uk || k, pop: i < 16 }]));
   const MAJORS = MAJOR_ROWS.map(r => [r[0], r[1]]);
@@ -328,6 +364,16 @@
   function majorState(s, k) {
     const m = s.majors && s.majors[k];
     if (m && m.offered) return { has: HAS.includes(m.offered), src: 'school', m };
+    // 연방 전공별 자료: 학교의 학사 과정 목록에서 찾음
+    const list = cipMap(s);
+    const cp = CIP_OF[k];
+    if (list && cp && (cp.exact.length || cp.near.length)) {
+      const a = cp.exact.length ? cipHits(list, cp.exact) : { hit: 0, n: 0 };
+      if (a.hit) return { has: true, src: 'fos', exact: true, n: a.n };
+      const b = cp.near.length ? cipHits(list, cp.near) : { hit: 0, n: 0 };
+      if (b.hit) return { has: true, src: 'fos', exact: false, n: b.n };
+      return { has: false, src: 'fos' };
+    }
     const pks = PC_OF[k] || [];
     if (pks.length && Array.isArray(s.pc)) {
       const vals = pks.map(pk => s.pc[PC_KEYS.indexOf(pk)]).filter(v => v != null);
@@ -618,10 +664,11 @@
     if (keys.length) {
       const states = keys.map(k => [k, majorState(s, k)]);
       const sure = states.find(([, r]) => r.has === true && (r.src === 'school' || r.exact));
+      // 학교 자료나 과정 목록에서 없다고 나온 건 확실한 편, 넓은 분야 비율로만 없다고 나온 건 덜 확실
       const near = states.find(([, r]) => r.has === true);
       if (sure) add(1, `${MAJOR_KO[sure[0]]} 있음`, 20);
       else if (near) add(1, `${MAJOR_KO[near[0]]} 관련 분야 있음`, 10);
-      else if (states.some(([, r]) => r.has === false && r.src === 'school')) add(-1, '고른 전공이 없음', -45);
+      else if (states.some(([, r]) => r.has === false && (r.src === 'school' || r.src === 'fos'))) add(-1, '고른 전공이 없음', -45);
       else if (states.some(([, r]) => r.has === false)) add(-1, '고른 전공 쪽 졸업생 없음', -30);
     }
     const loc = s.loc || {};
@@ -743,7 +790,7 @@
   const api = {
     EARLY, RESTRICT, BINDING, ORDER, SLOTS, TIERS, parse, shifted, dday, md, notifyKo, plan, sortPlans, check, slotOf,
     wouldConflict, satOf, submitAdvice, sectionPos, chance, balance, scenarios, chars, words,
-    monthOf, satCountsForEarly, FEES, usesCSS, appCost, MAJORS, MAJOR_KO, MAJOR_INFO, MAJOR_POP, searchMajors, majorHas, majorRate, rankNum, vsRef, ucasCheck, ukChance,
+    monthOf, satCountsForEarly, FEES, usesCSS, appCost, MAJORS, MAJOR_KO, MAJOR_INFO, MAJOR_POP, MAJOR_CIP, searchMajors, majorHas, majorRate, rankNum, vsRef, ucasCheck, ukChance,
     DATA_YEAR, setShift, getShift, seasonOf, PC_KEYS, PC_SHOW, PC_OF, PC_KO, majorState, fit, REGION_KO, SIZE_KO, SET_KO, SIZE_OF,
     toKst, deadlineRule, kstLabel, ics,
   };

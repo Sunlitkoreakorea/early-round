@@ -602,9 +602,14 @@ def main():
         x.pop("group", None)
         x.pop("dream", None)
     out.extend(broad)
+    # 전공별 연방 자료(Field of Study): 학교마다 학사 과정 CIP 4자리와 연평균 졸업생 (tools/fos.py)
+    fos = load_json("fos.json") or {}
     for x in out:
         if ko.get(x["id"]):
             x["ko"] = ko[x["id"]]
+        c = (fos.get("schools") or {}).get(x["id"])
+        if c:
+            x["cip"] = c
     for u in uk_out:
         if ko.get(u["id"]):
             u["ko"] = ko[u["id"]]
@@ -644,6 +649,7 @@ def main():
         f"window.DATA_CHECKED = '{CHECKED}';\n"
         f"window.SC_SOURCE = {J(sc.get('source'))};\n"
         "window.PC_KEYS = " + J(sc.get("pcKeys") or []) + ";\n"
+        f"window.FOS_SOURCE = {J(fos.get('source'))};\n"
         "window.SCHOOLS = " + J(out) + ";\n"
         "window.INTL_OPTS = " + J(intl) + ";\n"
         "window.SUMMER = " + J(summer_out) + ";\n"

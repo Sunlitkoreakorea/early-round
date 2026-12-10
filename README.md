@@ -23,6 +23,7 @@ KMLA 자료함(`kmla-profile/v1`)에 이름과 학년이 있으면 가져온다.
 ## 학교 자료
 
 - `tools/raw/scorecard.json`: 미국 교육부 College Scorecard(`python -I tools/scorecard.py <Most-Recent-Cohorts-Institution zip>`). 4년제, 운영 중, 합격률 있음, 공립은 학부생 1만 5천 이상이거나 학부생 800 이상이면서 합격률 60% 이하 또는 SAT 중간 합계 1250 이상. 자세한 학교는 늘 포함.
+- `tools/raw/fos.json`: 같은 곳의 전공별 자료(`python -I tools/fos.py <Most-Recent-Cohorts-Field-of-Study zip>`). 학교마다 학사 과정 CIP 4자리와 연평균 졸업생. 관심 전공이 학교에 있는지는 학교 조사 자료, 이 과정 목록, 넓은 분야 졸업생 비율 순으로 본다(전공별 코드는 core.js `MAJOR_CIP`).
 - `tools/raw/deep-*.json`, `schools-*.json`, `stats-*.json`, `req-*.json`, `pub-*.json`, `maj-*.json`: 자세한 학교(얼리 방식과 마감, 규칙, CDS 통계, 재정지원, 보충 에세이 요약, 전공)
 - `tools/raw/uk-*.json`, `uk-oxbridge.json`, `uk-tests.json`: 영국 대학, 옥스브리지 과정별 오퍼 비율, 입학시험
 - `tools/raw/cand-intl.json`, `intl-2.json`: 캐나다와 아시아

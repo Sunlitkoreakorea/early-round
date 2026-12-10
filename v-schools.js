@@ -403,6 +403,12 @@
         ].filter(Boolean).join(', ');
         return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td>${off}${m.name && m.offered !== 'none' ? ` <span class="mname">${esc(m.name)}</span>` : ''}${bits ? `<div class="sub">${bits}</div>` : ''}${m.note ? `<div class="sub fine">${esc(m.note)}</div>` : ''}</td></tr>`;
       }
+      if (r.src === 'fos') {
+        // 연방 전공별 자료: 학사 과정 목록에 그 과정이 있는지와 연평균 졸업생
+        const lbl = !r.has ? '없음' : r.exact ? '있음' : '관련 분야 있음';
+        const sub = !r.has ? '최근 학사 졸업생 없음' : `${r.exact ? '' : '관련 과정 '}졸업생 연 ${E.num(r.n)}명`;
+        return `<tr><td class="mk">${C.MAJOR_KO[k]}</td><td><span class="off off-${r.has ? (r.exact ? 'major' : 'track') : 'none'}">${lbl}</span> <span class="fine">${sub}</span></td></tr>`;
+      }
       if (r.src === 'sc') {
         // 묶음이 곧 그 전공이면 '있음', 넓은 묶음(사회과학 안의 경제학 등)이면 '관련 분야 있음'
         const names = (r.groups || [r.group]).map(g => C.PC_KO[g]).filter(Boolean).join(', ');

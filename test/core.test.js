@@ -292,6 +292,14 @@ assert.strictEqual(C.vsRef('unranked', '56'), null);
   const fr = C.fit(s, { majors: ['neuro'] }, { tier: 2 }).reasons.map(r => r.t);
   assert.ok(fr.includes('신경과학 관련 분야 있음'));
   assert.ok(C.fit(s, { majors: ['eng'] }, { tier: 2 }).reasons.some(r => r.t === '고른 전공 쪽 졸업생 없음'));
+  // 연방 전공별 자료(학사 과정 목록)가 있으면 그걸 먼저: 경제학 4506, 인지과학 3025, 간호 5138 없음
+  const f = { pc: s.pc, cip: '1107.300,2615.15,3025.55,4506.14,4227.3' };
+  assert.deepStrictEqual(C.majorState(f, 'econ'), { has: true, src: 'fos', exact: true, n: 14 });
+  assert.strictEqual(C.majorState(f, 'cogsci').n, 55);
+  assert.deepStrictEqual(C.majorState(f, 'nursing'), { has: false, src: 'fos' });
+  assert.strictEqual(C.majorState(f, 'ai').exact, false);
+  assert.ok(C.fit(f, { majors: ['nursing'] }, { tier: 2 }).reasons.some(r => r.t === '고른 전공이 없음'));
+  assert.ok(C.fit(f, { majors: ['ai'] }, { tier: 2 }).reasons.some(r => r.t === '인공지능 관련 분야 있음'));
   // 전공 검색: 한국어, 영어, 검색어, 초성
   assert.strictEqual(C.searchMajors('경제')[0], 'econ');
   assert.strictEqual(C.searchMajors('Neuro')[0], 'neuro');
