@@ -1,0 +1,69 @@
+{
+  "checked": {
+    "waterloo": "ok: uwaterloo.ca confirms the fall 2027 deadlines (2027-02-01 general, docs 2027-02-15; Engineering 2027-01-15, docs and AIF 2027-02-01, online interview; Optometry 2026-11-12; Pharmacy 2027-01-06), the same deadlines for international applicants, the US-system rules for CS (AP Calculus 4+, 90%, AIF, SAT/ACT not required, regional accreditation) and Mech Eng (AP Calc + AP Physics, 88% over six courses, AIF + interview), the English rules, and the Sept 2026 fee estimates (CS 73k, Eng 75k, Arts 58k, Sci 54k, co-op 836). The only fix is the PTE subscores. Ranks: THE 2027 178th (THE profile page); QS 2027 #113 (Waterloo ranking page), tie '=' only on a mirror (xuanxiao.org, topuniversities.com 403). Scholarships and appOpen not re-checked",
+    "waseda": "partial: waseda.jp confirms the single window 2027-01-07 10:00 to 2027-01-28 17:00 JST, the SILS early round (closes 2027-01-12, results 03-09 / 04-13, 150 places), the six schools and their programs, no test minimums, PSE rules (math required, AP only as transcript, same-sitting scores, TOEFL/IELTS with exemption for 3 of 4 years in English) and Science and Engineering rules (math/physics/chemistry, ACT Science section required). Wrong: 'September entry only' (SILS also runs an AO April Entry (Overseas)). Not confirmed: AY2027 tuition (the tuition PDF returned 403; the HTML tuition page only links to a PDF). Ranks: THE 2027 801-1000 (THE profile page); QS 2027 =201 only from a mirror (xuanxiao.org, topuniversities.com 403)",
+    "keio": "ok: keio.ac.jp confirms PEARL rounds I/II/III (2026-10-21 to 12-02 15:00, results 2027-01-25; 12-04 to 2027-01-27, results 03-04; 02-24 to 04-07, results 05-24), about 100 places, SAT or IB required, ACT dropped from Sept 2027 entry, no superscore, TOEFL/IELTS required from all applicants including native speakers, fee JPY 35,000; GIGA Winter AO 2026-12-08 to 2027-01-22, results 2027-03-12; AY2027 fee table (Econ 1,558,350 then 1,358,250; Policy Mgmt / Env and Info 1,841,350 then 1,641,250). City fixed from the PEARL FAQ (Hiyoshi then Mita). GIGA places and test rules are in the guidebook, not re-read. Ranks: THE 2027 801-1000 (THE profile page); QS 2027 =213 only from a mirror (xuanxiao.org, topuniversities.com 403)",
+    "utokyo-peak": "ok: the College of Arts and Sciences notice (PDF, May 2025) confirms PEAK takes its last new students in fall 2026 and that the new UTokyo College of Design carries on its mission; design.adm.u-tokyo.ac.jp confirms Route B window 2026-10-15 09:00 to 2026-11-05 17:00 JST, video 11-13 to 11-16, first results 12-22, interviews 2027-01-13 to 01-22, decisions 02-20, start 2027-09-01, SAT 1480+/ACT 33+, no superscore, 5-year validity, AP advised, English expected levels and exemption, fees JPY 642,960 + 282,000 (as of 2026), 5-year combined BA/MA, all in English, 100 places (50 Route A, 50 Route B), no other UTokyo April-2027 application allowed. The overview page still says the launch is under MEXT review. Name, notes and programs rewritten to lead with the College of Design. Ranks: THE 2027 27th (THE profile page); QS 2027 39 only from a mirror (xuanxiao.org, topuniversities.com 403)",
+    "hku": "ok: THE 2027 33rd (THE profile page); QS 2027 11 from Wikipedia's QS top-25 table and xuanxiao.org mirror (topuniversities.com 403); coordinates match Pokfulam campus",
+    "hkust": "ok: THE 2027 58th (THE profile page); QS 2027 33 from Wikipedia infobox (2027) and xuanxiao.org mirror (topuniversities.com 403); coordinates match Clear Water Bay campus",
+    "cuhk": "ok: THE 2027 42nd (THE profile page); QS 2027 18 from Wikipedia's QS top-25 table and xuanxiao.org mirror (topuniversities.com 403); coordinates match Sha Tin campus",
+    "nus": "ok: THE 2027 15th (THE profile page); QS 2027 10 from Wikipedia's QS top-25 table and xuanxiao.org mirror (topuniversities.com 403); coordinates match Kent Ridge campus",
+    "ntu": "ok: THE 2027 28th (THE profile page); QS 2027 12 from Wikipedia's QS top-25 table and xuanxiao.org mirror (topuniversities.com 403); coordinates match Jurong West campus",
+    "uoft": "ok: THE 2027 22nd (THE profile page); QS 2027 32 on U of T's own quick-facts page (utoronto.ca/about-u-of-t/quick-facts) and the xuanxiao.org mirror; coordinates match St. George campus",
+    "ubc": "ok: THE 2027 44th (THE profile page); QS 2027 45th on UBC's own facts page (ubc.ca/about/facts.html), which shows no tie mark, while the xuanxiao.org mirror lists Northwestern and UBC both at 45, so '=45' was kept; coordinates within about 1 km of Vancouver campus centre",
+    "mcgill": "ok: THE 2027 43rd (THE profile page and McGill's rankings page); QS 2027 #30 on McGill's own rankings page (mcgill.ca/about/quickfacts/rankings); coordinates match downtown campus",
+    "yonsei-uic": "ok: THE 2027 80th (THE profile page, Yonsei University (Seoul campus)); QS 2027 42 from Wikipedia text and xuanxiao.org mirror (topuniversities.com 403); coordinates match Sinchon campus",
+    "kaist": "ok: THE 2027 64th (THE profile page); QS 2027 65 only from the xuanxiao.org mirror (topuniversities.com 403; Wikipedia not yet updated); coordinates match Daejeon campus"
+  },
+  "corrections": [
+    {
+      "id": "utokyo-peak",
+      "field": "name",
+      "old": "University of Tokyo, PEAK (closed to new students) / successor UTokyo College of Design",
+      "new": "University of Tokyo, UTokyo College of Design (English-taught; replaces PEAK, which closed to new students after fall 2026)",
+      "src": "https://www.c.u-tokyo.ac.jp/eng_site/info/topnews/20250512_PEAK.pdf"
+    },
+    {
+      "id": "utokyo-peak",
+      "field": "programs",
+      "old": "PEAK (Programs in English at Komaba; senior courses Japan in East Asia and Environmental Sciences) stopped recruiting after its fall 2026 intake. Its English-taught successor, UTokyo College of Design (first intake Sept 2027, about 100 places), is a 5-year combined bachelor's and master's program taught fully in English, project-based, with year-2 electives in Environment & Sustainability, Technology Frontiers & AI, Governance & Markets, Healthcare & Well-being, and Culture & Society. Psychology, computer science, economics, engineering: no such major in PEAK or the College of Design",
+      "new": "UTokyo College of Design (first intake Sept 2027, 100 places: 50 Route A via Japan's Common Test, 50 Route B for overseas schools) is a 5-year combined bachelor's and master's program taught fully in English, project-based, with year-2 electives in Environment & Sustainability, Technology Frontiers & AI, Governance & Markets, Healthcare & Well-being, and Culture & Society. It replaces PEAK (Programs in English at Komaba; senior courses Japan in East Asia and Environmental Sciences), which stopped recruiting after its fall 2026 intake. Psychology, computer science, economics, engineering: no such major in PEAK or the College of Design",
+      "src": "https://design.adm.u-tokyo.ac.jp/admissions/application-guidelines-2027/"
+    },
+    {
+      "id": "utokyo-peak",
+      "field": "notes",
+      "old": "PEAK is no longer an option; the College of Design is UTokyo's English-taught route, and its applicants cannot apply to other UTokyo April-entry programs in the same cycle.",
+      "new": "PEAK is no longer an option; the College of Design is UTokyo's English-taught route, with 50 places for overseas-school applicants (Route B) and a launch the 2027 overview still describes as under MEXT review, and its applicants cannot apply to other UTokyo April-entry programs in the same cycle.",
+      "src": "https://design.adm.u-tokyo.ac.jp/?p=177"
+    },
+    {
+      "id": "waseda",
+      "field": "deadlineNote",
+      "old": "single online window for all English-based programs (10:00 Jan 7 to 17:00 Jan 28, JST); September entry only. SILS also has an early round closing 2027-01-12 (early decision 2027-03-09, regular results 2027-04-13)",
+      "new": "single online window for all English-based programs (10:00 Jan 7 to 17:00 Jan 28, JST) for September 2027 entry. SILS also has an early round closing 2027-01-12 (early decision 2027-03-09, regular results 2027-04-13). SILS additionally runs an AO April Entry (Overseas) for non-Japanese curricula, 100 places: for April 2027 entry the window was 2026-08-19 to 2026-09-08 with results 2026-11-24, so expect a similar Aug-Sep window a year earlier than the January round (not yet published). JCulP's April entry is for Japanese high school applicants only",
+      "src": "https://www.waseda.jp/fire/sils/en/applicants/admission/"
+    },
+    {
+      "id": "waseda",
+      "field": "apAccepted",
+      "old": "SAT, ACT, IB, A-level and national exams (incl. Korean CSAT) accepted; no minimum scores and no superscoring. PSE: SAT or ACT, results must include math, AP counts only as part of the transcript. Science and Engineering: scores in math, physics and chemistry expected (ACT with Science strongly recommended). SILS: no minimum test score; SAT/ACT taken in one sitting",
+      "new": "SAT, ACT, IB, A-level and national exams (incl. Korean CSAT) accepted; no minimum scores and no superscoring. PSE: SAT or ACT recommended, all scores must include math, AP counts only as part of the transcript. Science and Engineering: scores in math, physics and chemistry required (ACT takers must sit the Science section; lacking two or more of the three subjects makes admission very unlikely). SILS: no minimum test score; SAT/ACT taken in one sitting",
+      "src": "https://www.waseda.jp/fsci/en/admissions_us/admissions_us/"
+    },
+    {
+      "id": "keio",
+      "field": "city",
+      "old": "Tokyo / Fujisawa (GIGA at Shonan Fujisawa Campus)",
+      "new": "Yokohama (Hiyoshi, PEARL years 1-2) / Tokyo (Mita, PEARL years 3-4) / Fujisawa (GIGA at Shonan Fujisawa Campus)",
+      "src": "https://www.keio.ac.jp/en/admissions/faculty/faq/pearl/"
+    },
+    {
+      "id": "waterloo",
+      "field": "english",
+      "old": "Required unless the last four years of full-time study were in an English-language school system (proved by transcript or principal letter). TOEFL iBT 90 (W 25, S 25) for tests before 2026-01-21, or 4.5 (W 5, S 5) on the new scale; IELTS Academic 6.5 (W 6.5, S 6.5, R 6.0, L 6.0); Duolingo 120 (Literacy and Production 125); PTE 63; tests before 2025-05-01 not accepted",
+      "new": "Required unless the last four years of full-time study were in an English-language school system (proved by transcript or principal letter). TOEFL iBT 90 (W 25, S 25) for tests before 2026-01-21, or 4.5 (W 5, S 5) on the new scale; IELTS Academic 6.5 (W 6.5, S 6.5, R 6.0, L 6.0), or 7.0 with at least 6.0 in every band; Duolingo 120 (Literacy and Production 125); PTE Academic 63 (W 65, S 65); tests before 2025-05-01 not accepted",
+      "src": "https://uwaterloo.ca/future-students/admissions/english-language-requirements"
+    }
+  ]
+}

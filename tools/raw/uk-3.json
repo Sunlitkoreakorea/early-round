@@ -1,0 +1,745 @@
+[
+  {
+    "id": "uk-birmingham",
+    "name": "Birmingham",
+    "full": "University of Birmingham",
+    "city": "Birmingham",
+    "ucasInst": "B32",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "US High School Diploma with GPA 3.2+ (unweighted) plus three separate subject tests or classes: AP exams, Honors, college/dual-enrolment courses or IB HL. AP 5 = A*/A, 4 = B, 3 = C. Where A-level Maths is required, AP Calculus BC is needed (AB not accepted).",
+    "satMin": 1350,
+    "apNote": "ACT 28+ or SAT 1350+ can stand in for one of the three tests or classes, but not for a required subject; no superscoring. Medicine asks for ACT 29 or SAT 1380.",
+    "english": "IELTS by course group: A 6.0 (5.5 each), B 6.5 (6.0 each), C 7.0 (6.5 each), D 7.0 (7.0 each). TOEFL iBT 80 / 88 / 95 / 95 (23 each); TOEFL taken from Jan 2026 on its new scale needs 4.5 to 5. No US-curriculum waiver on the international requirements page.",
+    "fees": {
+      "year": "2026-27 (living)",
+      "tuition": null,
+      "living": "GBP 10,449 (private) to 10,996 (halls) for 39 weeks, Birmingham estimate for Sept 2026 entry",
+      "note": "International tuition is not shown on the course or fee pages that were opened (only the UK fee of GBP 10,050)."
+    },
+    "scholarship": "High Fliers Scholarship for students domiciled in Taiwan, Japan or South Korea: GBP 5,000, Birmingham as firm choice. The round seen was for Sept 2026 entry (deadline 19 Jul 2026); a 2027 round was not confirmed.",
+    "intlNote": "South Korea is named in Birmingham's regional High Fliers award. English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "=68",
+      "the": "=97"
+    },
+    "url": "https://www.birmingham.ac.uk/USA",
+    "sources": [
+      "https://www.birmingham.ac.uk/international/students/country/usa",
+      "https://www.birmingham.ac.uk/study/undergraduate/apply/entry-requirements/international-entry-requirements",
+      "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+      "https://www.birmingham.ac.uk/news/2026/growing-global-momentum-takes-university-of-birmingham-to-68th-in-world",
+      "https://www.timeshighereducation.com/world-university-rankings/university-birmingham",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code B32 seen only in a search extract of Birmingham's apply page; UCAS short name not confirmed",
+      "fees.tuition: international 2027 fee not published on the pages opened",
+      "fees.living: 2026-entry estimate; 2027 figure not seen",
+      "scholarship: High Fliers details came from a search extract and cover 2026 entry",
+      "rank.qs: Birmingham says 68th; the '=' (tie) comes from a TopUniversities search extract"
+    ],
+    "lat": 52.449,
+    "lon": -1.9308
+  },
+  {
+    "id": "uk-bristol",
+    "name": "Bristol",
+    "full": "University of Bristol",
+    "city": "Bristol",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. Think Big scholarship deadline 19 Mar 2027, 1pm UK. Law applicants must sit the LNAT by 13 Jan 2027.",
+    "apReq": "US High School Diploma with GPA 3.2 (3.4 for more competitive courses) plus three further qualifications, such as AP exams at 4+ (5 more typical), SAT EBRW 650+ or ACT 28+, Grade 12 Honors classes, dual enrolment, IB HL or A levels. Required subjects must be covered by AP, IB HL or A level; Maths needs AP Calculus BC at 5.",
+    "satMin": null,
+    "apNote": "SAT counts through an EBRW section score (650), not a total, so no composite minimum is given. Source: Bristol USA Country Guide 2027-28.",
+    "english": "Most courses use Profile E: IELTS 6.5 (6.0 each) or TOEFL iBT 88, or AP English Language/Literature 3, ACT English 23, or SAT Reading and Writing test score 33. Profile B courses: IELTS 7.0, TOEFL 95 or AP English 4. The waiver for study in an English-speaking country does not apply to a school in Korea.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 34,700 for Computer Science (2027 entry); 2026 starters paid GBP 25,500 to 33,400 (Medicine 45,800, Dentistry 49,700, Vet 41,900)",
+      "living": "about GBP 1,401 per month (Bristol estimate, 2025/26)",
+      "note": "Increases for continuing overseas students are capped at 8% a year. The full 2027 fee table was not on the pages opened."
+    },
+    "scholarship": "Think Big Undergraduate Scholarship (Sept 2027 entry): GBP 6,500 or 13,000 for overseas-fee students, deadline 19 Mar 2027 1pm UK. Whether the amount is per year or in total was not clear.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "57",
+      "the": "82"
+    },
+    "url": "https://bristol.ac.uk/international/countries/usa.html",
+    "sources": [
+      "https://www.bristol.ac.uk/media-library/sites/international/documents/USA%20Country%20Guide%202027-28.pdf",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+      "https://www.bristol.ac.uk/students/support/finances/tuition-fees/ug/overseas/26-27/2026-starters/",
+      "https://www.bristol.ac.uk/study/undergraduate/fees-funding/",
+      "https://bristol.ac.uk/study/language-requirements/profile-e",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-b/",
+      "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+      "https://www.bristol.ac.uk/news/2026/june/university-of-bristol-ranked-8th-in-uk-in-latest-qs-world-university-rankings.html",
+      "https://www.timeshighereducation.com/world-university-rankings/university-bristol",
+      "https://lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not shown on the Bristol course or apply pages opened",
+      "satMin: only an EBRW 650 section threshold is published",
+      "fees.tuition: only the Computer Science 2027 fee and the 2026 range were found",
+      "scholarship: per-year or total amount not stated clearly"
+    ],
+    "lat": 51.4564,
+    "lon": -2.6046
+  },
+  {
+    "id": "uk-cardiff",
+    "name": "Cardiff",
+    "full": "Cardiff University",
+    "city": "Cardiff",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. International Excellence Scholarship deadline 2 Apr 2027.",
+    "apReq": "US High School Diploma with GPA 3.0 plus AP tests or classes (the number and grades required were not visible). ACT 27 or SAT 1350 can replace one of the tests or classes, but not a subject requirement.",
+    "satMin": 1350,
+    "apNote": "cardiff.ac.uk refuses automated fetching (403); these figures come from search extracts of Cardiff's US page.",
+    "english": "University minimum IELTS Academic 6.5 (5.5 each); TOEFL iBT 90 at that level (Cardiff English language policy). Some courses ask for more.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 31,700 for Computer Science (G400), EU/international, as listed on UCAS",
+      "living": null,
+      "note": "Full 2027 international fee range and living costs were not retrieved."
+    },
+    "scholarship": "Vice-Chancellor's Undergraduate International Scholarship 2027: GBP 3,500 (the terms also mention 5,000), first year only, apply by 30 Jun 2027. Undergraduate International Excellence Scholarship 2027: GBP 10,000 for the first year, deadline 2 Apr 2027.",
+    "intlNote": "Everything here was read from Cardiff and UCAS search extracts; confirm on cardiff.ac.uk. English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "=179",
+      "the": "=257"
+    },
+    "url": "https://www.cardiff.ac.uk/study/international/your-country/americas/united-states/entry-requirements",
+    "sources": [
+      "https://www.cardiff.ac.uk/about/facts-and-figures/rankings",
+      "https://www.cardiff.ac.uk/documents/3072502-vice-chancellors-undergraduate-international-scholarship-terms-and-conditions-september-2027-entry",
+      "https://www.timeshighereducation.com/world-university-rankings/cardiff-university",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not found on any Cardiff page that could be read",
+      "apReq: Cardiff pages blocked (403); number of APs and grades not seen",
+      "english: from a search extract of the English language policy page",
+      "fees.tuition: one course fee from a UCAS search extract; UCAS course pages also block fetching",
+      "fees.living: not retrieved",
+      "scholarship: from search extracts of Cardiff's 2027 terms; the 3,500 vs 5,000 split not confirmed",
+      "rank.qs: from a search extract of Cardiff's rankings page"
+    ],
+    "lat": 51.4877,
+    "lon": -3.1794
+  },
+  {
+    "id": "uk-durham",
+    "name": "Durham",
+    "full": "Durham University",
+    "city": "Durham",
+    "ucasInst": "D86",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. Law applicants must sit the LNAT by 13 Jan 2027.",
+    "apReq": "Offers use AP exam scores (AP class grades alone do not count), at least two APs. A*A*A: APs 5,5,5, or 5,5 plus SAT 1390 (720 RW, 650 M) or ACT 30. A*AA: 5,5,5, or 5,5 plus SAT 1350 (700 RW, 650 M) or ACT 30. AAA: 5,5,5, or 5,5,4,4, or 5,5 plus SAT 1350 or ACT 30. AAB/ABB: 5,4,4, or 5,4 plus SAT 1290 (650 RW, 620 M) or ACT 28. Maths needs Calculus BC at 5.",
+    "satMin": 1290,
+    "apNote": "AP Capstone not accepted. Schools that offer no AP: GPA 3.7 plus two year-long Honors courses.",
+    "english": "Usually IELTS 6.5 (no component under 6.0) or TOEFL iBT 92; some programmes ask IELTS 7.0 or TOEFL 102. Not confirmed on Durham's own English page.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 30,000 (English Literature) to 35,000 (Computer Science) per year, international",
+      "living": null,
+      "note": "Range taken from two 2027 course pages; other courses may differ."
+    },
+    "scholarship": "Inspiring Excellence Scholarship (Sept 2027 entry): GBP 5,000 or 10,000 per year for up to three years, for overseas-fee students with Durham as firm choice; separate application. The 2027 deadline was not confirmed on Durham's site.",
+    "intlNote": "Mathematics courses recommend the TMUA (UAT-UK list). English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "85",
+      "the": "=157"
+    },
+    "url": "https://durham.ac.uk/study/international/regional-pages/north-america/",
+    "sources": [
+      "https://dur.ac.uk/study/courses/computer-science-g400/",
+      "https://dur.ac.uk/study/courses/english-literature-q300/",
+      "https://dur.ac.uk/news-events/latest-news/2026/06/qs-world-university-rankings-2027/",
+      "https://www.timeshighereducation.com/world-university-rankings/durham-university",
+      "https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/01172717/Course_List_2027_Entry_Final.pdf",
+      "https://lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code D86 from the course page and UAT-UK list; UCAS short name not confirmed",
+      "english: figures from search extracts (IDP listing, Durham direct-entry page), not Durham's main English page",
+      "fees.living: not retrieved",
+      "scholarship: details from search extracts; 2027 deadline seen only on an aggregator (15 May 2027)"
+    ],
+    "lat": 54.7686,
+    "lon": -1.5717
+  },
+  {
+    "id": "uk-exeter",
+    "name": "Exeter",
+    "full": "University of Exeter",
+    "city": "Exeter",
+    "ucasInst": "EXETR E84",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. Exeter Excellence Scholarship: round 1 closes 4 Mar 2027, round 2 29 Apr 2027.",
+    "apReq": "Three A-level equivalents from AP exams (5 = A, 4 = B, 3 = C), advanced/Honors classes or college credit. Alternatively the US High School Diploma plus ACT/SAT: A*AA 32/1430, AAA 31/1400, AAB 30/1370, ABB 29/1340, BBB 28/1310. Required subjects still need AP or college credit.",
+    "satMin": 1310,
+    "apNote": "The SAT figures belong to the diploma-plus-test route; AP grades apply on the AP route.",
+    "english": "Profile A courses: IELTS 6.0 (6.0 each) or TOEFL iBT 87 (21 each); a US diploma English grade C (75%) or AP English Language 2 also meets Profile A. Other profiles ask for more. Exeter says US nationals may be exempt, which does not cover Korean nationals.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 25,700 (humanities, social sciences, business) to 32,150 (biosciences, psychology); Medicine 49,300",
+      "living": "at least GBP 1,171 per month for 9 months (GBP 10,539), the visa minimum Exeter quotes",
+      "note": "Computer Science, Engineering, Maths and Physics are GBP 31,500."
+    },
+    "scholarship": "Exeter Excellence Scholarship 2027/28: 150 awards of GBP 15,000 per year for international students in Computer Science, Earth and Environmental Science, Ecology and Conservation, Economics or Engineering. Round 1 closes 4 Mar 2027, round 2 on 29 Apr 2027.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "136",
+      "the": "=157"
+    },
+    "url": "https://www.exeter.ac.uk/international-students/usa/",
+    "sources": [
+      "https://www.exeter.ac.uk/undergraduate-degrees/fees/",
+      "https://exeter.ac.uk/study/englishlanguagerequirements/profile-a",
+      "https://www.exeter.ac.uk/study/undergraduate/applying/",
+      "https://news.exeter.ac.uk/staff-news/exeter-achieves-highest-ever-position-in-qs-world-university-rankings/",
+      "https://www.timeshighereducation.com/world-university-rankings/university-exeter",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "scholarship: details from a search extract of the Exeter Excellence page",
+      "rank.qs: from Exeter's own news release (search extract)"
+    ],
+    "lat": 50.7353,
+    "lon": -3.535
+  },
+  {
+    "id": "uk-glasgow",
+    "name": "Glasgow",
+    "full": "University of Glasgow",
+    "city": "Glasgow",
+    "ucasInst": "G28",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. Glasgow also takes the Common App (open 1 Oct to 30 Jun); Medicine, Dentistry, Vet and Education must go through UCAS.",
+    "apReq": "Tiered offers pair SAT 1280 or ACT 27 with APs, e.g. AAA: SAT 1280 plus two APs at 5,5 (or Honors/AP classes at A in required subjects); BBB: SAT 1280 plus APs 4,4. The Arts page instead asks GPA 3.0 plus SAT 1280 / ACT 27 and two APs at 4+, or three APs at 4+ without a test.",
+    "satMin": 1280,
+    "apNote": "GPA figures conflict between Glasgow pages (2.7 on the country page, 3.0 on the Arts page, 3.7 in another extract). Check the programme page.",
+    "english": "IELTS 6.5 with no subtest under 6.0 (Computing Science page); TOEFL iBT 92 (no subtest under 4.5 on the new scale) for tests from 21 Jan 2026, 90 before that.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 28,275 (Arts, Social Sciences) or 33,708 (Science, Engineering); Vet 38,670, Dentistry 60,255, Medicine 67,112",
+      "living": null,
+      "note": "International fees by subject band; 2026/27 rates are on the same page."
+    },
+    "scholarship": "World Changers Global Excellence Scholarship (2027 entry), considered automatically with the offer; amounts include GBP 10,000 per year in the College of Medical, Veterinary and Life Sciences and GBP 7,000 per year in Arts. South Korea ('Korea South') is on the eligible list.",
+    "intlNote": "Up to five choices in total across UCAS and the Common App. English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "80",
+      "the": "83"
+    },
+    "url": "https://www.gla.ac.uk/international/country/usa",
+    "sources": [
+      "https://www.gla.ac.uk/colleges/arts/students/undergraduatestudents/changeyourworld/howtoapplyforanartsdegreeatglasgowusaapplicants/",
+      "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+      "https://www.gla.ac.uk/undergraduate/fees/eufees",
+      "https://www.gla.ac.uk/scholarships/worldchangersglobalexcellencescholarship",
+      "https://www.gla.ac.uk/news/headline_1278197_en.html",
+      "https://www.timeshighereducation.com/world-university-rankings/university-glasgow",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code G28 from an older Arts page (mentions a 2018 deadline); UCAS short name not confirmed",
+      "apReq: US country page could not be read in full; tiers come from search extracts and pages disagree",
+      "satMin: 1280 appears in every route found, but not confirmed for all programmes",
+      "fees.living: not retrieved"
+    ],
+    "lat": 55.8714,
+    "lon": -4.2885
+  },
+  {
+    "id": "uk-leeds",
+    "name": "Leeds",
+    "full": "University of Leeds",
+    "city": "Leeds",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "US High School Diploma with GPA 3.0 including two Honors classes, plus at least one more qualification. A*AA: Honors A+, A plus AP 5; AAA: Honors A, A plus AP 5; AAB, ABB and BBB: AP 4 (IB HL or dual enrolment also listed). Required subjects must be met with AP or IB HL.",
+    "satMin": null,
+    "apNote": "SAT/ACT is listed for the English requirement (SAT 1290 with 650 EBRW and 620 Math, or ACT English 26; superscores accepted), not as an academic route.",
+    "english": "Standard IELTS 6.0 (Computer Science page: 5.5 in each part). No test needed with AP English Language or Literature 3+, or the SAT/ACT scores above. A Grade 12 English route applies only to US residents.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 33,700 for Computer Science (Industrial), fixed for the length of the course",
+      "living": null,
+      "note": "Full 2027 international fee range and living costs not retrieved."
+    },
+    "scholarship": "International Excellence Scholarship: the official page covers 2026 entry (up to 500 awards of GBP 3,000, 6,000 or 16,000, first year only, separate application). A 2027 round was not confirmed on Leeds pages.",
+    "intlNote": "The AP English and SAT English routes do not depend on nationality, so a Korean student on a US curriculum may use them.",
+    "courses": {},
+    "rank": {
+      "qs": "=77",
+      "the": "=113"
+    },
+    "url": "https://www.leeds.ac.uk/directory-record/21950/united-states-of-america",
+    "sources": [
+      "https://courses.leeds.ac.uk/202728/3262/computer-science-industrial-bsc",
+      "https://www.leeds.ac.uk/undergraduate-funding-university/doc/international-scholarships",
+      "https://www.leeds.ac.uk/news/article/5980/leeds-strengthens-global-top-100-position",
+      "https://www.timeshighereducation.com/world-university-rankings/university-leeds",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not shown on the Leeds pages opened",
+      "fees.tuition: only one 2027 course fee found",
+      "scholarship: official page is for 2026 entry",
+      "rank.qs: '=77' from a TopUniversities search extract; Leeds says 77th"
+    ],
+    "lat": 53.8066,
+    "lon": -1.5558
+  },
+  {
+    "id": "uk-liverpool",
+    "name": "Liverpool",
+    "full": "University of Liverpool",
+    "city": "Liverpool",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "US High School Diploma with GPA 3.0 plus three APs (4,4,4 to 5,5,5 depending on the course), or two APs plus IB HL or an Honors/college class at B+.",
+    "satMin": null,
+    "apNote": "SAT and ACT are not mentioned on Liverpool's US page.",
+    "english": "Liverpool exempts US nationals. Computer Science page: IELTS 6.5 (5.5 each) or TOEFL iBT 88.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 28,000 (English Language BA) to 33,000 (Computer Science) per year, international",
+      "living": null,
+      "note": "Two 2027 course pages; living costs not retrieved."
+    },
+    "scholarship": "Liverpool Excellence Scholarship 2027/28: one-off GBP 7,500 off the first-year fee, automatic for international applicants who meet AAB or equivalent; Medicine and Dentistry excluded.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "139",
+      "the": "=154"
+    },
+    "url": "https://www.liverpool.ac.uk/international/countries/usa.php",
+    "sources": [
+      "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons/2027",
+      "https://www.liverpool.ac.uk/courses/english-language-ba-hons/2027",
+      "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate/liverpool-excellence-scholarship-undergraduate/",
+      "https://news.liverpool.ac.uk/2026/06/18/university-breaks-into-top-140-in-qs-world-rankings-2027/",
+      "https://www.timeshighereducation.com/world-university-rankings/university-liverpool",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not shown on the Liverpool pages opened",
+      "satMin: SAT/ACT not mentioned",
+      "fees.living: not retrieved",
+      "rank.qs: from Liverpool's news release (search extract)"
+    ],
+    "lat": 53.4062,
+    "lon": -2.9663
+  },
+  {
+    "id": "uk-manchester",
+    "name": "Manchester",
+    "full": "University of Manchester",
+    "city": "Manchester",
+    "ucasInst": "M20",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "AP exams by offer: A*A*A* and A*A*A 5,5,5,5; A*AA and AAA 5,5,5; AAB 5,5,4; ABB 5,4,4. One Honors class can replace a third, non-subject AP (e.g. AAA = APs 5,5 plus Honors A). APs must be from the past two years. Dual-enrolment classes also count.",
+    "satMin": null,
+    "apNote": "SAT 1290 or ACT 27 count only toward the GCSE-level English and Maths requirement, not the A-level offer. Manchester takes applications only through UCAS.",
+    "english": "Computer Science page: IELTS 6.5 (6.5 each) or TOEFL iBT 90 (22 each). The US page lists Grade 11 English C or AP English Language 2 as waivers, but under its postgraduate section, so undergraduate use is unclear.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 39,700 for Computer Science (2027 entry)",
+      "living": null,
+      "note": "Manchester says fees may rise by up to 7% a year. Full range and living costs not retrieved."
+    },
+    "scholarship": "No undergraduate scholarship open to South Korean students found. Global Futures (GBP 12,000 a year) is for students domiciled in the USA or Canada, and South Korea is not on its 2027 country list.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "40",
+      "the": "60"
+    },
+    "url": "https://www.manchester.ac.uk/study/international/country-specific-information/usa/",
+    "sources": [
+      "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/",
+      "https://www.manchester.ac.uk/study/international/admissions/language-requirements/",
+      "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/index.htm",
+      "https://www.manchester.ac.uk/about/news/university-of-manchester-in-top-40-in-qs-world-university-rankings-2027/",
+      "https://www.timeshighereducation.com/world-university-rankings/university-manchester",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code M20 from the course page; UCAS short name not confirmed",
+      "english: whether the listed US waivers apply to undergraduates is unclear",
+      "fees.tuition: only the Computer Science 2027 fee found"
+    ],
+    "lat": 53.466,
+    "lon": -2.2331
+  },
+  {
+    "id": "uk-newcastle",
+    "name": "Newcastle",
+    "full": "Newcastle University",
+    "city": "Newcastle upon Tyne",
+    "ucasInst": "NEWC N21",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. VC Excellence Scholarship closes 2 Apr 2027.",
+    "apReq": null,
+    "satMin": null,
+    "apNote": "Newcastle puts US requirements on each course page behind a country selector that could not be read.",
+    "english": "IELTS 6.5 or equivalent in general; some courses differ (Newcastle US page). No US waiver listed.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 31,500 for Computer Science (G400), year 1, international",
+      "living": null,
+      "note": "Full range and living costs not retrieved."
+    },
+    "scholarship": "Vice-Chancellor's International Scholarship 2027: GBP 7,000 off tuition for each year of the degree; South Korea eligible, considered year-round. Vice-Chancellor's Excellence Scholarship 2027: up to 50% of tuition, closes 2 Apr 2027.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "149",
+      "the": "=154"
+    },
+    "url": "https://www.ncl.ac.uk/international/country/usa/",
+    "sources": [
+      "https://www.ncl.ac.uk/undergraduate/degrees/g400/",
+      "https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international/",
+      "https://www.ncl.ac.uk/press/articles/latest/2026/06/qs2027/",
+      "https://www.timeshighereducation.com/world-university-rankings/newcastle-university",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "apReq: US requirements sit in a course-page country selector that could not be read",
+      "satMin: not found",
+      "fees.tuition: only one 2027 course fee found",
+      "rank.qs: from Newcastle's press release (search extract)"
+    ],
+    "lat": 54.9796,
+    "lon": -1.6164
+  },
+  {
+    "id": "uk-nottingham",
+    "name": "Nottingham",
+    "full": "University of Nottingham",
+    "city": "Nottingham",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "Three approved AP exams from 5,5,5 to 4,4,4 depending on the course, or Honors/dual-enrolment grades from A+,A,A to B+,B+,B+, or a mix of the two.",
+    "satMin": null,
+    "apNote": "SAT/ACT generally not required. Medicine applicants must take the UCAT.",
+    "english": "Set by course (Computer Science: IELTS 6.5, 6.0 each). Nottingham exempts US nationals.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 26,200 to 34,800 per year, international (Medicine 48,900, Vet 43,100)",
+      "living": null,
+      "note": "Computer Science is GBP 33,500. Living costs not retrieved."
+    },
+    "scholarship": "International Undergraduate Excellence Scholarship: GBP 5,000 off first-year fees, automatic for AAA or the international equivalent; no regional limit stated.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "=97",
+      "the": "=157"
+    },
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/usa.aspx",
+    "sources": [
+      "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+      "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-undergraduate-excellence-scholarships.aspx",
+      "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Computer-Science-BSc-Hons.html",
+      "https://www.nottingham.ac.uk/about/facts/rankings-and-achievements.aspx",
+      "https://www.timeshighereducation.com/world-university-rankings/university-nottingham",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not shown on the Nottingham pages opened",
+      "scholarship: entry year not stated on the scholarship page",
+      "rank.qs: from a search extract of Nottingham's rankings page"
+    ],
+    "lat": 52.9369,
+    "lon": -1.1955
+  },
+  {
+    "id": "uk-qmul",
+    "name": "Queen Mary",
+    "full": "Queen Mary University of London",
+    "city": "London",
+    "ucasInst": "Q50",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "US High School Diploma with GPA 3.3 plus three qualifications from AP exams, SAT, ACT, Honors or dual enrolment, matched to the A-level offer: A* = AP 5 / SAT 1410 / ACT 30; A = 5 / 1350 / 28; B = 4 / 1290 / 27; C = 3 / 1250 / 26. Not all three may be Honors classes.",
+    "satMin": 1250,
+    "apNote": "AP exams must be College Board-examined; AP Capstone Seminar and Research not accepted. Subject requirements need an AP exam or dual-enrolment course.",
+    "english": "Band 5: IELTS 7.0 (6.0 each); band 4: 6.5 (6.0); band 3: 6.0 (5.5); TOEFL (old scale) 100 / 92 / 79. AP English Language/Literature 4 (bands 4-5) or 3 (bands 1-3) is accepted. The Grade 12 English route applies only to diplomas taken in the USA.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 34,750 for Computer Science (2027 entry)",
+      "living": null,
+      "note": "Full range and living costs not retrieved."
+    },
+    "scholarship": "Global Talent Scholarship (Sept 2027): GBP 5,000 a year, up to GBP 20,000, open to all countries, automatic when the offer grades are exceeded; MBBS and BDS excluded.",
+    "intlNote": "AP English route is open regardless of nationality.",
+    "courses": {},
+    "rank": {
+      "qs": "103",
+      "the": "=129"
+    },
+    "url": "https://www.qmul.ac.uk/international-students/regions/north-america-and-caribbean/entry-requirements/usa/index.html",
+    "sources": [
+      "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/",
+      "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/",
+      "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html",
+      "https://www.timeshighereducation.com/world-university-rankings/queen-mary-university-london",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code Q50 from the course page; UCAS short name not confirmed",
+      "fees.tuition: only one 2027 course fee found",
+      "rank.qs: from a search extract of QMUL's league tables page"
+    ],
+    "lat": 51.5247,
+    "lon": -0.0393
+  },
+  {
+    "id": "uk-queens-belfast",
+    "name": "Queen's Belfast",
+    "full": "Queen's University Belfast",
+    "city": "Belfast",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": null,
+    "satMin": null,
+    "apNote": null,
+    "english": null,
+    "fees": {
+      "year": null,
+      "tuition": null,
+      "living": null,
+      "note": "Not retrieved: qub.ac.uk refuses automated fetching."
+    },
+    "scholarship": null,
+    "intlNote": null,
+    "courses": {},
+    "rank": {
+      "qs": null,
+      "the": "=196"
+    },
+    "url": "https://www.qub.ac.uk/International/",
+    "sources": [
+      "https://www.timeshighereducation.com/world-university-rankings/queens-university-belfast",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: qub.ac.uk returns 403 to automated fetching",
+      "apReq: qub.ac.uk blocked; no other official page found",
+      "english: qub.ac.uk blocked",
+      "fees: qub.ac.uk blocked",
+      "scholarship: qub.ac.uk blocked",
+      "rank.qs: no official QS 2027 figure found (QS sites also block fetching)"
+    ],
+    "lat": 54.5844,
+    "lon": -5.9351
+  },
+  {
+    "id": "uk-sheffield",
+    "name": "Sheffield",
+    "full": "University of Sheffield",
+    "city": "Sheffield",
+    "ucasInst": null,
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "US High School Diploma with GPA 3.0 plus three AP exams (5 = A, 4 = B, 3 = C). AP Seminar and AP Research not accepted; college classes considered case by case.",
+    "satMin": null,
+    "apNote": "SAT and ACT are not mentioned on Sheffield's US page.",
+    "english": "US diploma Grade 12 English at C+, completed in the USA, is accepted. Computer Science page: IELTS 6.5 (6.0 each).",
+    "fees": {
+      "year": "2027-28",
+      "tuition": null,
+      "living": null,
+      "note": "Sheffield's fee tool could not be read (certificate error) and the course page links out without a figure."
+    },
+    "scholarship": "International Undergraduate Scholarship 2027: GBP 2,500 for each year (subject to a 60% average), up to GBP 10,000; no country limit stated.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "82",
+      "the": "=104"
+    },
+    "url": "https://www.sheffield.ac.uk/international/entry-requirements/usa",
+    "sources": [
+      "https://www.sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc",
+      "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate",
+      "https://www.sheffield.ac.uk/news/university-sheffield-strengthens-top-100-global-standing-10-place-rise-qs-world-university-rankings",
+      "https://www.timeshighereducation.com/world-university-rankings/university-sheffield",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: not shown on the Sheffield pages opened",
+      "satMin: SAT/ACT not mentioned",
+      "fees.tuition: fee tool unreadable",
+      "fees.living: not retrieved"
+    ],
+    "lat": 53.3816,
+    "lon": -1.4892
+  },
+  {
+    "id": "uk-southampton",
+    "name": "Southampton",
+    "full": "University of Southampton",
+    "city": "Southampton",
+    "ucasInst": "S27",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "By offer: A*AA APs 5,5,5, or 5,5 plus ACT 31 / SAT 1350; AAA 5,5,5, or 5,5 plus ACT 29 / SAT 1350; AAB 5,5,4, or 5,5 plus ACT 27-29 / SAT 1300-1350; ABB 5,4,4; BBB 4,4,4, or 4,4 plus ACT 27 / SAT 1300. College-class GPA (3.0 to 3.6) and Honors grades are other routes.",
+    "satMin": 1300,
+    "apNote": "One AP or Honors course can be swapped for an ACT or SAT score, but tests cannot meet subject requirements.",
+    "english": "Bands A to I by course; US diploma English C (70%), AP English 3, ACT English 26 or SAT Reading and Writing 650 are accepted. Computer Science: IELTS 6.5 (6.0 each).",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 33,000 for Computer Science, EU and international",
+      "living": null,
+      "note": "The course page header shows an old start year while its entry rules are labelled 2027/28. Full range not retrieved."
+    },
+    "scholarship": "No undergraduate scholarship open to South Korean students found; the 75th Anniversary Excellence award (GBP 3,000 a year) does not list South Korea.",
+    "intlNote": "US-qualification English routes do not depend on nationality.",
+    "courses": {},
+    "rank": {
+      "qs": null,
+      "the": "=136"
+    },
+    "url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/united-states",
+    "sources": [
+      "https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+      "https://www.southampton.ac.uk/international/english-language-requirements",
+      "https://www.southampton.ac.uk/study/fees-funding/undergraduate/scholarships",
+      "https://www.timeshighereducation.com/world-university-rankings/university-southampton",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: S27 appeared in a summary of the course page and was not re-checked",
+      "fees.tuition: course page year labels inconsistent",
+      "rank.qs: not found on Southampton's rankings or news pages; QS sites block fetching"
+    ],
+    "lat": 50.935,
+    "lon": -1.3953
+  },
+  {
+    "id": "uk-warwick",
+    "name": "Warwick",
+    "full": "University of Warwick",
+    "city": "Coventry",
+    "ucasInst": "W20",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline. Computer Science, Discrete Mathematics and Mathematics require the TMUA (UAT-UK sittings 12-16 Oct 2026 or 4-8 Jan 2027).",
+    "apReq": "With the US High School Diploma (2027 entry only): A*A*A GPA 3.4 + APs 5,5,5; A*AA GPA 3.3 + 5,5,5; AAA GPA 3.2 + 5,5,5; AAB 3.2 + 5,5,4; ABB 3.2 + 5,4,4. Without the diploma, four or five APs. Maths-based courses (CS, Economics, Engineering, Physics, Statistics) need AP Calculus BC at 5.",
+    "satMin": null,
+    "apNote": "SAT 1340 (540 each section) or ACT 28/29 count only toward the GCSE-level English and Maths requirement. Some courses accept one Honors or college class in place of an AP.",
+    "english": "Band A: IELTS 6.0 (5.5 each) / TOEFL 87; band B: 6.5 (6.0) / 92; band C: 7.0 (6.5) / 100. AP English Language 3 (bands A, B) or 4 (band C) accepted.",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 21,950 (fee band 0) / 29,260 (band 1) / 37,310 (band 2) per year, overseas",
+      "living": "visa minimum GBP 1,203 per month",
+      "note": "Fee band depends on the course."
+    },
+    "scholarship": "An Undergraduate Global Excellence Scholarship is listed, but its page returned 404, so amount and eligibility were not confirmed.",
+    "intlNote": "TMUA is compulsory for Computer Science, Discrete Maths and Mathematics and recommended for Economics, Data Science and Maths & Statistics (UAT-UK list). English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "68",
+      "the": "=113"
+    },
+    "url": "https://warwick.ac.uk/study/international/countryinformation/northamerica/usa/usa-entry-requirements/",
+    "sources": [
+      "https://warwick.ac.uk/study/undergraduate/apply/language/",
+      "https://warwick.ac.uk/study/undergraduate/fees-and-funding/course-costs/",
+      "https://warwick.ac.uk/study/international/admissions/finance/livingcosts/",
+      "https://warwick.ac.uk/about/reputation/",
+      "https://www.timeshighereducation.com/world-university-rankings/university-warwick",
+      "https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/01172717/Course_List_2027_Entry_Final.pdf",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code W20 from the UAT-UK course list, not a Warwick page; UCAS short name not confirmed",
+      "scholarship: Global Excellence page 404",
+      "rank.qs: Warwick's page says 68th with no tie mark, while Birmingham is shown as =68, so Warwick is probably tied too",
+      "rank.the: Warwick's page says 113th; THE profile shows =113"
+    ],
+    "lat": 52.3813,
+    "lon": -1.564
+  },
+  {
+    "id": "uk-york",
+    "name": "York",
+    "full": "University of York",
+    "city": "York",
+    "ucasInst": "Y50",
+    "oxbridge": false,
+    "deadline": "2027-01-13",
+    "deadlineNote": "UCAS equal-consideration deadline for 2027 entry: 13 Jan 2027, 18:00 UK time. Any Medicine, Dentistry or Veterinary course uses the earlier 15 Oct 2026 UCAS deadline.",
+    "apReq": "Three Category 1 results (AP exam 5 = A, 5/4 = B, 3 = C; dual enrolment; IB HL), or two Category 1 plus one Category 2 (Honors or AP class grades, ACT 28/27/26, SAT 1350/1290/1250). Schools without AP or dual enrolment: two Honors classes plus ACT/SAT and GPA 3.2, case by case.",
+    "satMin": 1250,
+    "apNote": "SAT 1350 needs 700 Maths and 650 Reading and Writing; 1290 needs 620 / 650; 1250 needs 620 / 620.",
+    "english": "York exempts US nationals. Computer Science page: IELTS 6.5 (6.0 each).",
+    "fees": {
+      "year": "2027-28",
+      "tuition": "GBP 33,500 for Computer Science (2027 entry)",
+      "living": null,
+      "note": "Increases for continuing students follow CPI, capped at 10%. Full range and living costs not retrieved."
+    },
+    "scholarship": "York International Undergraduate Scholarship 2027: GBP 5,000 a year, automatic, for nationals of and residents in eligible countries; South Korea is eligible. International Undergraduate Achievement Scholarship: up to GBP 10,000 for the first year (ABB or IB 34), automatic.",
+    "intlNote": "English waivers for US nationals or US residents do not cover a Korean national at a school in Korea, so plan on IELTS/TOEFL or one of the listed US qualifications.",
+    "courses": {},
+    "rank": {
+      "qs": "=158",
+      "the": "=168"
+    },
+    "url": "https://www.york.ac.uk/study/international/your-country/usa/",
+    "sources": [
+      "https://www.york.ac.uk/study/undergraduate/courses/bsc-computer-science/",
+      "https://www.york.ac.uk/study/undergraduate/fees-funding/international/scholarships/york-international-ug-scholarship/",
+      "https://www.york.ac.uk/study/undergraduate/fees-funding/international/scholarships/international-achievement-scholarship/",
+      "https://www.york.ac.uk/about/rankings/",
+      "https://www.timeshighereducation.com/world-university-rankings/university-york",
+      "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    ],
+    "uncertain": [
+      "ucasInst: code Y50 from the course page; UCAS short name not confirmed",
+      "fees.tuition: only one 2027 course fee found"
+    ],
+    "lat": 53.9454,
+    "lon": -1.0315
+  }
+]

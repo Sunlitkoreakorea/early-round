@@ -1,0 +1,72 @@
+[
+  {
+    "name": "TMUA (Test of Mathematics for University Admission)",
+    "subjects": "Two 75-minute multiple-choice papers of 20 questions: applying school maths, and mathematical reasoning. No calculator.",
+    "unis": "Cambridge (Computer Science, Economics, Mathematics); Oxford (Computer Science, CS and Philosophy, Maths and CS, Maths and Philosophy, Mathematics, Maths and Statistics); Imperial (Computing, Mathematics, Economics Finance and Data Science); LSE (required for Economics and Econometrics, recommended for other maths-based courses); Warwick (required for Computer Science, Discrete Maths, Mathematics; recommended for Economics, Data Science and others); UCL (Economics); Durham (recommended for Mathematics)",
+    "registration": "Account from 1 Jun 2026; booking from 20 Jul to 28 Sep 2026, 6pm UK (January sitting: booking 28 Oct to 21 Dec 2026, 6pm UK)",
+    "testDates": "12-16 Oct 2026 (results 16 Nov 2026); 4-8 Jan 2027 (results 8 Feb 2027). Oxford and Cambridge applicants must use the October sitting",
+    "fee": "GBP 78 in the UK and Ireland, GBP 133 elsewhere (per test)",
+    "url": "https://esat-tmua.ac.uk/about-the-tests/tmua-test/",
+    "note": "Run by UAT-UK. Test-takers in China, Hong Kong and Macau sit on fixed days (15-16 Oct 2026 or 8 Jan 2027). The deadlines page also lists 21 Sep 2026 as booking close in one place; 28 Sep is the date stated in its text and on Cambridge's page."
+  },
+  {
+    "name": "ESAT (Engineering and Science Admissions Test)",
+    "subjects": "Mathematics 1 for everyone plus two of Biology, Chemistry, Physics, Mathematics 2 (some courses fix the modules, e.g. engineering takes Maths 2 and Physics). Each module 40 minutes, 27 multiple-choice questions.",
+    "unis": "Cambridge (Chemical Engineering and Biotechnology, Engineering, Natural Sciences, Veterinary Medicine); Oxford (Biomedical Sciences, Engineering Science and the other engineering courses, Physics, Physics and Philosophy); Imperial (engineering, biosciences, physics); UCL (Electronic and Electrical Engineering)",
+    "registration": "Account from 1 Jun 2026; booking from 20 Jul to 28 Sep 2026, 6pm UK (January sitting: booking 28 Oct to 21 Dec 2026, 6pm UK)",
+    "testDates": "12-16 Oct 2026 (results 16 Nov 2026); 4-8 Jan 2027 (results 8 Feb 2027). Oxford and Cambridge applicants must use the October sitting",
+    "fee": "GBP 78 in the UK and Ireland, GBP 133 elsewhere (per test)",
+    "url": "https://esat-tmua.ac.uk/about-the-tests/esat-test/",
+    "note": "Run by UAT-UK. Module choice cannot be changed after booking, so check every course's required modules first. China, Hong Kong and Macau: 12-13 Oct 2026 or 6 Jan 2027."
+  },
+  {
+    "name": "TARA (Test of Academic Reasoning for Admissions)",
+    "subjects": "Three 40-minute modules: Critical Thinking (22 questions), Problem Solving (22 questions), and a Writing Task (one essay from three, 750 words, not scored by UAT-UK).",
+    "unis": "Oxford (Economics and Management, Experimental Psychology, History and Economics, History and Politics, Human Sciences, PPE, Psychology/Philosophy/Linguistics joint courses); UCL (Computer Science, CS and Mathematics, Mechanical Engineering, Robotics and AI)",
+    "registration": "Account from 1 Jun 2026; booking from 20 Jul to 28 Sep 2026, 6pm UK (January sitting: booking 28 Oct to 21 Dec 2026, 6pm UK)",
+    "testDates": "12-16 Oct 2026 (results 16 Nov 2026); 4-8 Jan 2027 (results 8 Feb 2027). Oxford and Cambridge applicants must use the October sitting",
+    "fee": "GBP 78 in the UK and Ireland, GBP 133 elsewhere (per test)",
+    "url": "https://esat-tmua.ac.uk/about-the-tests/tara/",
+    "note": "Run by UAT-UK; replaces Oxford's TSA from the 2027-entry cycle. China, Hong Kong and Macau: 14 Oct 2026 or 7 Jan 2027. Oxford courses not on the UAT-UK list may set their own tests; ox.ac.uk could not be read to check."
+  },
+  {
+    "name": "LNAT (National Admissions Test for Law)",
+    "subjects": "Section A: 42 multiple-choice questions on 12 argument passages (95 minutes). Section B: one essay from three choices (40 minutes).",
+    "unis": "Law at Bristol, Cambridge, Durham, Glasgow, King's College London, LSE, Oxford, SOAS and UCL",
+    "registration": "Opens 1 Aug 2026. Oxford/Cambridge: book by 15 Sep 2026. Most others: book by 20 Jan 2027 (Bristol and Durham by 13 Jan 2027).",
+    "testDates": "From 1 Sep 2026. Oxford/Cambridge: sit by 15 Oct 2026. Most others: sit by 25 Jan 2027 (Bristol and Durham by 13 Jan 2027). Late applicants: sit by 31 Jul 2027.",
+    "fee": "GBP 75 at UK/EU test centres, GBP 120 at centres outside the EU (set by centre location, not nationality)",
+    "url": "https://lnat.ac.uk/registration/dates-and-deadlines/",
+    "note": "Pick the universities when registering so scores are sent. The participating list comes from the LNAT 'Do I need to sit the test' page, which also lists course codes; that page may still describe the 2025-26 cycle."
+  },
+  {
+    "name": "UCAT (University Clinical Aptitude Test)",
+    "subjects": "Verbal reasoning, decision making, quantitative reasoning, situational judgement.",
+    "unis": "Medicine at Cambridge (A100, A101) and Nottingham; other medical schools not checked",
+    "registration": "Accounts open in May 2026; register by 16 Sep 2026",
+    "testDates": "13 Jul to 24 Sep 2026 (Pearson VUE centres)",
+    "fee": null,
+    "url": "https://www.ucat.ac.uk/",
+    "note": "Medicine applications close 15 Oct 2026. ucat.ac.uk refuses automated fetching, so the fee and the full university list were not read; dates are from Cambridge's UCAT page."
+  },
+  {
+    "name": "CSAT (Computer Science Admissions Test)",
+    "subjects": "Mathematics questions for computer science; candidates choose which questions to answer.",
+    "unis": "Cambridge Computer Science applicants to Peterhouse and Trinity (in addition to TMUA)",
+    "registration": null,
+    "testDates": null,
+    "fee": null,
+    "url": "https://openclimb.io/csat/",
+    "note": "Run by the Climb Foundation. Its page showed only 2025 Cambridge information, so 2027-entry dates and fee were not confirmed."
+  },
+  {
+    "name": "Cambridge college admission assessments",
+    "subjects": "Written assessment set by the College.",
+    "unis": "Cambridge: Architecture, Asian and Middle Eastern Studies, Classics, Design, English, Geography, History, History and Modern Languages, History and Politics, HSPS, Linguistics, Modern and Medieval Languages, Music, Philosophy, Psychological and Behavioural Sciences",
+    "registration": "No advance registration; the College arranges it",
+    "testDates": null,
+    "fee": null,
+    "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/admission-tests",
+    "note": "No test at all for Anglo-Saxon, Norse and Celtic, Archaeology, Education, Environment Law and Economics, History of Art, or Theology."
+  }
+]
