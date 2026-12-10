@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "tufts",
+  "name": "Tufts",
+  "full": "Tufts University",
+  "public": false,
+  "commonApp": true,
+  "city": "Medford",
+  "state": "MA",
+  "lat": 42.4075,
+  "lon": -71.119,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-02",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-04",
+    "notify": "early February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "by April 1",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: if admitted you must withdraw every other application and file no new ones. There is no Early Action round; deferred ED applicants move to RD and are released from the commitment.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "ISFAA (free; uploaded to the Applicant Status Page with income documents when applying)",
+   "CSS Profile (code 3901) via IDOC; the international aid page says admitted students file it within 5-7 days of the decision with a fee waiver"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-16",
+   "ed2": "2027-01-15",
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for all applicants; SAT/ACT can be self-reported. Aid must be requested on the application or it is not available later to internationals.",
+  "english": "Required if your primary language is not English, unless you have 3+ years at an English-medium secondary school. No minimums; successful applicants usually have TOEFL iBT 5.0+ (100+ before Jan 21, 2026), IELTS 7+, PTE 68+ or Duolingo 130+. English tests are not superscored; TOEFL code 3901.",
+  "cogsci": "Cognitive and Brain Sciences major and minor in Arts and Sciences, plus Biopsychology and Psychology majors; no standalone Neuroscience major on the majors list.",
+  "interview": "Tufts does not offer admission interviews; an InitialView or Duolingo interview is accepted as extra evidence of English ability.",
+  "url": "https://admissions.tufts.edu/apply/applying-to-tufts/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2025-2026.pdf",
+   "applied": 33415,
+   "admitted": 3613,
+   "admitRate": 10.8,
+   "ed": {
+    "applied": 3344,
+    "admitted": 1071,
+    "rate": 32.0
+   },
+   "ea": null,
+   "intl": {
+    "applied": 9260,
+    "admitted": 531,
+    "rate": 5.7
+   },
+   "satSubmitPct": 42,
+   "satEBRW": [
+    720,
+    740,
+    760
+   ],
+   "satMath": [
+    730,
+    760,
+    780
+   ],
+   "firstYearTotal": 1765,
+   "intlFirstYear": 211,
+   "intlAidCount": 214,
+   "intlAidAvg": 83901,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 74862,
+    "fees": 1696,
+    "housing": 20594,
+    "direct": 97152,
+    "total": 99998,
+    "source": "https://students.tufts.edu/financial-services/undergrad-aid/award-letter/undergraduate-cost-attendance",
+    "note": "On-campus first-year. housing = housing $11,220 + food (Tufts Full Plan) $9,374; direct $97,152 matches the page. total adds books $1,000 and personal $1,846 (my sum; travel varies and student health insurance SHIP is extra and not listed)."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Score Choice allowed; Tufts reviews the highest EBRW and Math from all sittings and computes an ACT superscore",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "ED I: October ACT / November SAT; ED II and RD: December ACT / December SAT. Self-reported scores due Nov 20 (ED I), Jan 11 (ED II), Jan 17 (RD)."
+  },
+  "req": {
+   "application": "Common App, Coalition App (Scoir) or QuestBridge",
+   "fee": 75,
+   "feeWaiver": "$75 or a fee waiver; waivers are granted automatically from application answers or by choosing a Tufts-specific criterion (no citizenship limit stated)",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "One recommendation from a core academic teacher (English, math, science, social science or world language); BFA applicants may use a visual art teacher."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Not offered",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": 150,
+     "chars": null,
+     "choose": null,
+     "summary": "In 75-150 words, explain how you have learned about and engaged with Tufts during your college search."
+    },
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 200,
+     "chars": null,
+     "choose": null,
+     "summary": "In 100-200 words, a school-specific question: Arts and Sciences applicants describe a favorite assignment from the last two years; Engineering applicants describe a science or engineering project they built or designed; BFA and combined-degree applicants discuss a portfolio piece."
+    }
+   ],
+   "supplementsUrl": "https://admissions.tufts.edu/apply/short-answer-questions/",
+   "portfolio": "Visual art portfolio required for BFA and BFA+BA/BS (SMFA) applicants: Nov 4 (ED I), Jan 6 (ED II, RD).",
+   "cssCode": "3901",
+   "netPriceUrl": "https://admissions.tufts.edu/tuition-and-aid/tuition-and-aid/myintuition-quick-college-estimator/",
+   "netPriceIntl": null,
+   "appFormat": "Choose a school when applying (Arts and Sciences, Engineering, or SMFA); you are considered only for that school. Two short answers, one teacher and one counselor recommendation, senior and mid-year grades (mid-year due Feb 15); no interview.",
+   "sources": [
+    "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/",
+    "https://admissions.tufts.edu/apply/short-answer-questions/",
+    "https://admissions.tufts.edu/apply/applying-to-tufts/application-faq/"
+   ],
+   "uncertain": [
+    "supplements: page is labelled for the Class of 2031 (2026-27 cycle)"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": "School of Arts and Sciences or School of Engineering",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Offered in both schools; you are admitted only to the school you apply to."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors (Biomedical, Chemical, Civil, Computer, Electrical, Environmental, Mechanical, Engineering Physics/Science, Human Factors, Data Science and others)",
+    "college": "School of Engineering",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Apply to the School of Engineering; its applicants answer the engineering version of short answer #2."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": "School of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-health is advising, not a major."
+   },
+   "neuro": {
+    "offered": "none",
+    "name": "No Neuroscience major listed (closest: Biopsychology; Cognitive and Brain Sciences)",
+    "college": "School of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Biopsychology is a major in Arts and Sciences."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive and Brain Sciences",
+    "college": "School of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Also offered as a minor (including for Engineering and SMFA students)."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": "School of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Biopsychology is a related major."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics; Quantitative Economics",
+    "college": "School of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Economics minor also open to Engineering and SMFA students."
+   }
+  },
+  "rank": {
+   "qs": "=338",
+   "the": "=209",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=7",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/tufts-university",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2025-2026.pdf",
+   "https://admissions.tufts.edu/apply/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/sat-and-act-tests/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/early-decision/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/application-faq/",
+   "https://admissions.tufts.edu/apply/applying-as-an-international-s/",
+   "https://admissions.tufts.edu/apply/international-students/faqs/",
+   "https://admissions.tufts.edu/apply/short-answer-questions/",
+   "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/",
+   "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+   "https://admissions.tufts.edu/tuition-and-aid/tuition-and-aid/",
+   "https://students.tufts.edu/financial-services/undergrad-aid/award-letter/undergraduate-cost-attendance",
+   "https://admissions.tufts.edu/academics/majors-and-minors/",
+   "https://now.tufts.edu/2026/03/20/introducing-admitted-undergraduate-class-2030",
+   "https://www.timeshighereducation.com/world-university-rankings/tufts-university",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=7"
+  ],
+  "uncertain": [
+   "intlAid: no Tufts page uses the words need-blind or need-aware for internationals; 'need-aware' is inferred because internationals must request aid at application and cannot apply later. Confirm with Tufts.",
+   "meetsNeed: Tufts says it meets 100% of demonstrated need of every admitted student regardless of citizenship.",
+   "aidForms: the international aid page says applicants may file the free ISFAA and admitted students file the CSS Profile; the international FAQ says aid applicants must submit the CSS Profile (ISFAA only for hardship). The two pages differ.",
+   "aidDeadlines: CSS Profile deadlines from the general aid page (table labelled 2025 tax forms, i.e. the fall-2027 aid year); no international-specific deadlines are published. IDOC documents are due Dec 1 / Feb 1 / Feb 15.",
+   "plans.ED2.notify: the Applying to Tufts page says early February, the Early Decision page says mid-February.",
+   "stats.applied/admitted: C1 residency totals (33,415 / 3,613 / 1,765 enrolled); the gender rows sum to 33,395 / 3,612 / 1,764.",
+   "stats.ed: C21 count likely combines ED I and ED II.",
+   "stats.intl: C1 'international' column (enrolled 268) differs from the B2 nonresident first-year count used for intlFirstYear (211).",
+   "stats.satMath: read from a misaligned PDF table (SAT composite 1460/1500/1520 is consistent).",
+   "policy: SAT/ACT page does not name the cycle year.",
+   "majors.neuro: Tufts majors list (first 100k of 102k characters read) shows no Neuroscience major.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "bu",
+  "name": "BU (Boston University)",
+  "full": "Boston University",
+  "public": false,
+  "commonApp": true,
+  "city": "Boston",
+  "state": "MA",
+  "lat": 42.3505,
+  "lon": -71.1054,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-02",
+    "notify": "December 14",
+    "notifyDate": "2026-12-14"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-05",
+    "notify": "February 8",
+    "notifyDate": "2027-02-08"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-05",
+    "notify": null,
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED and ED2 are binding: admitted students pay a nonrefundable deposit and withdraw all other applications. Deferred ED applicants get a final decision in late March.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": "Presidential Scholarship (half tuition a year, renewable; from fall 2026 entrants) is open to internationals who complete the application by December 1.",
+  "aidForms": [
+   "Confidential Statement for Financing Studies & Sponsorship Support Confirmation (proof of funding for the I-20), uploaded via Common App or the MyBU portal"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-02",
+   "ed2": "2027-01-05",
+   "rd": null
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for all BU schools and scholarships for applicants through fall 2028 / spring 2029; scores can be self-reported in the MyBU portal.",
+  "english": "TOEFL iBT, IELTS or Duolingo required for international applicants (waiver requests by the deadline, at BU's discretion). Competitive: TOEFL about 90-100 with 20+ per section (5.0+ on the scale used from Jan 21, 2026), IELTS 7+ meets the requirement, Duolingo 125-135. IELTS Indicator, TOEFL ITP Plus and TOEFL Essentials not accepted.",
+  "cogsci": "No Cognitive Science major or minor; Neuroscience (B.A.) and Psychology (B.A.) are majors in the College of Arts & Sciences.",
+  "interview": "No alumni interview; BU recommends an optional InitialView or Vericant interview for internationals (it does not replace the English test).",
+  "url": "https://www.bu.edu/admissions/apply/first-year/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-C-updated.pdf",
+   "applied": 76776,
+   "admitted": 9853,
+   "admitRate": 12.8,
+   "ed": {
+    "applied": 6907,
+    "admitted": 2165,
+    "rate": 31.3
+   },
+   "ea": null,
+   "intl": {
+    "applied": 15794,
+    "admitted": 2521,
+    "rate": 16.0
+   },
+   "satSubmitPct": 36,
+   "satEBRW": [
+    700,
+    730,
+    750
+   ],
+   "satMath": [
+    720,
+    750,
+    780
+   ],
+   "firstYearTotal": 3449,
+   "intlFirstYear": 714,
+   "intlAidCount": 231,
+   "intlAidAvg": 56639,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73024,
+    "fees": 1570,
+    "housing": 20740,
+    "direct": 95334,
+    "total": 98419,
+    "source": "https://www.bu.edu/finaid/undergraduate-students/undergraduate/",
+    "note": "Resident (on-campus) student. housing = housing & food, most plans. total adds books & supplies $1,000 and incidentals $2,085 (matches the page total). The CDS G1 shows the earlier $69,870 tuition."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Optional; BU superscores SAT and ACT. Once the application is submitted, the choice to have scores considered cannot be changed.",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Official scores are required before enrolling; admission may be rescinded if they differ from self-reported scores."
+  },
+  "req": {
+   "application": "Common App or QuestBridge",
+   "fee": 80,
+   "feeWaiver": "Request through the Common App fee-waiver guidelines; a waiver request does not affect the decision",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "BU lists one Teacher Evaluation form via the Common App; the number is not stated explicitly."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Optional InitialView or Vericant interview for internationals",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "One BU-specific supplemental essay is required on the Common App; BU's own pages checked do not show the prompt or word limit."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Applicants who opt into Kilachand Honors College write an additional required essay."
+    }
+   ],
+   "supplementsUrl": "https://www.bu.edu/admissions/apply/first-year/",
+   "portfolio": "College of Fine Arts applicants submit a portfolio or audition (except Music Non-Performance).",
+   "cssCode": null,
+   "netPriceUrl": "https://www.bu.edu/finaid/families-counselors/college-cost-estimators/",
+   "netPriceIntl": null,
+   "appFormat": "Common App personal essay plus one BU supplemental essay, counselor recommendation and school report, teacher evaluation, transcript and senior grades (mid-year report for RD and ED2; first marking-period grades for ED).",
+   "sources": [
+    "https://www.bu.edu/admissions/apply/first-year/",
+    "https://www.bu.edu/admissions/apply/first-year/application-credentials/",
+    "https://www.bu.edu/admissions/apply/deadlines/"
+   ],
+   "uncertain": [
+    "supplements: prompt and limit not on bu.edu pages checked (third-party guides cite a 'why BU' essay of 250-300 words; not used)"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Arts & Sciences; Data Science (B.S.) is offered by the Faculty of Computing & Data Sciences."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Biomedical, Computer, Electrical, Mechanical Engineering (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Engineering; engineering concentrations (e.g., Aerospace) are not separate majors."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Arts & Sciences."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Arts & Sciences."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No cognitive science major or minor on BU's majors list."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Arts & Sciences."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Arts & Sciences."
+   }
+  },
+  "rank": {
+   "qs": "94",
+   "the": "86",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=2",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/boston-university",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-C-updated.pdf",
+   "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf",
+   "https://www.bu.edu/asir/bu-facts/common-data-set/",
+   "https://www.bu.edu/admissions/apply/first-year/",
+   "https://www.bu.edu/admissions/apply/deadlines/",
+   "https://www.bu.edu/admissions/apply/early-decision/",
+   "https://www.bu.edu/admissions/apply/first-year/test-policy/",
+   "https://www.bu.edu/admissions/apply/first-year/application-credentials/",
+   "https://www.bu.edu/admissions/apply/international/",
+   "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/",
+   "https://www.bu.edu/finaid/undergraduate-students/undergraduate/",
+   "https://www.bu.edu/admissions/why-bu/academics/majors/",
+   "https://www.timeshighereducation.com/world-university-rankings/boston-university",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=2"
+  ],
+  "uncertain": [
+   "plans: BU's deadlines page gives month/day without a year (Nov 2 / Dec 14 / Jan 5 / Feb 8 fit the 2026-27 calendar); RD notification date is not listed.",
+   "aidDeadlines: BU says ED applicants must send financial documentation by the application deadline; applying this to ED2 and the RD date are not stated.",
+   "intlAid: need-based aid is for US citizens and permanent residents only; CDS H6 marks only non-need-based aid for nonresidents (231 students, average $56,639).",
+   "stats.ed: C21 count likely combines ED and ED2.",
+   "stats.intl: C1 international column; B2 nonresident first-years also 714.",
+   "req.teacherRecs: count not stated on BU pages.",
+   "majors.college: BU pages checked do not say whether applicants are admitted to a specific school, so college left null.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "bc",
+  "name": "BC (Boston College)",
+  "full": "Boston College",
+  "public": false,
+  "commonApp": true,
+  "city": "Chestnut Hill",
+  "state": "MA",
+  "lat": 42.3355,
+  "lon": -71.1685,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "December 15",
+    "notifyDate": "2026-12-15"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-04",
+    "notify": "February 15",
+    "notifyDate": "2027-02-15"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "April 1",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding; RD is non-binding and there is no fall Early Action round. Apply by Nov 1 (ED or RD) to be considered for the Gabelli Presidential Scholarship.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": "Gabelli Presidential Scholarship (full tuition, about 18 awards) is open to all applicants, including internationals, who apply by Nov 1; no separate application.",
+  "aidForms": [
+   "Certification of Finances (link sent after admission; required before the I-20 is issued)"
+  ],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional; scores may be self-reported and are superscored. Homeschooled applicants are strongly encouraged to submit scores.",
+  "english": "Non-US citizens submit TOEFL iBT, IELTS or Duolingo. Recommended: IELTS 7.5, Duolingo 130, TOEFL 100 (5.0 on the new scale). Waived for native speakers, 3+ years at a school in the US or a majority-English country without ESOL, or SAT EBRW 650+ / ACT English 29+. No MyBest or English-test superscoring.",
+  "cogsci": "No Cognitive Science major or minor; Neuroscience (B.S.) and Psychology majors in the Morrissey College of Arts and Sciences.",
+  "interview": "No general admission interview; an InitialView video interview is encouraged but not required for internationals (by Nov 15 for ED I, Jan 15 for ED II and RD).",
+  "url": "https://www.bc.edu/bc-web/admission/apply.html",
+  "stats": {
+   "cdsYear": "2024-2025",
+   "source": "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/Boston_College_CDS_2024-2025_Final.pdf",
+   "applied": 34779,
+   "admitted": 5632,
+   "admitRate": 16.2,
+   "ed": {
+    "applied": 4288,
+    "admitted": 1434,
+    "rate": 33.4
+   },
+   "ea": null,
+   "intl": {
+    "applied": 3696,
+    "admitted": 618,
+    "rate": 16.7
+   },
+   "satSubmitPct": 30,
+   "satEBRW": [
+    710,
+    740,
+    760
+   ],
+   "satMath": [
+    730,
+    760,
+    780
+   ],
+   "firstYearTotal": 2394,
+   "intlFirstYear": 182,
+   "intlAidCount": 20,
+   "intlAidAvg": 39634,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 75070,
+    "fees": 2074,
+    "housing": 19870,
+    "direct": 97014,
+    "total": 100314,
+    "source": "https://www.bc.edu/bc-web/offices/student-services/financial-aid/undergraduate/how-aid-works.html",
+    "note": "Incoming student in a meal-plan dorm. fees = mandatory $1,354 + one-time orientation $670 + ID $50. total adds books $1,300 and personal $2,000 (page total, excluding travel $150-1,800). Medical insurance billed separately. The international page quotes $95,978 for tuition, fees, room and board."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "List all SAT/ACT scores; BC uses the highest section scores. Once submitted, scores stay in the file (cannot switch to test-optional).",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "No test-date cutoffs published; scores sent after applying may arrive too late for first review."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 85,
+   "feeWaiver": "Common App fee waivers only for US citizens and permanent residents facing hardship",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teacher evaluations, ideally from English, social studies, science, math or foreign language teachers."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "No general interview; optional InitialView for internationals",
+   "interviewDeadline": "2026-11-15",
+   "supplements": [
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 400,
+     "chars": null,
+     "choose": "1 of 4",
+     "summary": "Write up to 400 words on one of four BC prompts: a family or community tradition, your most meaningful conversation partner, a time you were reduced to a single story, or a fourth 'Be' to add to the Jesuit three; Human-Centered Engineering applicants answer a fifth prompt on a societal problem instead."
+    }
+   ],
+   "supplementsUrl": "https://www.bc.edu/bc-web/admission/apply.html",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": null,
+   "netPriceIntl": null,
+   "appFormat": "Apply to one of BC's undergraduate divisions on the Common App with the BC Writing Supplement, school report, counselor recommendation and two teacher evaluations; mid-year report for RD and deferred ED.",
+   "sources": [
+    "https://www.bc.edu/bc-web/admission/apply.html"
+   ],
+   "uncertain": [
+    "plans and interview dates: page shows month/day only under the 'Supplemental Questions 2026-27' heading"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.A./B.S.)",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Also a minor."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Human-Centered Engineering (B.S.)",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Designate HCE on the Common App; incoming students must be admitted as HCE majors (current students take HCE courses for non-majors)."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Also a minor."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (B.S.)",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Psychology & Neuroscience department; major only."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not on BC's majors and minors list."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major only."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": "Morrissey College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Also a minor."
+   }
+  },
+  "rank": {
+   "qs": "=549",
+   "the": "=284",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=11",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/boston-college",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/Boston_College_CDS_2024-2025_Final.pdf",
+   "https://www.bc.edu/bc-web/sites/common-data-set.html",
+   "https://www.bc.edu/bc-web/admission/apply.html",
+   "https://www.bc.edu/content/bc-web/admission/apply/test-optional.html",
+   "https://www.bc.edu/content/bc-web/admission/apply/international.html",
+   "https://www.bc.edu/bc-web/academics/sites/gabelli-presidential-scholars-program/about/faq.html",
+   "https://www.bc.edu/bc-web/offices/student-services/financial-aid/undergraduate/how-aid-works.html",
+   "https://www.bc.edu/bc-web/admission/majors-minors.html",
+   "https://www.bc.edu/bc-web/schools/morrissey/departments/engineering/engineering-major.html",
+   "https://www.timeshighereducation.com/world-university-rankings/boston-college",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=11"
+  ],
+  "uncertain": [
+   "stats: BC posts only the 2024-25 CDS (Fall 2024); its facts page shows Class of 2029 headline numbers (39,686 applicants, 14%) but not in CDS form.",
+   "stats.ed: C21 count likely combines ED I and ED II.",
+   "stats.intl: C1 international enrolled 214 vs B2 nonresident first-years 182 (used for intlFirstYear).",
+   "intlAid: BC says it cannot provide need-based aid to international citizens; CDS H6 shows non-need-based aid to 20 nonresidents (average $39,634).",
+   "testing: BC's test-optional page does not name the entering term.",
+   "majors.restricted 'open': no restriction stated on the majors page.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "northeastern",
+  "name": "Northeastern",
+  "full": "Northeastern University",
+  "public": false,
+  "commonApp": true,
+  "city": "Boston",
+  "state": "MA",
+  "lat": 42.3398,
+  "lon": -71.0892,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "January 1",
+    "notifyDate": "2027-01-01"
+   },
+   {
+    "type": "EA",
+    "deadline": "2026-11-01",
+    "notify": "February 15",
+    "notifyDate": "2027-02-15"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-01",
+    "notify": "March 1",
+    "notifyDate": "2027-03-01"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-01",
+    "notify": "April 1",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding (withdraw other applications if admitted); EA is non-binding and non-restrictive. An ED admit offered a non-first-choice option (e.g., N.U.in or London) is released from the ED commitment.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": "All international applicants are automatically considered for merit scholarships (competitive; they do not cover full cost); no separate application.",
+  "aidForms": [
+   "Declaration and Certification of Finances (DCF), completed in the Application Status Check"
+  ],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional; non-submitters are not disadvantaged. Indicate whether you are submitting scores by Nov 15 (ED I), Dec 1 (EA), Jan 15 (ED II) or Feb 1 (RD). EA files are read without senior grades or late-fall scores.",
+  "english": "Required for non-native speakers unless 4 consecutive full-time years at English-medium schools in a majority-English country (waiver request). Accepted: TOEFL iBT, IELTS Academic, Duolingo, PTE Academic, Cambridge C1/C2. Admitted middle 50%: TOEFL 102-110 (5.0-5.5 from Jan 21, 2026), IELTS 7.5-8.0, Duolingo 130-140, PTE 79-86, Cambridge 195-202; not cut-offs.",
+  "cogsci": "No standalone Cognitive Science; combined major Computer Science and Cognitive Psychology (B.S.), plus Psychology and Behavioral Neuroscience (B.S.) in the College of Science.",
+  "interview": "No alumni or campus interviews; InitialView or Vericant video interviews are considered if submitted by Nov 15 (ED I), Dec 1 (EA), Jan 15 (ED II) or Feb 1 (RD).",
+  "url": "https://admissions.northeastern.edu/application-information/required-materials/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://uds.northeastern.edu/facts/common-data-set/",
+   "applied": 105256,
+   "admitted": 5920,
+   "admitRate": 5.6,
+   "ed": {
+    "applied": 5404,
+    "admitted": 1910,
+    "rate": 35.3
+   },
+   "ea": null,
+   "intl": {
+    "applied": 18754,
+    "admitted": 735,
+    "rate": 3.9
+   },
+   "satSubmitPct": 22,
+   "satEBRW": [
+    710,
+    730,
+    750
+   ],
+   "satMath": [
+    720,
+    750,
+    780
+   ],
+   "firstYearTotal": 2736,
+   "intlFirstYear": 313,
+   "intlAidCount": 323,
+   "intlAidAvg": 31459,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 71050,
+    "fees": 1650,
+    "housing": 22822,
+    "direct": 95522,
+    "total": 98322,
+    "source": "https://admissions.northeastern.edu/cost-financial-aid/",
+    "note": "First-year, Boston/NYC/Oakland. housing = housing $13,612 + food $9,210. total adds books $1,000, personal $900, transportation $900 (matches page). Estimates subject to Trustee approval. Internationals also pay a one-time $350 International Student Fee."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": null,
+   "scoreChoice": "Optional; Northeastern superscores and considers the best score across SAT and ACT",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Score-intent dates: ED I Nov 15, EA Dec 1, ED II Jan 15, RD Feb 1. Self-reporting is mentioned only in the homeschool section."
+  },
+  "req": {
+   "application": "Common App or Coalition App",
+   "fee": 75,
+   "feeWaiver": "Need-based waiver via Common App/Coalition (no documentation required); ED applicants get a fee waiver",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": 2,
+    "otherRequired": null,
+    "note": "One teacher and one counselor recommendation required; 1-2 extra letters optional (may not all be read)."
+   },
+   "counselorRec": true,
+   "midYearReport": null,
+   "interview": "Optional InitialView or Vericant video interview",
+   "interviewDeadline": "2026-11-15",
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": "Encouraged, not required, for College of Arts, Media and Design (500-word statement + media); NYC performing arts applicants audition.",
+   "cssCode": null,
+   "netPriceUrl": "https://npc.collegeboard.org/app/northeastern",
+   "netPriceIntl": false,
+   "appFormat": "No writing supplement; Northeastern-specific questions ask for enrollment-option preferences (Boston, N.U.in, London, NYC, Oakland and others). One teacher and one counselor recommendation; mid-year report strongly encouraged by Feb 1 for ED II, RD and deferred applicants.",
+   "sources": [
+    "https://admissions.northeastern.edu/application-information/required-materials/",
+    "https://admissions.northeastern.edu/visit/counselor-resources/"
+   ],
+   "uncertain": [
+    "midYearReport: counselor page says strongly encouraged for ED II/RD/deferred; required-materials page says only if deferred to RD"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Khoury College of Computer Sciences; many combined majors (e.g., CS and Behavioral Neuroscience)."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Engineering."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Science."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Behavioral Neuroscience (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Science; also combined majors with CS, AI and Design, and a minor."
+   },
+   "cogsci": {
+    "offered": "track",
+    "name": "Computer Science and Cognitive Psychology (B.S., combined major)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No standalone cognitive science major or minor found in the catalog."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Science; also a minor."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Home college not checked."
+   }
+  },
+  "rank": {
+   "qs": "=385",
+   "the": "=254",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=8",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=6",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch. THE position also from the xuanxiao.org mirror (the THE slug 'northeastern-university' is a different university in Thailand); the mirror lists it as the US university."
+  },
+  "sources": [
+   "https://uds.northeastern.edu/facts/common-data-set/",
+   "http://uds.northeastern.edu/wp-content/uploads/2026/03/CDS-2024-25.pdf",
+   "https://admissions.northeastern.edu/visit/counselor-resources/",
+   "https://admissions.northeastern.edu/application-information/frequently-asked-admissions-questions/",
+   "https://admissions.northeastern.edu/application-information/international-applicants/",
+   "https://admissions.northeastern.edu/application-information/required-materials/",
+   "https://admissions.northeastern.edu/cost-financial-aid/",
+   "https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-information-science-combined-majors/computer-science-cognitive-psychology-bs/",
+   "https://catalog.northeastern.edu/undergraduate/science/interdisciplinary/behavioral-neuroscience-bs/behavioral-neuroscience-bs.pdf",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=8",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=6"
+  ],
+  "uncertain": [
+   "stats: taken from the inline CDS tables on the UDS page, which report Fall 2025 admissions and 2026-27 costs (i.e., the 2025-26 CDS) although the page heading still reads 'Northeastern 2024-2025'. Gender rows sum to 105,257 applicants (residency total 105,256).",
+   "stats.ea: CDS lists EA (Nov 1 / Feb 15, non-restrictive) but gives no counts.",
+   "stats.intlAidCount: CDS H6 ticks 'not available' yet reports 323 nonresidents averaging $31,459; admissions pages say internationals get merit aid only.",
+   "coa.housing: admissions page housing+food $22,822; the CDS shows $22,882.",
+   "plans.notify: dates from the Fall 2027 counselor table ('decision release'); older FAQ pages phrase them as 'by' dates.",
+   "policy.selfReport: not stated for first-year applicants.",
+   "majors.college: not confirmed whether applicants are admitted to a specific college, so left null.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "brandeis",
+  "name": "Brandeis",
+  "full": "Brandeis University",
+  "public": false,
+  "commonApp": true,
+  "city": "Waltham",
+  "state": "MA",
+  "lat": 42.3657,
+  "lon": -71.2597,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": null,
+    "notify": null,
+    "notifyDate": null
+   },
+   {
+    "type": "EA",
+    "deadline": null,
+    "notify": null,
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": null,
+    "notify": null,
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": null,
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": null,
+  "meetsNeed": null,
+  "meritIntl": null,
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "optional",
+  "testingNote": "Common App lists Brandeis as 'Test Optional/Flexible' and accepting self-reported scores (first year); details not verified on brandeis.edu.",
+  "english": null,
+  "cogsci": null,
+  "interview": null,
+  "url": "https://www.brandeis.edu/admissions/",
+  "stats": {
+   "cdsYear": null,
+   "source": null,
+   "applied": null,
+   "admitted": null,
+   "admitRate": null,
+   "ed": null,
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": null,
+   "satEBRW": null,
+   "satMath": null,
+   "firstYearTotal": null,
+   "intlFirstYear": null,
+   "intlAidCount": null,
+   "intlAidAvg": null,
+   "coa": {
+    "year": null,
+    "tuition": null,
+    "fees": null,
+    "housing": null,
+    "direct": null,
+    "total": null,
+    "source": null,
+    "note": "brandeis.edu returned 403 to automated fetch; costs not checked."
+   }
+  },
+  "policy": {
+   "superscore": null,
+   "selfReport": true,
+   "scoreChoice": null,
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Self-report acceptance from the Common App profile only."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": null,
+   "feeWaiver": null,
+   "teacherRecs": {
+    "required": null,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": null
+   },
+   "counselorRec": null,
+   "midYearReport": null,
+   "interview": null,
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": null,
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [
+    "https://www.commonapp.org/explore/brandeis-university"
+   ],
+   "uncertain": [
+    "all req fields: brandeis.edu blocked (403); Common App profile lists none of these"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "eng": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "bio": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "neuro": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "cogsci": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "psych": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   },
+   "econ": {
+    "offered": null,
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not checked: brandeis.edu returned 403."
+   }
+  },
+  "rank": {
+   "qs": "751-760",
+   "the": "501-550",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=16",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/brandeis-university",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://www.commonapp.org/explore/brandeis-university",
+   "https://www.timeshighereducation.com/world-university-rankings/brandeis-university",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=16"
+  ],
+  "uncertain": [
+   "almost all fields: every brandeis.edu page tried (admissions, numbers, institutional research, CDS PDF cds-2025-26.pdf, early decision) returned HTTP 403 to automated fetch; per the brief I did not try to get around the block. Values are null rather than guessed; please fill from brandeis.edu in a browser.",
+   "plans: the Common App profile says Brandeis offers 'Early Decision, Early Action, and Regular Decision' but gives no dates; whether ED has two rounds (ED I/ED II) is not confirmed.",
+   "testing/selfReport: from the Common App profile ('Test Optional/Flexible', 'Accepts self-reported test scores').",
+   "meetsNeed: the Common App profile says Brandeis meets 100% of demonstrated need and lists aid for international students, but does not say whether full need is met for internationals or whether admission is need-aware, so left null.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "gatech",
+  "name": "Georgia Tech",
+  "full": "Georgia Institute of Technology",
+  "public": true,
+  "commonApp": true,
+  "city": "Atlanta",
+  "state": "GA",
+  "lat": 33.7756,
+  "lon": -84.3963,
+  "plans": [
+   {
+    "type": "EA",
+    "deadline": "2026-11-02",
+    "notify": "February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-06",
+    "notify": "mid-March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "Early Action is non-binding. Non-Georgia and international applicants use EA2 (Nov 2) or RD; EA1 (Oct 15, decisions Dec 4) is only for Georgia residents/Georgia high schools. Scholarship consideration (e.g., Stamps President's Scholars) requires applying by an EA deadline.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": null,
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "required",
+  "testingNote": "At least one SAT or ACT required from every first-year applicant (confirmed for the fall 2027 cycle); self-reporting strongly recommended. CLT does not replace SAT/ACT.",
+  "english": "Must meet University System of Georgia English proficiency: minimums TOEFL iBT 3.5 (69 before 2026), IELTS 6.0, SAT EBRW 480 or ACT English 17; waiver by campus review for an English-medium diploma. Duolingo is welcome only as supplementary. GT's own page lists no higher minimums.",
+  "cogsci": "No Cognitive Science major on GT's degree list; Neuroscience (B.S.) and Psychology (B.S.) are in the College of Sciences.",
+  "interview": "No alumni interview; GT encourages internationals to submit an unscripted InitialView or Vericant interview.",
+  "url": "https://admission.gatech.edu/first-year/deadlines",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://irp.gatech.edu/sites/default/files/CDS/CDS_2025-2026_FINAL_R4_03JUN2026.pdf",
+   "applied": 66881,
+   "admitted": 8921,
+   "admitRate": 13.3,
+   "ed": null,
+   "ea": null,
+   "intl": {
+    "applied": 9758,
+    "admitted": 716,
+    "rate": 7.3
+   },
+   "satSubmitPct": 78,
+   "satEBRW": [
+    680,
+    730,
+    760
+   ],
+   "satMath": [
+    700,
+    750,
+    790
+   ],
+   "firstYearTotal": 4071,
+   "intlFirstYear": 310,
+   "intlAidCount": null,
+   "intlAidAvg": null,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 35610,
+    "fees": 1716,
+    "housing": 14628,
+    "direct": 51954,
+    "total": 56520,
+    "source": "https://finaid.gatech.edu/costs/undergraduate-costs",
+    "note": "First-year 'Out of Country' (international), on campus. housing = housing allowance $8,318 + standard food plan $6,310. total adds books $800, personal $2,800, transportation $966 (matches page). Estimated 2027-28 (the year fall-2027 entrants start): tuition $34,572, fees $1,696, housing $8,718, food $6,610, total $56,194."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Highest section scores across dates (SAT EBRW and Math; ACT English, Math, Reading); ACT Science/Writing not used",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Self-reported score deadlines: Dec 8 (EA2), Jan 22 (RD). Official scores only for enrolling students."
+  },
+  "req": {
+   "application": "Common App only",
+   "fee": 85,
+   "feeWaiver": "Fee waiver questions in the Common App profile; criteria are US-based (free/reduced lunch, USDA income guidelines, SAT/ACT waiver, etc.)",
+   "teacherRecs": {
+    "required": 0,
+    "optionalExtra": 1,
+    "otherRequired": null,
+    "note": "From 2026-27, letters from a counselor and a teacher are optional."
+   },
+   "counselorRec": false,
+   "midYearReport": null,
+   "interview": "Optional unscripted InitialView or Vericant interview (international)",
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": "https://news.em.gatech.edu/2026/07/29/admission-supplemental-essay/",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": "https://finaid.gatech.edu/costs/net-price-calculator",
+   "netPriceIntl": null,
+   "appFormat": "Common App personal essay, transcript, SAT/ACT and activities; GT dropped its short-answer question starting with the 2026-27 cycle and made recommendations optional.",
+   "sources": [
+    "https://admission.gatech.edu/first-year/application-fees",
+    "https://news.em.gatech.edu/2026/07/29/admission-supplemental-essay/"
+   ],
+   "uncertain": []
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Computing; Computational Media and Computer Engineering are also listed under Computing."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors (Aerospace, Biomedical, Chemical and Biomolecular, Civil, Electrical, Environmental, Industrial, Materials Science, Mechanical, Nuclear and Radiological)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Engineering."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Sciences."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Sciences."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not on GT's bachelor's degree list; a minor was not confirmed (catalog did not respond)."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "College of Sciences."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Ivan Allen College of Liberal Arts."
+   }
+  },
+  "rank": {
+   "qs": "=142",
+   "the": "49",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/georgia-institute-technology",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://irp.gatech.edu/sites/default/files/CDS/CDS_2025-2026_FINAL_R4_03JUN2026.pdf",
+   "https://irp.gatech.edu/common-data-set",
+   "https://admission.gatech.edu/first-year",
+   "https://admission.gatech.edu/first-year/deadlines",
+   "https://admission.gatech.edu/first-year/application-fees",
+   "https://admission.gatech.edu/first-year/standardized-tests",
+   "https://admission.gatech.edu/international/first-year",
+   "https://www.usg.edu/international_education/esl_programs/english_proficiency_requirements",
+   "https://news.em.gatech.edu/2026/07/29/admission-supplemental-essay/",
+   "https://finaid.gatech.edu/costs/undergraduate-costs",
+   "https://finaid.gatech.edu/apply/international",
+   "https://scholars.em.gatech.edu/",
+   "https://admission.gatech.edu/academics",
+   "https://www.gatech.edu/academics/bachelors-degree-programs",
+   "https://www.timeshighereducation.com/world-university-rankings/georgia-institute-technology",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3"
+  ],
+  "uncertain": [
+   "plans: GT's '2026-2027 Important Dates' table gives month/day only; EA2 decisions 'February', RD 'mid-March'.",
+   "meritIntl: CDS H6 says no institutional grant aid for nonresidents and the aid office says its scholarships are often not awarded to internationals; Stamps President's Scholars eligibility for internationals is not stated, so null.",
+   "stats.ea: CDS C22 lists EA (closing 11/1, notification 1/31) without counts.",
+   "stats.intl: C1 international enrolled 248 vs B2 nonresident first-years 310 (used for intlFirstYear).",
+   "english: GT may set scores above the USG minimums; its international page lists none.",
+   "majors.college/restricted: GT's competitive-admission page only redirected; whether applicants are admitted by major was not confirmed.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ },
+ {
+  "id": "purdue",
+  "name": "Purdue",
+  "full": "Purdue University (West Lafayette)",
+  "public": true,
+  "commonApp": true,
+  "city": "West Lafayette",
+  "state": "IN",
+  "lat": 40.4237,
+  "lon": -86.9212,
+  "plans": [
+   {
+    "type": "EA",
+    "deadline": "2026-11-01",
+    "notify": "January 15",
+    "notifyDate": "2027-01-15"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-15",
+    "notify": "by March 31",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "Early Action is non-binding. Nov 1 is also the priority deadline for competitive majors (later applications only if space allows), the merit scholarship deadline (domestic only) and the Honors College deadline.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": null,
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "required",
+  "testingNote": "Purdue expects SAT, ACT or CLT scores (no preference); exceptional cases without a test may still apply. Scores are self-reported in the application; highest section scores can be combined; scores must be from the last 5 years.",
+  "english": "Required if your first language is not English: TOEFL iBT 88 with 20 per section (before Jan 21, 2026) or 4.5 with 4.0 per section (after), IELTS Academic 6.5 with 6.0 per band, Duolingo 115 with 110 subscores, SAT EBRW 600 or ACT English 26; or 3+ years of English-medium curriculum with B or better in English. Scores within 2 years.",
+  "cogsci": "Cognitive Science major (College of Liberal Arts), Psychological Sciences and Brain and Behavioral Sciences (Health and Human Sciences), and Neurobiology and Physiology (College of Science).",
+  "interview": "No interview step is mentioned on Purdue's first-year application guide.",
+  "url": "https://admissions.purdue.edu/apply/first-year/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.purdue.edu/idata/wp-content/uploads/2026/04/CDS-2025-2026.xlsx",
+   "applied": 87220,
+   "admitted": 37881,
+   "admitRate": 43.4,
+   "ed": null,
+   "ea": null,
+   "intl": {
+    "applied": 16327,
+    "admitted": 3672,
+    "rate": 22.5
+   },
+   "satSubmitPct": 83.8,
+   "satEBRW": [
+    610,
+    670,
+    730
+   ],
+   "satMath": [
+    600,
+    680,
+    760
+   ],
+   "firstYearTotal": 9656,
+   "intlFirstYear": 536,
+   "intlAidCount": null,
+   "intlAidAvg": null,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 31830,
+    "fees": 274,
+    "housing": 16734,
+    "direct": 48838,
+    "total": null,
+    "source": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/undergraduate-tuition-and-fees-2026-2027/",
+    "note": "West Lafayette international rate: tuition = general service $9,718 + nonresident $18,802 + international student tuition $3,310; fees = fitness/wellness $234 + activity $40 (subtotal $32,104). housing = CDS 2025-26 G1 (2026-27) food and housing $16,734. Computer Science/Data Science, Engineering and Biological Engineering add $4,050 a year (international subtotal $36,154); Daniels Business and BA Economics add $3,436. All-in total (books, personal, travel) not found."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Highest section scores from different test dates may be combined; SAT, ACT and CLT accepted equally",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Purdue suggests testing in spring of junior year ahead of the Nov 1 deadline; no cutoff test date published."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 60,
+   "feeWaiver": "General fee or a qualified fee waiver; no separate international fee listed",
+   "teacherRecs": {
+    "required": null,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Recommendations are not mentioned on Purdue's application guide."
+   },
+   "counselorRec": null,
+   "midYearReport": null,
+   "interview": "Not mentioned",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 2,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "Two short answers of up to 250 words: how Purdue's opportunities would support your interests in and out of class, and why you chose your major and campus."
+    },
+    {
+     "type": "why",
+     "required": false,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "A third 250-word answer only if you choose an alternate major."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 4,
+     "words": 200,
+     "chars": null,
+     "choose": null,
+     "summary": "John Martinson Honors College applicants answer four short prompts (200 words each) on interdisciplinary learning, a topic they care about, a travel destination and leadership."
+    }
+   ],
+   "supplementsUrl": "https://admissions.purdue.edu/become-student/guide/",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": "https://www.purdue.edu/dfa/cost/calculator/",
+   "netPriceIntl": null,
+   "appFormat": "Common App with self-reported grades and test scores, a chosen major (plus optional alternate) and campus, and the Purdue short answers; competitive majors have a Nov 1 priority deadline.",
+   "sources": [
+    "https://admissions.purdue.edu/apply/first-year/",
+    "https://admissions.purdue.edu/become-student/guide/"
+   ],
+   "uncertain": [
+    "fee: Purdue's page lists $60 and no separate international fee",
+    "teacherRecs/counselorRec: not mentioned on the pages checked"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": "College of Science",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Apply to the major; not closed for fall 2027 (closed for spring 2027). Higher differential tuition."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering (First-Year)",
+    "college": "College of Engineering",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Engineering admits enter the First-Year Engineering program; how students move into a specific engineering major was not checked. Closed for spring 2027 only."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": "College of Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Other life-science majors exist (e.g., Cell, Molecular, and Developmental Biology)."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neurobiology and Physiology",
+    "college": "College of Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No major named Neuroscience; Brain and Behavioral Sciences is in Health and Human Sciences."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science",
+    "college": "College of Liberal Arts",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological Sciences",
+    "college": "College of Health and Human Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (College of Liberal Arts); Economics (Business) in the Daniels School of Business",
+    "college": "College of Liberal Arts or Daniels School of Business",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Daniels Business and BA Economics carry differential tuition."
+   }
+  },
+  "rank": {
+   "qs": "=100",
+   "the": "84",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/purdue-university-west-lafayette",
+   "note": "QS position from the xuanxiao.org mirror of the QS 2027 table; topuniversities.com returned 403 to automated fetch."
+  },
+  "sources": [
+   "https://www.purdue.edu/idata/wp-content/uploads/2026/04/CDS-2025-2026.xlsx",
+   "https://www.purdue.edu/idata/products-services/common-data-set/",
+   "https://admissions.purdue.edu/apply/first-year/",
+   "https://admissions.purdue.edu/become-student/first-year-criteria/",
+   "https://admissions.purdue.edu/become-student/guide/",
+   "https://admissions.purdue.edu/become-student/english-proficiency/",
+   "https://admissions.purdue.edu/become-student/international/",
+   "https://admissions.purdue.edu/become-student/closed-programs/",
+   "https://admissions.purdue.edu/cost-financial-aid/",
+   "https://admissions.purdue.edu/cost-financial-aid/scholarships/",
+   "https://www.purdue.edu/dfa/cost/",
+   "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/undergraduate-tuition-and-fees-2026-2027/",
+   "https://admissions.purdue.edu/academics/majors/?alpha=B",
+   "https://admissions.purdue.edu/academics/majors/?alpha=C",
+   "https://admissions.purdue.edu/academics/majors/?alpha=E",
+   "https://admissions.purdue.edu/academics/majors/?alpha=N",
+   "https://admissions.purdue.edu/academics/majors/?alpha=P",
+   "https://www.timeshighereducation.com/world-university-rankings/purdue-university-west-lafayette",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3"
+  ],
+  "uncertain": [
+   "stats: Purdue's 2025-26 CDS combines Purdue West Lafayette, Purdue in Indianapolis and Polytechnic Statewide (per the CDS page footnote); a West Lafayette-only C1 is not published, so counts are for the combined campuses.",
+   "stats.ea: CDS C22 shows EA (closing 2025-11-01) but no counts; its notification date cell reads 2025-01-15 (apparently a typo).",
+   "stats.intlAidCount: CDS H6 count and average are blank (checkboxes not readable in the xlsx).",
+   "stats.intl: C1 international enrolled 526 vs B2 nonresident first-years 536 (used for intlFirstYear).",
+   "plans: Purdue's page gives month/day only (last modified Aug 11, 2026).",
+   "meritIntl: Purdue says international undergraduates are generally not eligible for aid, including scholarships; university merit awards are domestic-only.",
+   "coa.total: no official all-in budget for internationals found; fall-2027 entrants will pay 2027-28 rates (not yet published).",
+   "majors.restricted: Purdue admits to a chosen major; restrictions for majors other than CS/Engineering not checked.",
+   "lat/lon: campus centre from general reference, not from an official page."
+  ]
+ }
+]
