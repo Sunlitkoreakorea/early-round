@@ -1,0 +1,1834 @@
+[
+ {
+  "id": "caltech",
+  "name": "Caltech",
+  "full": "California Institute of Technology",
+  "public": false,
+  "commonApp": true,
+  "city": "Pasadena",
+  "state": "CA",
+  "lat": 34.1375,
+  "lon": -118.125,
+  "plans": [
+   {
+    "type": "REA",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "mid-March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "REA is non-binding, but you may not apply ED or EA to other schools except non-US universities, public universities with non-binding fall deadlines (e.g., UC), rolling admission, military academies and early-deadline scholarship programs. If Caltech defers you, you may apply ED2 elsewhere but must withdraw from Caltech if admitted there.",
+  "ed2Elsewhere": true,
+  "publicEA": true,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 4034)",
+   "Parents' Non-Tax Filer's Statement for Foreign Filer/Non-Filer (after the admission decision, if applicable)",
+   "Parents' 2025 national tax return and Scholarship Data Form (after matriculation)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": null,
+   "rd": "2027-02-15"
+  },
+  "testing": "required",
+  "testingNote": "SAT or ACT required for fall 2027 (no minimum; ACT writing and science not required); superscored. Tests must be done by Nov 30, 2026 (REA) or Dec 31, 2026 (RD). AP/IB scores also requested if taken; explain in the Caltech section if testing was unavailable.",
+  "english": "Required unless English is your native language or the main language of instruction at your school (non-native speakers at English-medium schools strongly encouraged). Minimums: IELTS 7 (7 per band), TOEFL 100 with 25 per section (before Jan 21, 2026) or 5 per section on the new scale, Duolingo 130 (130 per subscore); take the test before the deadline.",
+  "cogsci": "No cognitive science or psychology major; closest are the Computation and Neural Systems (CNS) undergraduate option and the Neurobiology minor.",
+  "interview": "No Caltech interview described; international applicants are encouraged (not required) to record an InitialView interview by the application deadline (fee waivers available).",
+  "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://iro.caltech.edu/documents/35129/Caltech_CDS_2025-26_August_2026.pdf",
+   "applied": 11285,
+   "admitted": 428,
+   "admitRate": 3.8,
+   "ed": null,
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": 78,
+   "satEBRW": [
+    760,
+    760,
+    780
+   ],
+   "satMath": [
+    790,
+    790,
+    800
+   ],
+   "firstYearTotal": 248,
+   "intlFirstYear": 37,
+   "intlAidCount": 59,
+   "intlAidAvg": 85696,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 68574,
+    "fees": 2655,
+    "housing": 21996,
+    "direct": 93225,
+    "total": 98622,
+    "source": "https://www.finaid.caltech.edu/Costs",
+    "note": "On-campus undergraduate. housing = housing $12,711 + food $9,285; total adds books $1,428 and personal $3,969. Optional student health insurance ($5,388) and the one-time $600 orientation fee for entering students are not included; travel not listed."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Report all official sittings (do not send only a superscore); official scores needed only from students who enroll",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "Testing must be completed before Nov 30, 2026 (REA) and Dec 31, 2026 (RD); SAT paper and digital accepted."
+  },
+  "req": {
+   "application": "Common App or QuestBridge Application",
+   "fee": 85,
+   "feeWaiver": "Waived for aid applicants for whom the fee is a hardship (Caltech form); QuestBridge applicants pay no fee. International eligibility not stated.",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "One STEM teacher (math, physics, chemistry or biology) and one humanities/social science teacher from the last two years of high school. An extra letter (coach, mentor, employer, or another teacher/professor) is allowed; a letter from the research site is required if you submit a research paper."
+   },
+   "counselorRec": true,
+   "midYearReport": null,
+   "interview": "InitialView recommended for international applicants (not required); no Caltech interview",
+   "interviewDeadline": "InitialView recorded by the application deadline",
+   "supplements": [
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 200,
+     "chars": null,
+     "choose": null,
+     "summary": "Explain which academic area(s) you want to pursue and why (150-200 words)."
+    },
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 200,
+     "chars": null,
+     "choose": "1 of 2",
+     "summary": "Pick one of two prompts on a STEM learning experience involving collaboration or process."
+    },
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 2,
+     "words": 200,
+     "chars": null,
+     "choose": "2 of 3",
+     "summary": "Answer two of three prompts about a STEM topic you dug into on your own."
+    },
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": 150,
+     "chars": null,
+     "choose": null,
+     "summary": "A lighter question on what you would add to the Caltech community (100-150 words)."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional space for context about your academic preparation or school."
+    }
+   ],
+   "supplementsUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays",
+   "portfolio": null,
+   "cssCode": "4034",
+   "netPriceUrl": "https://www.finaid.caltech.edu/npc",
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/letters-of-recommendation",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/first-year-application-fee-and-waiver",
+    "https://www.admissions.caltech.edu/apply/for-counselors"
+   ],
+   "uncertain": [
+    "counselorRec: Caltech lists a required School Report; a separate counselor letter is not mentioned",
+    "netPriceIntl: the link redirects to the College Board calculator; Caltech does not say whether it works for international families"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (option)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Students are admitted to Caltech, then tell the Registrar their option by the middle of the third term of year 1; departments may refuse continuation below a 1.9 GPA in option courses."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering options (Electrical, Mechanical, Chemical, Bioengineering, Materials Science, Environmental Science and Engineering, Engineering and Applied Science)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Option chosen by mid third term of year 1; Aerospace is a minor."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (option)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Option chosen by mid third term of year 1. No separate pre-med program is listed."
+   },
+   "neuro": {
+    "offered": "minor",
+    "name": "Neurobiology (minor)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No neuroscience option; the Computation and Neural Systems (CNS) option is the closest major."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No cognitive science program; see the Computation and Neural Systems (CNS) option."
+   },
+   "psych": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Psychology appears only as a course department, not as an option or minor."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (option); also Business, Economics and Management",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Option chosen by mid third term of year 1."
+   }
+  },
+  "sources": [
+   "https://iro.caltech.edu/documents/35129/Caltech_CDS_2025-26_August_2026.pdf",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/letters-of-recommendation",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/first-year-application-fee-and-waiver",
+   "https://www.admissions.caltech.edu/apply/for-counselors",
+   "https://www.admissions.caltech.edu/afford",
+   "https://www.finaid.caltech.edu/applying/how/newinternationalrea",
+   "https://www.finaid.caltech.edu/applying/how/newinternationalrd",
+   "https://www.finaid.caltech.edu/Applying/forms/PROFILE",
+   "https://www.finaid.caltech.edu/Costs",
+   "https://catalog.caltech.edu/current/areas-of-study-and-research/",
+   "https://catalog.caltech.edu/current/information-for-undergraduate-students/scholastic-requirements/",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1"
+  ],
+  "uncertain": [
+   "stats.intl: Caltech's 2025-26 CDS leaves the C1 residency breakdown blank",
+   "stats.ea: CDS C22 gives REA dates (Nov 1 / Dec 15) but no REA applicant or admit counts",
+   "plans: the deadlines page labels its graphic 'Fall 2026', but the dates (Nov 1, 2026; Jan 4, 2027; reply by May 1, 2027) are for fall 2027 entry",
+   "meetsNeed: international page says Caltech meets the full demonstrated need of all admitted students; Caltech also says it awards no merit scholarships",
+   "intlFirstYear: CDS B2 nonresident degree-seeking first-years",
+   "majors.restricted 'open': catalog describes notifying the Registrar of an option, no caps stated",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "7",
+   "the": "7",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "cornell",
+  "name": "Cornell",
+  "full": "Cornell University",
+  "public": false,
+  "commonApp": true,
+  "city": "Ithaca",
+  "state": "NY",
+  "lat": 42.4492,
+  "lon": -76.4839,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-02",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED is binding: if admitted you must withdraw all applications to other colleges. Cornell's pages do not say which other early plans are allowed; remaining materials are due Nov 13 (ED) and Jan 19 (RD).",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 2098)",
+   "IDOC documents if Cornell requests them"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-01",
+   "ed2": null,
+   "rd": "2027-01-02"
+  },
+  "testing": "required",
+  "testingNote": "First-year applicants must submit SAT or ACT (ACT science optional); highest section scores across dates; self-reporting allowed, official scores if enrolling.",
+  "english": "Required unless you are a native English speaker or English was your main language of instruction for the past 4 years. Minimums: TOEFL 100 (before Jan 2026) or 5.0 on the new scale (5.5 recommended), IELTS 7.5, Duolingo 130, Cambridge C1/C2 191; self-report allowed.",
+  "cogsci": "Cognitive Science BA and Psychology BA in the College of Arts and Sciences; neuroscience is studied through the Neurobiology and Behavior program of study in Biological Sciences.",
+  "interview": "Not offered for any program except Architecture (AAP), which requires a video interview.",
+  "url": "https://admissions.cornell.edu/how-to-apply/first-year-international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf",
+   "applied": 72523,
+   "admitted": 6077,
+   "admitRate": 8.4,
+   "ed": {
+    "applied": 10057,
+    "admitted": 1889,
+    "rate": 18.8
+   },
+   "ea": null,
+   "intl": {
+    "applied": 18566,
+    "admitted": 664,
+    "rate": 3.6
+   },
+   "satSubmitPct": 42.8,
+   "satEBRW": [
+    730,
+    750,
+    770
+   ],
+   "satMath": [
+    770,
+    790,
+    800
+   ],
+   "firstYearTotal": 3827,
+   "intlFirstYear": 373,
+   "intlAidCount": 318,
+   "intlAidAvg": 88263,
+   "coa": {
+    "year": "2025-26",
+    "tuition": 73946,
+    "fees": 1024,
+    "housing": 21348,
+    "direct": 96318,
+    "total": 99734,
+    "source": "https://finaid.cornell.edu/cost-attend",
+    "note": "Endowed colleges; the page's 2026-27 table has no figures yet. fees = student activity $424 + Cornell Health $600; housing = housing $13,744 + food $7,604; total adds books $1,234 and personal $2,182. Transportation varies; Student Health Plan billed separately if no coverage."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Participates in College Board Score Choice; uses highest section scores across dates",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Last accepted test dates not stated; CDS lists Jan 2 as the date scores must be received for fall entry."
+  },
+  "req": {
+   "application": "Common App (QuestBridge for Match participants)",
+   "fee": 85,
+   "feeWaiver": "Requested through the Common App and applied automatically; no documentation needed for Cornell",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teacher recommendations. Engineering: one must be from a math, science or computer science teacher; internationals are encouraged to choose a second who can speak to English proficiency."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Not offered (Architecture: required video interview)",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 650,
+     "chars": null,
+     "choose": null,
+     "summary": "Arts and Sciences applicants only: one essay on an intellectual passion."
+    },
+    {
+     "type": "why",
+     "required": true,
+     "count": 2,
+     "words": 200,
+     "chars": null,
+     "choose": null,
+     "summary": "Engineering applicants only: why engineering, and why Cornell's Duffield Engineering."
+    },
+    {
+     "type": "short",
+     "required": true,
+     "count": 4,
+     "words": 100,
+     "chars": null,
+     "choose": null,
+     "summary": "Engineering applicants only: four short answers (joy, contribution to the community, a meaningful activity or responsibility, an achievement)."
+    },
+    {
+     "type": "why",
+     "required": true,
+     "count": 2,
+     "words": 350,
+     "chars": null,
+     "choose": null,
+     "summary": "CALS applicants only: two essays, including what draws you to CALS."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 550,
+     "chars": null,
+     "choose": null,
+     "summary": "Human Ecology applicants only: one college-specific essay."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 650,
+     "chars": null,
+     "choose": null,
+     "summary": "ILR applicants only: one school-specific essay."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 650,
+     "chars": null,
+     "choose": null,
+     "summary": "SC Johnson College of Business (Dyson, Nolan Hotel) applicants only: one essay."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 650,
+     "chars": null,
+     "choose": null,
+     "summary": "Brooks School of Public Policy applicants only: one essay (plus 350 words for DC Start applicants)."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 650,
+     "chars": null,
+     "choose": null,
+     "summary": "AAP applicants only: one program-specific essay (architecture interest, artist statement, or urban studies)."
+    }
+   ],
+   "supplementsUrl": "https://faq.enrollment.cornell.edu/kb/article/479-what-are-the-essay-questions-for-the-fall-2027-application/",
+   "portfolio": "Portfolio or design supplement for some AAP programs (due with the application); optional music supplement due Nov 6 (ED) or Jan 7 (RD)",
+   "cssCode": "2098",
+   "netPriceUrl": "https://npc.collegeboard.org/app/cornell",
+   "netPriceIntl": false,
+   "appFormat": "No university-wide essay for fall 2027; you write only the essay(s) for the one college or school you apply to.",
+   "sources": [
+    "https://faq.enrollment.cornell.edu/kb/article/479-what-are-the-essay-questions-for-the-fall-2027-application/",
+    "https://admissions.cornell.edu/first-year-duffield-engineering-applicants",
+    "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+    "https://finaid.cornell.edu/financial-aid-calculators"
+   ],
+   "uncertain": [
+    "supplements: counts and word limits from Cornell's fall 2027 FAQ; topics confirmed only for A&S, Engineering and one CALS prompt",
+    "netPriceIntl: Cornell says its calculators are not intended for international undergraduates"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (BA in Arts and Sciences; BS in Engineering)",
+    "college": "College of Arts and Sciences or Duffield College of Engineering",
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Students affiliate with the CS major after taking CS courses at Cornell and meeting grade requirements; Engineering students usually affiliate in the third semester, A&S students usually apply in spring of year 2."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors (Duffield)",
+    "college": "Duffield College of Engineering",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Admission is to Duffield Engineering as a whole: common first-year curriculum, then apply to affiliate with a major in year 2. Requires 4 years of math incl. calculus, plus physics and chemistry."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": "College of Agriculture and Life Sciences or College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major has 14 programs of study for depth (e.g., Neurobiology and Behavior)."
+   },
+   "neuro": {
+    "offered": "track",
+    "name": "Neurobiology and Behavior (program of study in Biological Sciences)",
+    "college": "College of Agriculture and Life Sciences or College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Enter by completing BIONB 2210 and 2220 (recommended in sophomore year) plus 7 more credits incl. an advanced BIONB course."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science (BA)",
+    "college": "College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Entry requirements not checked (catalog page blocked)."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (BA)",
+    "college": "College of Arts and Sciences",
+    "restricted": "apply-later",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Open only to A&S students; submit a major application after passing three or more psychology courses with C+ or better."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (BA)",
+    "college": "College of Arts and Sciences",
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Declare by online form after ECON 1110, ECON 1120 and MATH 1110; paperwork due by the end of sophomore year."
+   }
+  },
+  "sources": [
+   "https://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf",
+   "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+   "https://admissions.cornell.edu/how-to-apply/first-year-international-applicants",
+   "https://admissions.cornell.edu/node/1423",
+   "https://faq.enrollment.cornell.edu/kb/article/479-what-are-the-essay-questions-for-the-fall-2027-application/",
+   "https://admissions.cornell.edu/how-to-apply/first-year-applicants/cornell-first-year-writing-supplement-prompts",
+   "https://admissions.cornell.edu/first-year-duffield-engineering-applicants",
+   "https://admissions.cornell.edu/how-to-apply/first-year-applicants/college-and-school-admissions-requirements",
+   "https://faq.enrollment.cornell.edu/kb/article/179-does-cornell-require-personal-interviews",
+   "https://finaid.cornell.edu/apply-aid/prospective-international-applicants",
+   "https://finaid.cornell.edu/cost-attend",
+   "https://finaid.cornell.edu/financial-aid-calculators",
+   "https://nbb.cornell.edu/undergraduate",
+   "https://psychology.cornell.edu/major",
+   "https://economics.cornell.edu/declaring-economics-major",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1"
+  ],
+  "uncertain": [
+   "plans: first-year page dates carry no year; ED Nov 1, 2026 and RD Jan 2, 2027 confirmed on the international aid page",
+   "stats.satSubmitPct: CDS percent cell is blank; computed as 1,639 SAT submitters / 3,827 enrolled first-years",
+   "coa: 2026-27 costs not yet published; 2025-26 figures used",
+   "policy.lastSatEarly/lastSatRD: not stated on Cornell's testing page",
+   "majors.cs: affiliation GPA thresholds seen only in search summaries (catalog returned 403), so not given",
+   "majors.bio/neuro: Biological Sciences being offered in both CALS and A&S comes from a search summary of an A&S page, not a page opened",
+   "meritIntl: Levitan (about 5 international students a year) and Tata (India) scholarships are described as for students needing significant aid; no merit aid found",
+   "aid: Cornell's aid page warned (Dec 7) that the CSS Profile and IDOC were temporarily disabled by the College Board",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "=16",
+   "the": "21",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "duke",
+  "name": "Duke",
+  "full": "Duke University",
+  "public": false,
+  "commonApp": true,
+  "city": "Durham",
+  "state": "NC",
+  "lat": 36.0014,
+  "lon": -78.9383,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-02",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "late March/early April",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED is binding for students whose first choice is Duke. The pages read do not say which other early applications are allowed; ED applicants also send first-quarter grades by Nov 20.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 5156)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-02",
+   "ed2": null,
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for the 2026-27 cycle; self-reported scores accepted; highest section scores used; you can opt out of scores and opt in later.",
+  "english": "Recommended, not required, for non-native speakers or students outside an English-medium curriculum. Expected minimums: TOEFL 100 (before Jan 21, 2026) or 5.0 (new scale), IELTS 7, Duolingo 130, PTE 70, Cambridge C1/C2 180.",
+  "cogsci": "Neuroscience (BA/BS) and Psychology (BA/BS) majors; no Cognitive Science major on Duke's list.",
+  "interview": "Optional alumni interviews for a limited number of applicants (virtual, cannot be requested; alumni in 42 countries); InitialView interviews are also considered for international applicants.",
+  "url": "https://admissions.duke.edu/first-year-applicants/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "applied": 55541,
+   "admitted": 2910,
+   "admitRate": 5.2,
+   "ed": null,
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": 48,
+   "satEBRW": [
+    740,
+    760,
+    780
+   ],
+   "satMath": [
+    770,
+    790,
+    790
+   ],
+   "firstYearTotal": 1749,
+   "intlFirstYear": 193,
+   "intlAidCount": 215,
+   "intlAidAvg": 87841,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73740,
+    "fees": 3019,
+    "housing": 22029,
+    "direct": 98788,
+    "total": 103180,
+    "source": "https://financialaid.duke.edu/how-aid-calculated/cost-attendance/",
+    "note": "First-year, double room. housing = housing $11,560 + food $10,469; total adds books $536, personal $3,274 and the lowest domestic transportation estimate ($582). Page range $103,180-$103,975 depending on transportation and $60 Pratt dues."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Test-optional: choose whether scores are considered (can opt in later)",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Highest SAT section scores across dates; ACT section scores across dates are averaged into a superscore."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 85,
+   "feeWaiver": "Available for high financial need through the Common App with counselor endorsement",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": 1,
+    "otherRequired": null,
+    "note": "Two teachers of major academic subjects, preferably from the last two years; Pratt applicants should include a math or science teacher. One optional personal recommendation (employer, mentor, etc.)."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Optional alumni interview by invitation; InitialView considered for internationals",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "Why Duke fits your goals and interests, including Trinity or Pratt academics or other opportunities."
+    },
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "A community that has shaped you and what you would bring to Duke."
+    },
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": "1 of 3",
+     "summary": "Optional: one of three prompts (your viewpoints, a disagreement with someone you care about, or something that excites you)."
+    }
+   ],
+   "supplementsUrl": "https://admissions.duke.edu/apply/",
+   "portfolio": "Optional arts supplement via SlideRoom, due with the ED or RD application",
+   "cssCode": "5156",
+   "netPriceUrl": "https://npc.collegeboard.org/app/duke",
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [
+    "https://admissions.duke.edu/apply/",
+    "https://admissions.duke.edu/checklist/",
+    "https://financialaid.duke.edu/slate/"
+   ],
+   "uncertain": [
+    "netPriceIntl: Duke links the College Board calculator and MyinTuition without saying whether they suit international families"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (BA/BS)",
+    "college": "Trinity College of Arts & Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Duke's majors list does not name the school; listed here under Trinity because Pratt grants only B.S.E. degrees."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering B.S.E. majors (Biomedical, Civil, Environmental, Electrical & Computer, Mechanical, IDEAS)",
+    "college": "Pratt School of Engineering",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants choose Trinity or Pratt; Duke says neither is easier or harder to get into."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (BA/BS)",
+    "college": "Trinity College of Arts & Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "School assignment inferred (see cs)."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (BA/BS)",
+    "college": "Trinity College of Arts & Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "School assignment inferred (see cs)."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": null,
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Not on Duke's list of majors, minors or certificates; see Neuroscience and Psychology."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (BA/BS)",
+    "college": "Trinity College of Arts & Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "School assignment inferred (see cs)."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (BA/BS)",
+    "college": "Trinity College of Arts & Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "School assignment inferred (see cs)."
+   }
+  },
+  "sources": [
+   "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "https://admissions.duke.edu/apply/",
+   "https://admissions.duke.edu/checklist/",
+   "https://admissions.duke.edu/first-year-applicants/",
+   "https://admissions.duke.edu/financial-support/",
+   "https://admissions.duke.edu/resources/",
+   "https://admissions.duke.edu/academic-possibilities/",
+   "https://financialaid.duke.edu/international-students/",
+   "https://financialaid.duke.edu/slate/",
+   "https://financialaid.duke.edu/how-aid-calculated/cost-attendance/",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=2",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1"
+  ],
+  "uncertain": [
+   "stats.ed: Duke's 2025-26 CDS leaves the C21 ED counts blank",
+   "stats.intl: CDS C1 residency breakdown is blank; intlFirstYear is the B2 nonresident first-year count",
+   "plans: the checklist says its dates apply to the 2026-27 cycle but prints no calendar years",
+   "aidDeadlines.early: apply and checklist pages put the CSS Profile with the Nov 2 ED deadline; the financial-support page says Nov 3",
+   "meetsNeed: Duke's FAQ says it meets full demonstrated need for every admitted student; foreign citizens seeking aid are reviewed in a more competitive pool (admit rate usually under half the overall rate)",
+   "policy.lastSatEarly/lastSatRD: not found on the pages read",
+   "majors.college: school names inferred for non-engineering majors",
+   "meritIntl: not checked (Karsh International Scholars page not opened)",
+   "aid: Duke's aid page notes a CSS Profile/IDOC outage and an extended deadline (new date not given)",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "70",
+   "the": "32",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=2",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "northwestern",
+  "name": "Northwestern",
+  "full": "Northwestern University",
+  "public": false,
+  "commonApp": true,
+  "city": "Evanston",
+  "state": "IL",
+  "lat": 42.0558,
+  "lon": -87.6747,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED is binding: if admitted you must withdraw all other applications and enroll. The pages read do not say whether non-binding early applications elsewhere are allowed.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 1565)",
+   "ISAFA (International Student Application for Financial Assistance) if the CSS Profile is not possible",
+   "Parents' national tax forms or employer earnings statements (translated, in USD)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-12-01",
+   "ed2": null,
+   "rd": "2027-02-02"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for first-year applicants; SAT superscored; self-reporting and score choice allowed.",
+  "english": "Required if your first language is not English or your secondary schooling was not in English: Duolingo, IELTS (incl. Indicator) or TOEFL iBT, sent officially (no self-report). No minimum score; English tests are not superscored and TOEFL MyBest is not used.",
+  "cogsci": "Cognitive Science, Neuroscience and Psychology majors, all in Weinberg College of Arts and Sciences.",
+  "interview": "No alumni interviews; international applicants may submit an optional InitialView interview.",
+  "url": "https://admissions.northwestern.edu/apply/identities/international.html",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.enrollment.northwestern.edu/data/2025-2026.pdf",
+   "applied": 52676,
+   "admitted": 3933,
+   "admitRate": 7.5,
+   "ed": {
+    "applied": 5939,
+    "admitted": 1212,
+    "rate": 20.4
+   },
+   "ea": null,
+   "intl": null,
+   "satSubmitPct": 48,
+   "satEBRW": [
+    740,
+    760,
+    770
+   ],
+   "satMath": [
+    770,
+    790,
+    790
+   ],
+   "firstYearTotal": 2139,
+   "intlFirstYear": 253,
+   "intlAidCount": 297,
+   "intlAidAvg": 74186,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 71802,
+    "fees": 1260,
+    "housing": 22941,
+    "direct": 96003,
+    "total": 99375,
+    "source": "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+    "note": "Year confirmed by CDS 2025-26 item G1, which reports 2026-27 costs with the same figures. housing = double room + unlimited meal plan; total adds books $1,239, personal $2,079 and loan fees $54; transportation varies; student health plan ($5,996) not included."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Not required to report all scores from all test dates",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "ED: October or November tests, self-report by Nov 30, 2026. RD: December tests, self-report by Feb 15, 2027. English test scores must be official."
+  },
+  "req": {
+   "application": "Common App, Coalition (Scoir), QuestBridge",
+   "fee": 75,
+   "feeWaiver": "Fee waiver available (separate fee-waiver page); international eligibility not stated",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "One core-subject teacher from junior or senior year; supplemental letters from other references accepted but optional."
+   },
+   "counselorRec": true,
+   "midYearReport": null,
+   "interview": "Optional InitialView for internationals; no alumni interviews",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "background",
+     "required": true,
+     "count": 1,
+     "words": 300,
+     "chars": null,
+     "choose": null,
+     "summary": "How your background has shaped the way you would engage with the Northwestern community (optional for QuestBridge applicants)."
+    },
+    {
+     "type": "short",
+     "required": false,
+     "count": 2,
+     "words": 200,
+     "chars": null,
+     "choose": "up to 2 of 5",
+     "summary": "Optional short answers from five prompts (painting The Rock, a class you would create, groups you would join, Evanston/Chicago, your background and campus diversity)."
+    }
+   ],
+   "supplementsUrl": "https://admissions.northwestern.edu/apply/requirements.html",
+   "portfolio": "Separate Bienen (music), Integrated Science Program and MMSS applications; optional Music Theatre portfolio",
+   "cssCode": "1565",
+   "netPriceUrl": "https://npc.collegeboard.org/app/northwestern",
+   "netPriceIntl": null,
+   "appFormat": "Northwestern's FAQ says the Common App personal essay is optional for Northwestern; one 300-word supplement is required.",
+   "sources": [
+    "https://admissions.northwestern.edu/apply/requirements.html",
+    "https://admissions.northwestern.edu/faqs/writing-supplements/",
+    "https://admissions.northwestern.edu/apply/"
+   ],
+   "uncertain": [
+    "supplements: requirements page says to choose at least one optional prompt, but the writing-supplements FAQ says 0-2 optional answers",
+    "netPriceIntl: not stated"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (BS and BA-CS tracks)",
+    "college": "McCormick School of Engineering and Applied Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "The admissions majors list places both CS tracks in McCormick; an Artificial Intelligence major is also listed."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering BS majors (Biomedical, Chemical, Civil, Computer, Electrical, Mechanical, Industrial, Environmental, Materials Science)",
+    "college": "McCormick School of Engineering and Applied Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed under McCormick."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": "Weinberg College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed under Weinberg."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": "Weinberg College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Listed under Weinberg."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science",
+    "college": "Weinberg College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor in Weinberg."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": "Weinberg College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor in Weinberg."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": "Weinberg College of Arts and Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor in Weinberg."
+   }
+  },
+  "sources": [
+   "https://www.enrollment.northwestern.edu/data/2025-2026.pdf",
+   "https://admissions.northwestern.edu/apply/",
+   "https://admissions.northwestern.edu/apply/application-options.html",
+   "https://admissions.northwestern.edu/apply/requirements.html",
+   "https://admissions.northwestern.edu/apply/identities/international.html",
+   "https://admissions.northwestern.edu/faqs/international-applicants/",
+   "https://admissions.northwestern.edu/faqs/standardized-testing-policy/",
+   "https://admissions.northwestern.edu/faqs/application-process/",
+   "https://admissions.northwestern.edu/faqs/writing-supplements/",
+   "https://admissions.northwestern.edu/academics/majors-minors/index.html",
+   "https://undergradaid.northwestern.edu/",
+   "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/index.html",
+   "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1"
+  ],
+  "uncertain": [
+   "stats.intl: CDS C1 residency cells are blank; intlFirstYear is the B2 nonresident first-year count",
+   "plans.notify: application-options page says ED decisions in December 2026 and RD in March 2027; international page says mid-December",
+   "aidDeadlines: international aid page lists CSS Profile/ISAFA by Dec 1 (ED) and Feb 2 (RD) without years; application-options page gives Dec 1, 2026 and Feb 1, 2027. Aid must also be requested on the application by Nov 1 / Jan 2",
+   "meetsNeed: international page says Northwestern meets 100% of all admitted first-years' demonstrated need for four years",
+   "majors.college: pages read do not say whether applicants apply to a specific school; schools taken from the admissions majors list",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "=45",
+   "the": "=29",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=1",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=1",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "dartmouth",
+  "name": "Dartmouth",
+  "full": "Dartmouth College",
+  "public": false,
+  "commonApp": true,
+  "city": "Hanover",
+  "state": "NH",
+  "lat": 43.7033,
+  "lon": -72.2883,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-01",
+    "notify": "late March or early April",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED is binding: you commit to attend if admitted, barring extenuating circumstances such as unforeseen financial hardship. The page does not say which other early plans are allowed.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-blind",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (code 3351)",
+   "ISFAA (if the CSS Profile fee is a serious hardship)",
+   "Parents' 2025 income tax statement (signed, in English)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-01",
+   "ed2": null,
+   "rd": "2027-02-01"
+  },
+  "testing": "flexible",
+  "testingNote": "Testing required. US high school students send SAT or ACT; students at schools outside the US may instead send three AP exams, IB or A-Level results (final or predicted), or a final national exam. SAT/ACT superscored; self-report allowed.",
+  "english": "Required if English is not your first language and your curriculum has not been taught in English for at least 2 years: TOEFL, IELTS, Duolingo or Cambridge. No minimums; most admits score IELTS above 7, Duolingo above 135, Cambridge above 185, TOEFL above 100 (or 5+ on the new scale).",
+  "cogsci": "Cognitive Science, Neuroscience and Psychology (Psychological and Brain Sciences) majors.",
+  "interview": "Optional alumni interviews (in person, video or phone) offered as alumni availability allows; alumni contact you by email after you apply, and you cannot schedule one. No on-campus interviews.",
+  "url": "https://admissions.dartmouth.edu/apply-dartmouth",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf",
+   "applied": 28230,
+   "admitted": 1699,
+   "admitRate": 6.0,
+   "ed": {
+    "applied": 3552,
+    "admitted": 768,
+    "rate": 21.6
+   },
+   "ea": null,
+   "intl": {
+    "applied": 8163,
+    "admitted": null,
+    "rate": null
+   },
+   "satSubmitPct": 69,
+   "satEBRW": [
+    720,
+    750,
+    770
+   ],
+   "satMath": [
+    720,
+    770,
+    790
+   ],
+   "firstYearTotal": 1205,
+   "intlFirstYear": 154,
+   "intlAidCount": 483,
+   "intlAidAvg": 87562,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 71697,
+    "fees": 2426,
+    "housing": 21778,
+    "direct": 95901,
+    "total": 98946,
+    "source": "https://admissions.dartmouth.edu/afford/cost-attendance",
+    "note": "First-year on campus. housing = housing $13,032 + food $8,746; fees include $519 first-year orientation; total adds books $1,005 and personal $2,040. Health insurance ($5,216) and a required computer are extra; page says at least $250 travel is included but shows no separate line."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": null,
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "Apply page: last testing date early November (ED) and December (RD). IB/A-Level predictions must come from a school official."
+  },
+  "req": {
+   "application": "Common App (QuestBridge for Finalists)",
+   "fee": 85,
+   "feeWaiver": "Waiver available for unusual financial hardship and does not hurt your application; waived for QuestBridge Finalists",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teacher evaluations; a peer recommendation is recommended but not required."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Optional alumni interview by invitation (not guaranteed)",
+   "interviewDeadline": "Respond to an invitation by mid-November (ED) or January-February (RD)",
+   "supplements": [
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": 100,
+     "chars": null,
+     "choose": null,
+     "summary": "How Dartmouth fits you."
+    },
+    {
+     "type": "background",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": "1 of 2",
+     "summary": "Either the environment you grew up in and its effect on you, or an introduction of yourself."
+    },
+    {
+     "type": "other",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": "1 of 6",
+     "summary": "One of six personal prompts (what excites you, living with purpose, a book's insight, a hard conversation, your nerdy side, embracing difference)."
+    }
+   ],
+   "supplementsUrl": "https://admissions.dartmouth.edu/glossary-term/writing-supplement",
+   "portfolio": "Optional art portfolio",
+   "cssCode": "3351",
+   "netPriceUrl": "https://npc.collegeboard.org/student/app/dartmouth",
+   "netPriceIntl": false,
+   "appFormat": null,
+   "sources": [
+    "https://admissions.dartmouth.edu/glossary-term/writing-supplement",
+    "https://admissions.dartmouth.edu/glossary-term/application-fee",
+    "https://admissions.dartmouth.edu/afford/estimate-your-cost"
+   ],
+   "uncertain": [
+    "netPriceIntl: Dartmouth says its calculators are not designed for international students"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No separate schools; students declare a major in sophomore year."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering Sciences",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "A Bachelor of Engineering degree is also listed under Engineering; declare in sophomore year."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Declare in sophomore year."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Declare in sophomore year."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Science",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Interdisciplinary major; declare in sophomore year."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology (Psychological and Brain Sciences)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Declare in sophomore year."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Declare in sophomore year."
+   }
+  },
+  "sources": [
+   "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf",
+   "https://admissions.dartmouth.edu/apply-dartmouth",
+   "https://admissions.dartmouth.edu/apply/testing-policy",
+   "https://admissions.dartmouth.edu/glossary-question/if-english-not-my-first-language-am-i-required-submit-language-proficiency-test",
+   "https://admissions.dartmouth.edu/glossary-term/writing-supplement",
+   "https://admissions.dartmouth.edu/glossary-term/application-fee",
+   "https://admissions.dartmouth.edu/glossary-term/alumni-interview",
+   "https://admissions.dartmouth.edu/apply-dartmouth/universal-need-blind-policy",
+   "https://admissions.dartmouth.edu/afford/apply-financial-aid",
+   "https://admissions.dartmouth.edu/afford/cost-attendance",
+   "https://admissions.dartmouth.edu/afford/estimate-your-cost",
+   "https://admissions.dartmouth.edu/majors-minors",
+   "https://admissions.dartmouth.edu/academics/areas-study",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=6",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=4"
+  ],
+  "uncertain": [
+   "plans.RD: the apply page timeline says January 1, while its QuestBridge section says January 2",
+   "plans: dates on the apply page carry no year; the writing supplement page is labeled Class of 2031",
+   "stats.intl: CDS C1 gives international applicants (8,163) and enrollees (154) but no international admit count",
+   "meetsNeed: aid page says Dartmouth meets the full demonstrated need of all admitted students; need-blind for all non-US citizens",
+   "policy.scoreChoice: the testing page's FAQ answer was not visible",
+   "interview: availability for international applicants not stated",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "=270",
+   "the": "167",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=6",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=4",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "rice",
+  "name": "Rice",
+  "full": "Rice University",
+  "public": false,
+  "commonApp": true,
+  "city": "Houston",
+  "state": "TX",
+  "lat": 29.7169,
+  "lon": -95.4028,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-04",
+    "notify": "late January",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-04",
+    "notify": "April 1",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding. You may apply elsewhere under non-binding plans but must withdraw those applications if admitted to Rice, and may not send new applications after accepting.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "Merit scholarships go to about 20% of admitted students, awarded on merit with no separate application (stated on the international applicants page).",
+  "aidForms": [
+   "CSS Profile (code 6609)",
+   "International Student Financial Statement (with the admission application)",
+   "Parent tax documents uploaded to the applicant portal (not IDOC)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-04",
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT recommended but not required; superscored; once you opt in to having scores considered you cannot switch back. Suggested last tests: SAT October (ED I), December (ED II and RD).",
+  "english": "Required unless you have 2+ years of full-time study in an English curriculum: TOEFL 100 (before Jan 21, 2026) or 5.0 on the new scale, IELTS Academic 7.0, Cambridge C1/C2 185, Duolingo 130; one sitting only, no TOEFL MyBest.",
+  "cogsci": "Cognitive Sciences and Psychological Sciences majors (School of Social Sciences) and a Neuroscience major (Wiess School of Natural Sciences).",
+  "interview": "Optional virtual interviews with alumni or students, requested in the applicant portal (not guaranteed); international applicants may submit InitialView instead.",
+  "url": "https://admission.rice.edu/apply/first-year-international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://ideas.rice.edu/wp-content/uploads/2026/10/CDS_2025-26_WEBSITE_Updated_10-7-2026.pdf",
+   "applied": 36791,
+   "admitted": 2948,
+   "admitRate": 8.0,
+   "ed": {
+    "applied": 5748,
+    "admitted": 647,
+    "rate": 11.3
+   },
+   "ea": null,
+   "intl": {
+    "applied": 8791,
+    "admitted": 332,
+    "rate": 3.8
+   },
+   "satSubmitPct": 59,
+   "satEBRW": [
+    740,
+    760,
+    770
+   ],
+   "satMath": [
+    760,
+    790,
+    800
+   ],
+   "firstYearTotal": 1263,
+   "intlFirstYear": 164,
+   "intlAidCount": 164,
+   "intlAidAvg": 79444,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 71140,
+    "fees": 984,
+    "housing": 20530,
+    "direct": 92654,
+    "total": 97309,
+    "source": "https://financialaid.rice.edu/cost-attendance",
+    "note": "Students entering 2024 or later. housing = on-campus living expenses (housing and food combined); total adds books $1,540 and personal $3,115. Excludes transportation (Rice estimates $3,000 for foreign residents), health insurance and first-year orientation fees ($370 O-Week; $395 international orientation)."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": null,
+   "scoreChoice": "Choose test-optional or opt in; once opted in, scores stay in the review",
+   "lastSatEarly": "October",
+   "lastSatRD": "December",
+   "note": "ACT: September for ED I, December for ED II/RD. Essay sections not considered."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 75,
+   "feeWaiver": "International applicants are not eligible for a fee waiver",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teachers of core academic subjects, ideally one related to your intended field."
+   },
+   "counselorRec": true,
+   "midYearReport": true,
+   "interview": "Optional virtual interview on request; InitialView accepted for internationals",
+   "interviewDeadline": "Request by Nov 3 (ED I) or Jan 6 (ED II/RD); InitialView done by Nov 10 (ED I) or Jan 12 (ED II/RD)",
+   "supplements": [
+    {
+     "type": "intellectual",
+     "required": true,
+     "count": 1,
+     "words": 150,
+     "chars": null,
+     "choose": null,
+     "summary": "Your academic interests and how you plan to explore them at Rice."
+    },
+    {
+     "type": "why",
+     "required": true,
+     "count": 1,
+     "words": 150,
+     "chars": null,
+     "choose": null,
+     "summary": "What draws you to the Rice experience."
+    },
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": 500,
+     "chars": null,
+     "choose": "1 of 2",
+     "summary": "One of two prompts on what you would bring to Rice's residential colleges or community."
+    },
+    {
+     "type": "other",
+     "required": null,
+     "count": 1,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "The Box: upload one two-dimensional image that speaks for itself (described as non-evaluative)."
+    }
+   ],
+   "supplementsUrl": "https://admission.rice.edu/apply/first-year-international-applicants",
+   "portfolio": "Architecture applicants: portfolio plus two 250-word essays; optional art portfolio",
+   "cssCode": "6609",
+   "netPriceUrl": "https://npc.collegeboard.org/app/rice",
+   "netPriceIntl": null,
+   "appFormat": null,
+   "sources": [
+    "https://admission.rice.edu/apply/first-year-international-applicants",
+    "https://financialaid.rice.edu/cost-attendance/estimate-your-cost"
+   ],
+   "uncertain": [
+    "supplements: whether the Box is required is not clear (page calls it non-evaluative)",
+    "netPriceIntl: not stated"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": "George R. Brown School of Engineering and Computing",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors (Bioengineering, Chemical and Biomolecular, Civil and Environmental, Electrical and Computer, Mechanical, Materials Science and NanoEngineering, and more)",
+    "college": "George R. Brown School of Engineering and Computing",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biosciences; Biochemistry and Cell Biology; Ecology and Evolutionary Biology",
+    "college": "Wiess School of Natural Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": "Wiess School of Natural Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Sciences",
+    "college": "School of Social Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological Sciences",
+    "college": "School of Social Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": "School of Social Sciences",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Applicants select a school of study and up to three majors and are reviewed for preparedness for them."
+   }
+  },
+  "sources": [
+   "https://ideas.rice.edu/wp-content/uploads/2026/10/CDS_2025-26_WEBSITE_Updated_10-7-2026.pdf",
+   "https://admission.rice.edu/apply/first-year-international-applicants",
+   "https://admission.rice.edu/apply/international-students",
+   "https://admission.rice.edu/frequently-asked-questions",
+   "https://admission.rice.edu/academics",
+   "https://financialaid.rice.edu/apply-aid/international-students",
+   "https://financialaid.rice.edu/cost-attendance",
+   "https://financialaid.rice.edu/cost-attendance/estimate-your-cost",
+   "https://www.rice.edu/departments",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=3"
+  ],
+  "uncertain": [
+   "stats.ed: CDS C21 counts combine ED I and ED II (5,748 applications, 647 admits)",
+   "plans: international applicants page gives dates without years (Nov 1, Jan 4, April 1) for the 2026-27 cycle",
+   "meetsNeed: Rice says international students who receive need-based aid get 100% of demonstrated need met with grants, but aid goes to a limited number of internationals",
+   "meritIntl: the aid office page does not confirm merit eligibility for first-year internationals",
+   "policy.selfReport: not stated explicitly",
+   "majors.college: Rice FAQ says applicants select a school of study; school names from rice.edu/departments",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "122",
+   "the": "=101",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=3",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=3",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ },
+ {
+  "id": "vanderbilt",
+  "name": "Vanderbilt",
+  "full": "Vanderbilt University",
+  "public": false,
+  "commonApp": true,
+  "city": "Nashville",
+  "state": "TN",
+  "lat": 36.1475,
+  "lon": -86.8025,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-01",
+    "notify": "mid-February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-01",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: if admitted you must immediately withdraw all other applications. You can switch decision plans in MyAppVU up to 2 weeks after the plan deadline.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "International first-years may apply for all merit scholarships (e.g., Cornelius Vanderbilt, Ingram, Chancellor's) through MyAppVU; merit application deadline Dec 1, 2026.",
+  "aidForms": [
+   "CSS Profile or ISFAA"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-01",
+   "ed2": "2027-01-01",
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT optional for fall 2027 and fall 2028 entry (required again for fall 2029); superscored; self-report allowed; you choose review with or without scores.",
+  "english": "Required unless English is your first language or language of instruction, or you scored above 26 on ACT English or above 630 on SAT EBRW. Recommended minimums: TOEFL iBT 5 (new scale), TOEFL Essentials 10.5, IELTS 7.0, Cambridge 185, LanguageCert 75, Duolingo 130; official scores only, not superscored.",
+  "cogsci": "Neuroscience and Psychology majors in the College of Arts and Science; Cognitive Studies (and Child Development) in Peabody College.",
+  "interview": "No admissions interviews; international applicants may submit an optional InitialView video interview.",
+  "url": "https://admissions.vanderbilt.edu/apply/first-year-process/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx",
+   "applied": 48196,
+   "admitted": 2593,
+   "admitRate": 5.4,
+   "ed": {
+    "applied": 6202,
+    "admitted": 874,
+    "rate": 14.1
+   },
+   "ea": null,
+   "intl": {
+    "applied": 9181,
+    "admitted": 366,
+    "rate": 4.0
+   },
+   "satSubmitPct": 24,
+   "satEBRW": [
+    740,
+    750,
+    770
+   ],
+   "satMath": [
+    770,
+    780,
+    790
+   ],
+   "firstYearTotal": 1635,
+   "intlFirstYear": 215,
+   "intlAidCount": 266,
+   "intlAidAvg": 79879,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 69822,
+    "fees": 3384,
+    "housing": 23690,
+    "direct": 96896,
+    "total": 99994,
+    "source": "https://admissions.vanderbilt.edu/affordability/",
+    "note": "Estimated 2026-27. fees = Student Support Fee; housing = housing $15,170 + food $8,520; total = direct $96,896 + indirect $3,098 (books $1,100, personal $1,998), summed here; travel varies."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Choose on the application to be reviewed with or without scores",
+   "lastSatEarly": "October",
+   "lastSatRD": "December",
+   "note": "Preferred last tests: SAT Oct 3, 2026 (ED I); SAT Dec 5, 2026 (ED II and RD)."
+  },
+  "req": {
+   "application": "Common App or Coalition (Scoir); QuestBridge",
+   "fee": 50,
+   "feeWaiver": "Waivers through the Common App/Coalition for US citizens and eligible non-citizens; QuestBridge applicants waived automatically",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two academic teacher letters."
+   },
+   "counselorRec": true,
+   "midYearReport": null,
+   "interview": "Not offered; optional InitialView video for internationals",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "background",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "How part of your identity, culture or background has shaped your growth and what you would add to campus."
+    }
+   ],
+   "supplementsUrl": "https://admissions.vanderbilt.edu/apply/personal-essay-and-short-answer-prompts/",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": "https://vanderbilt.studentaidcalculator.com/survey.aspx",
+   "netPriceIntl": false,
+   "appFormat": null,
+   "sources": [
+    "https://admissions.vanderbilt.edu/apply/first-year-process/",
+    "https://admissions.vanderbilt.edu/apply/personal-essay-and-short-answer-prompts/",
+    "https://admissions.vanderbilt.edu/affordability/"
+   ],
+   "uncertain": [
+    "supplements: the prompt page does not state the cycle year",
+    "cssCode: not listed on the Vanderbilt pages read",
+    "netPriceIntl: calculators are for US citizens and eligible non-citizens only"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (BA listed)",
+    "college": "College of Connected Computing",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "The College of Connected Computing site lists a BA in Computer Science; whether a BS remains in Engineering was not confirmed."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering majors",
+    "college": "School of Engineering",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "The majors list did not load, so specific engineering majors were not confirmed."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": "College of Arts and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "On the Arts and Science majors list."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": "College of Arts and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "On the Arts and Science majors list."
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive Studies",
+    "college": "Peabody College of Education and Human Development",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Peabody also offers Child Development and Human and Organizational Development."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": "College of Arts and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "On the Arts and Science majors list."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": "College of Arts and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "On the Arts and Science majors list (also Economics and History)."
+   }
+  },
+  "sources": [
+   "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx",
+   "https://admissions.vanderbilt.edu/apply/",
+   "https://admissions.vanderbilt.edu/apply/first-year-process/",
+   "https://admissions.vanderbilt.edu/apply/testing-policies/",
+   "https://admissions.vanderbilt.edu/apply/personal-essay-and-short-answer-prompts/",
+   "https://admissions.vanderbilt.edu/affordability/",
+   "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+   "https://www.vanderbilt.edu/financialaid/undergraduate/international/",
+   "https://admissions.vanderbilt.edu/academics/",
+   "https://admissions.vanderbilt.edu/academics/peabody-college/",
+   "https://computing.vanderbilt.edu/",
+   "https://as.vanderbilt.edu/undergraduate-programs/majors-minors/",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=6",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=2"
+  ],
+  "uncertain": [
+   "meetsNeed: first-year process page says admitted internationals with need get 100% of it met with grants/scholarships, but the international costs page ties the 100% pledge to US citizens and says aid goes to a limited number of internationals",
+   "aidDeadlines.ed2: international costs page says Jan 1, 2027; the Apply page shows the CSS/FAFSA priority date extended to Jan 15, 2027",
+   "intlFirstYear: CDS B2 nonresident first-years = 215; the C1 residency table shows 212 enrolled internationals",
+   "majors: the admissions program finder did not load (its data service blocked automated access); A&S majors from the as.vanderbilt.edu list; whether applicants apply to a specific school not confirmed",
+   "lat/lon: from Wikipedia coordinates, not an official page",
+   "rank: Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  ],
+  "rank": {
+   "qs": "265",
+   "the": "92",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?page=6",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?page=2",
+   "note": "Official QS page (topuniversities.com) returned 403; QS and THE 2027 positions read from the xuanxiao.org mirror tables."
+  }
+ }
+]

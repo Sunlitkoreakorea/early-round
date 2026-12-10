@@ -134,7 +134,7 @@
   // 일정 자료가 없는 학교는 학생이 넣은 지원 방식과 마감을 쓴다
   function applyOwnPlans() {
     for (const s of BASE) {
-      if (s._noPlans === undefined) s._noPlans = !(s.plans || []).length;
+      if (s._noPlans === undefined) s._noPlans = !(s.plans || []).some(p => p && p.deadline);
       if (!s._noPlans) continue;
       const own = st.ownPlans[s.id];
       s.plans = Array.isArray(own) ? own.filter(p => p && p.type).map(p => Object.assign({}, p, { own: true })) : [];

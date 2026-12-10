@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "harvey-mudd",
+  "name": "Harvey Mudd",
+  "full": "Harvey Mudd College",
+  "public": false,
+  "commonApp": true,
+  "city": "Claremont",
+  "state": "CA",
+  "lat": 34.1061,
+  "lon": -117.7092,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "Dec. 15",
+    "notifyDate": "2026-12-15"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-05",
+    "notify": "Feb. 15",
+    "notifyDate": "2027-02-15"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-05",
+    "notify": "Apr. 1",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are both binding and differ only in their deadlines; an applicant denied in either ED round cannot apply Regular Decision the same year. HMC accepts applications through the next business day when a deadline falls on a weekend (Nov 15, 2026 is a Sunday).",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": null,
+  "meritIntl": "Internationals may apply for some HMC merit awards, including the So Scholarship reserved for international students (amount not published); merit scholarship deadline Feb 1.",
+  "aidForms": [
+   "CSS Profile (code 4341)",
+   "International Student Application for Financial Assistance (only if the home country blocks the online CSS Profile)",
+   "International Student Certification of Finances via IDOC",
+   "Signed 2025 foreign tax return with translation and Dec 31, 2026 bank/brokerage statements via IDOC"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-05",
+   "rd": "2027-02-01"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for Fall 2027 applicants; HMC says testing will be required again from the Fall 2028 cycle. Scores are not used for merit scholarships.",
+  "english": "Required unless the school's primary language of instruction is English (waiver decided only after you apply). Minimums: TOEFL iBT 100, IELTS Academic 7.5, Duolingo 130 (160-point version), Cambridge C1 Advanced 190 / C2 Proficiency 200. Scores may be self-reported.",
+  "cogsci": "No cognitive science, neuroscience or psychology major at HMC; these can only be pursued as an Off-Campus Major at another Claremont College, together with a required HMC technical minor.",
+  "interview": "Optional. Internationals are encouraged to send an InitialView or Vericant recorded interview instead of an HMC virtual interview (fee, no waiver, not required). HMC also runs online and alumni interviews (one per applicant).",
+  "url": "https://www.hmc.edu/admission/apply/international-applicants/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.hmc.edu/institutional-research/wp-content/uploads/sites/42/2026/03/CDS-HMC-2025.2026_shared.pdf",
+   "applied": 5217,
+   "admitted": 643,
+   "admitRate": 12.3,
+   "ed": {
+    "applied": 594,
+    "admitted": 109,
+    "rate": 18.4
+   },
+   "ea": null,
+   "intl": {
+    "applied": 1295,
+    "admitted": 69,
+    "rate": 5.3
+   },
+   "satSubmitPct": 55,
+   "satEBRW": [
+    740,
+    760,
+    770
+   ],
+   "satMath": [
+    760,
+    790,
+    800
+   ],
+   "firstYearTotal": 236,
+   "intlFirstYear": 30,
+   "intlAidCount": 38,
+   "intlAidAvg": 32564,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 76879,
+    "fees": 401,
+    "housing": 24782,
+    "direct": 102062,
+    "total": 104512,
+    "source": "https://www.hmc.edu/admission/afford/cost-of-attendance/",
+    "note": "On campus. fees = student body fee $401; housing = housing $13,293 + food (19-meal plan) $11,489. total (HMC's figure) adds books $800, personal $1,400 and the fall-only new student orientation fee $250; travel varies and student health insurance (SHIP) is charged but no amount is listed. CDS 2025-26 G1 shows lower first-year tuition ($72,669); the aid office figure is used."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Self-report only your highest section scores on the Common App (or all sittings in the Applicant Hub); HMC considers only the highest section scores.",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "Self-report deadlines Nov 30 (ED I), Jan 25 (ED II), Feb 5 (RD); testing-plan choice due Nov 20 / Jan 10 / Jan 10. Official scores only if enrolling. College Board code 4341."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 70,
+   "feeWaiver": "Fee waiver through the Common App (counselor may be asked to confirm need); ACT, College Board and NACAC waivers honored.",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "One STEM teacher and one humanities, social science or arts teacher."
+   },
+   "counselorRec": false,
+   "midYearReport": null,
+   "interview": "Optional; internationals are encouraged to submit InitialView or Vericant",
+   "interviewDeadline": "2026-11-15 (ED I); 2026-12-15 (ED II, RD)",
+   "supplements": [
+    {
+     "type": "community",
+     "required": true,
+     "count": 1,
+     "words": 500,
+     "chars": null,
+     "choose": null,
+     "summary": "Explain how an experience or a community has shaped the problems you want to solve and the impact you hope to make."
+    },
+    {
+     "type": "short",
+     "required": true,
+     "count": 1,
+     "words": 250,
+     "chars": null,
+     "choose": null,
+     "summary": "Describe a time when asking for help made a difference to your work or wellbeing."
+    }
+   ],
+   "supplementsUrl": "https://www.hmc.edu/admission/?p=55",
+   "portfolio": null,
+   "cssCode": "4341",
+   "netPriceUrl": "https://npc.collegeboard.org/app/hmc",
+   "netPriceIntl": null,
+   "appFormat": "Common App personal essay plus two HMC writing questions (500-word essay, 250-word short answer), two teacher recommendations (STEM + humanities/social science/arts) and the counselor School Report; test-optional for Fall 2027.",
+   "sources": [
+    "https://www.hmc.edu/admission/apply/",
+    "https://www.hmc.edu/admission/?p=55",
+    "https://www.hmc.edu/admission/apply/faqs/",
+    "https://www.hmc.edu/admission/?p=35"
+   ],
+   "uncertain": [
+    "counselorRec: School Report from the counselor is required, but HMC calls the counselor recommendation optional ('when available')",
+    "supplements: prompts read on the HMC First-Year Applicants page, which does not print the cycle year",
+    "midYearReport: not mentioned on the pages read"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.S.); joint majors CS and Mathematics, CS and Physics, CS and Climate",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Everyone takes the Common Core in the first three semesters and need not declare a major until the end of sophomore year; no cap found (open set from absence of any limit)."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering (B.S., single general engineering major)",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "No cap found; declared by the end of sophomore year like other majors."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology; joint majors Chemistry and Biology, Mathematical and Computational Biology, Biology and Climate",
+    "college": null,
+    "restricted": "open",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-health advising not verified on an HMC page."
+   },
+   "neuro": {
+    "offered": "none",
+    "name": "No neuroscience major at HMC",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Possible only as an Off-Campus Major at another Claremont College plus a required HMC technical minor; host programs not verified."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major at HMC",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Possible only as an Off-Campus Major at another Claremont College plus a required HMC technical minor; host programs not verified."
+   },
+   "psych": {
+    "offered": "none",
+    "name": "No psychology major at HMC",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Possible only as an Off-Campus Major at another Claremont College plus a required HMC technical minor."
+   },
+   "econ": {
+    "offered": "none",
+    "name": "No economics major at HMC",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Possible only as an Off-Campus Major at another Claremont College plus a required HMC technical minor."
+   }
+  },
+  "sources": [
+   "https://www.hmc.edu/institutional-research/wp-content/uploads/sites/42/2026/03/CDS-HMC-2025.2026_shared.pdf",
+   "https://www.hmc.edu/institutional-research/institutional-statistics/common-data-set/",
+   "https://www.hmc.edu/admission/apply/",
+   "https://www.hmc.edu/admission/apply/international-applicants/",
+   "https://www.hmc.edu/admission/afford/international-student-financial-aid/",
+   "https://www.hmc.edu/admission/afford/international-student-financial-aid/international-deadlines/regular-decision-international-applicants/",
+   "https://www.hmc.edu/admission/afford/cost-of-attendance/",
+   "https://www.hmc.edu/admission/?p=55",
+   "https://www.hmc.edu/admission/?p=35",
+   "https://www.hmc.edu/admission/apply/faqs/",
+   "https://www.hmc.edu/academics/majors/",
+   "https://www.hmc.edu/admission/discover/academic/",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Harvey%20Mudd",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Harvey%20Mudd",
+   "https://en.wikipedia.org/wiki/Harvey_Mudd_College"
+  ],
+  "uncertain": [
+   "stats.cdsYear: HMC has also posted a 2026-2027 CDS (Dec 2026); 2025-2026 used as the brief prefers",
+   "stats.ed: C21 combines ED I and ED II; the form text says 'Fall 2024 entering class' (template wording) although the file is the 2025-26 CDS",
+   "stats.intlFirstYear: B2 nonresident first-time first-years = 30; the C1 international enrolled column = 32",
+   "meetsNeed: HMC says it can meet 100% of demonstrated need for 'only a handful' of international students; unclear whether every aided international gets full need, so null",
+   "aidDeadlines: CSS Profile dates from HMC's deadline table; IDOC documents are due Dec 1 (ED I), Jan 20 (ED II) and Feb 15 (RD)",
+   "meritIntl: So Scholarship amount not published; seen on HMC's international aid page",
+   "coa.total: excludes SHIP health insurance (amount not listed) and travel",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Harvey%20Mudd",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Harvey%20Mudd",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states the college is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "bryn-mawr",
+  "name": "Bryn Mawr",
+  "full": "Bryn Mawr College",
+  "public": false,
+  "commonApp": true,
+  "city": "Bryn Mawr",
+  "state": "PA",
+  "lat": 40.0264,
+  "lon": -75.3136,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-01",
+    "notify": "early February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-15",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: admitted students must enroll and withdraw all other applications, and the ED agreement is signed by the student, counselor and a parent. Bryn Mawr suggests Regular Decision for families who want to compare aid offers.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "A limited number of merit scholarships for international applicants, awarded by Admissions at the time of admission (no separate application, not negotiable).",
+  "aidForms": [
+   "CSS Profile (code 2049); no other form accepted in its place"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-01",
+   "rd": "2027-01-15"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional for all applicants; CDS 2025-26 marks SAT/ACT 'not required, but considered if submitted' for Fall 2027. The admissions-policies page also says submitted scores are not reviewed by Admissions and are used only for advising, so the official sources conflict.",
+  "english": "Required for internationals unless a native English speaker or fully English-medium for grades 9-12 (bilingual or dual curricula do not count; waiver requested in the portal after applying). Minimums: TOEFL 5 (new scale) / 100 (legacy), IELTS 7, Duolingo 130. Bryn Mawr strongly recommends sending a score even if you qualify for a waiver.",
+  "cogsci": "No cognitive science major found; the Psychology major and the Bi-Co (with Haverford) Neuroscience major are the closest options.",
+  "interview": "Not required but strongly encouraged: on campus, virtual, alumnae/i virtual days or 'In Your Area'; internationals may submit an InitialView interview (applicants in China must use InitialView). One interview, by the application deadline.",
+  "url": "https://brynmawr.edu/node/49656",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://brynmawr.edu/sites/default/files/media/documents/2026-04/CDS%202025-26%20Bryn%20Mawr%20Read%20Only.pdf",
+   "applied": 4260,
+   "admitted": 1199,
+   "admitRate": 28.1,
+   "ed": {
+    "applied": 470,
+    "admitted": 194,
+    "rate": 41.3
+   },
+   "ea": null,
+   "intl": {
+    "applied": 1585,
+    "admitted": 150,
+    "rate": 9.5
+   },
+   "satSubmitPct": 65,
+   "satEBRW": [
+    670,
+    720,
+    750
+   ],
+   "satMath": [
+    620,
+    670,
+    730
+   ],
+   "firstYearTotal": 329,
+   "intlFirstYear": 44,
+   "intlAidCount": 110,
+   "intlAidAvg": 80407,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 71290,
+    "fees": 1561,
+    "housing": 21440,
+    "direct": 94291,
+    "total": 97547,
+    "source": "https://brynmawr.edu/admissions-aid/tuition-financial-aid/tuition-fees-costs",
+    "note": "fees = college fee $1,120 + SGA dues $441; housing = food and housing (room only $12,240). The college's estimated total $97,547 also adds books $1,000, personal $1,000, loan fees $76 and, by the page's arithmetic, the $590-per-semester continuing enrollment fee ($1,180); travel varies and is excluded."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": null,
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Highest section scores considered regardless of test date. Self-reported scores accepted (not for TOEFL, IELTS or IB). CDS C8E: SAT/ACT must arrive by Jan 15. Enrolling students send official scores by Mar 1 (ED) or Jun 1 (RD)."
+  },
+  "req": {
+   "application": "Common App",
+   "fee": 0,
+   "feeWaiver": "No application fee. A CSS Profile fee waiver can be requested in the applicant portal (by Nov 23 for ED I, Jan 8 for ED II, Jan 29 for RD).",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two teachers, typically from core academic subjects."
+   },
+   "counselorRec": true,
+   "midYearReport": "Required by Feb 15 (for internationals in their final year; predicted grades acceptable)",
+   "interview": "Strongly encouraged, not required; InitialView accepted for internationals",
+   "interviewDeadline": "By the application deadline (RD applicants encouraged to interview by 2026-12-15)",
+   "supplements": [
+    {
+     "type": "background",
+     "required": true,
+     "count": 1,
+     "words": 500,
+     "chars": null,
+     "choose": null,
+     "summary": "Bryn Mawr Writing Supplement (250-500 words): something you know to be true about yourself and what in your background or experience led you to it."
+    }
+   ],
+   "supplementsUrl": "https://brynmawr.edu/node/49656",
+   "portfolio": null,
+   "cssCode": "2049",
+   "netPriceUrl": "https://npc.collegeboard.org/app/brynmawr",
+   "netPriceIntl": null,
+   "appFormat": "Common App with the required Bryn Mawr Writing Supplement (250-500 words), counselor and two teacher recommendations, mid-year report; test-optional; no application fee. Non-aid internationals file a Declaration of Finances in the portal.",
+   "sources": [
+    "https://brynmawr.edu/node/49656",
+    "https://brynmawr.edu/admissions-aid/policies-resources/admissions-policies"
+   ],
+   "uncertain": [
+    "counselorRec: internationals without a counselor may use a head teacher or administrator"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (department shared with Haverford)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor listed in the catalog's Areas of Study (seen via search; catalog page blocked)."
+   },
+   "eng": {
+    "offered": "none",
+    "name": "No engineering major",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "4+1 Master's in Engineering with Penn (apply in the first semester of junior year, Feb 1; required Bryn Mawr major depends on the Penn track) plus engineering course exchange with Penn and Swarthmore. A 3-2 program with Caltech appears in older catalogs (not verified for 2026-27)."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-health advising not verified on a Bryn Mawr page."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (Bi-Co major with Haverford)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Bi-College Interdisciplinary Neuroscience Program page confirms the joint program; major status from the catalog listing seen via search."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major found",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Closest: Psychology or Bi-Co Neuroscience."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor (catalog listing seen via search)."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor (catalog listing seen via search)."
+   }
+  },
+  "sources": [
+   "https://brynmawr.edu/sites/default/files/media/documents/2026-04/CDS%202025-26%20Bryn%20Mawr%20Read%20Only.pdf",
+   "https://brynmawr.edu/institutionalresearch/current-facts",
+   "https://brynmawr.edu/node/49656",
+   "https://brynmawr.edu/node/111221",
+   "https://brynmawr.edu/admissions-aid/affordability-financial-aid/domestic-first-year-applicants",
+   "https://brynmawr.edu/admissions-aid/policies-resources/admissions-policies",
+   "https://brynmawr.edu/admissions-aid/tuition-financial-aid/tuition-fees-costs",
+   "https://brynmawr.edu/inside/academic-information/departments-programs/neuroscience",
+   "https://brynmawr.edu/academics/accelerated-degree-programs/abma-programs-partner-institutions/accelerated-masters-41-engineering-program-university-pennsylvania",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Bryn%20Mawr%20College",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Bryn%20Mawr%20College",
+   "https://en.wikipedia.org/wiki/Bryn_Mawr_College"
+  ],
+  "uncertain": [
+   "access: www.brynmawr.edu and catalog.brynmawr.edu returned HTTP 403 to automated fetches, so the first-year admission plans page, testing-policy page and catalog were not read; data come from brynmawr.edu pages that did load",
+   "testing: CDS says scores are considered if submitted for Fall 2027, but the admissions-policies page says Admissions does not review submitted scores",
+   "intlAid: Bryn Mawr calls itself 'need-sensitive' and meets full calculated need of admitted students; it does not state a separate rule for internationals",
+   "stats.intlFirstYear: B2 nonresident first-years 44; C1 international enrolled 45",
+   "stats.ed: C21 combines ED I and ED II; the form text says 'Fall 2024 entering class' (template wording) in the 2025-26 CDS",
+   "coa.fees: excludes the $590/semester continuing enrollment fee that the page's total appears to include",
+   "majors: catalog Areas of Study page blocked (403); major list from a search summary of that page",
+   "policy.lastSat: no last test month published",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Bryn%20Mawr%20College",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Bryn%20Mawr%20College",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states the college is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "smith",
+  "name": "Smith",
+  "full": "Smith College",
+  "public": false,
+  "commonApp": true,
+  "city": "Northampton",
+  "state": "MA",
+  "lat": 42.3175,
+  "lon": -72.6375,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "mid-December",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-05",
+    "notify": "late January",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-15",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: admitted students enroll and withdraw all other applications, though an ED admit whose aid offer does not make attendance possible may be released. Deferred ED applicants are reconsidered with RD.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": "A limited number of merit awards; every applicant is considered automatically at admission. Merit counts toward need rather than on top of need-based aid.",
+  "aidForms": [
+   "CSS Profile (code 3762)",
+   "Noncustodial parent CSS Profile where applicable",
+   "Translated, signed 2025 parent tax return (or International Parent Non-Filer Form plus employer income statement) via IDOC"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-06",
+   "rd": "2027-01-25"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional since 2009 for all applicants, including international citizens.",
+  "english": "Required of international citizens whose first language is not English and who did not attend an English-medium school; TOEFL, IELTS, PTE or Duolingo accepted (MyBest TOEFL accepted). Exempt if English is your first language, all secondary school was in English, 2+ years at an English-taught US school, or IB Diploma/A levels taught in English. No minimum scores published.",
+  "cogsci": "No cognitive science major found; interdepartmental Neuroscience major/minor and Psychology. A Five College Certificate in Cognitive Neuroscience appeared in the 2022-23 catalog (current status not verified).",
+  "interview": "Optional interview with a Smith alum, requested through the applicant portal after applying; availability for applicants abroad not stated.",
+  "url": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://drive.google.com/file/d/1qDhlH43IbOCQzP6xtUHMzTmgEss1I-68/view",
+   "applied": 8102,
+   "admitted": 1816,
+   "admitRate": 22.4,
+   "ed": {
+    "applied": 1107,
+    "admitted": 371,
+    "rate": 33.5
+   },
+   "ea": null,
+   "intl": {
+    "applied": 2987,
+    "admitted": 147,
+    "rate": 4.9
+   },
+   "satSubmitPct": 30,
+   "satEBRW": [
+    720,
+    750,
+    760
+   ],
+   "satMath": [
+    690,
+    730,
+    760
+   ],
+   "firstYearTotal": 698,
+   "intlFirstYear": 84,
+   "intlAidCount": 155,
+   "intlAidAvg": 89103,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 70460,
+    "fees": 308,
+    "housing": 24520,
+    "direct": 95288,
+    "total": 103028,
+    "source": "https://www.smith.edu/admission-aid/tuition-aid-applicants",
+    "note": "fees = student activities fee $308; housing = food and housing $24,520. total computed (the page lists items but no total): direct + health insurance $4,030 + books $800 + average international transportation $1,000 + personal $1,910. Aided internationals get a grant covering Smith health insurance."
+   }
+  },
+  "policy": {
+   "superscore": null,
+   "selfReport": null,
+   "scoreChoice": null,
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Smith's testing page does not address superscoring, self-reporting or last test dates; CDS C8E says SAT/ACT must arrive by Jan 15."
+  },
+  "req": {
+   "application": "Common App or Coalition Application (Scoir)",
+   "fee": 0,
+   "feeWaiver": "No application fee",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two Teacher Evaluation forms."
+   },
+   "counselorRec": true,
+   "midYearReport": "Required: ED I as soon as grades are available, ED II by Jan 5 if available, RD by Feb 15",
+   "interview": "Optional alumni interview, requested in the portal after applying",
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": "Optional Art Supplement (music, visual art, dance) through SlideRoom, accepted Aug 1 - Feb 1 (portfolios started by Feb 1 must be finished by Feb 15)",
+   "cssCode": "3762",
+   "netPriceUrl": "https://npc.collegeboard.org/app/smith",
+   "netPriceIntl": null,
+   "appFormat": "Common App or Coalition/Scoir with no Smith-specific essay listed on the first-year page; counselor recommendation, two teacher evaluations, mid-year report; test-optional; no fee.",
+   "sources": [
+    "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+    "https://www.smith.edu/admission-aid/apply-smith/standardized-testing-policy"
+   ],
+   "uncertain": [
+    "supplements: the Smith first-year page lists no required supplemental essay for 2026-27; third-party guides mention a short essay in earlier cycles (not verified)"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor (2024-25 catalog, seen via search)."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering Science (B.S., ABET-accredited)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "An engineering minor is also offered."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological sciences (exact major title not verified)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Biology major name not confirmed on a page read; pre-health advising not verified."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (interdepartmental major and minor)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major found",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "A Five College Certificate in Cognitive Neuroscience appeared in the 2022-23 catalog; current status not verified."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Department listed in the 2024-25 catalog (seen via search); catalog.smith.edu blocked."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Department listed in the 2024-25 catalog (seen via search); catalog.smith.edu blocked."
+   }
+  },
+  "sources": [
+   "https://drive.google.com/file/d/1qDhlH43IbOCQzP6xtUHMzTmgEss1I-68/view",
+   "https://www.smith.edu/your-campus/offices-services/institutional-research/data-about-smith",
+   "https://drive.google.com/embeddedfolderview?id=1yhtsw9GRf0e2yItkGXFJ6XuqzZxuN0Db",
+   "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+   "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+   "https://www.smith.edu/admission-aid/tuition-aid-applicants",
+   "https://www.smith.edu/admission-aid/apply-smith/standardized-testing-policy",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Smith%20College",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Smith%20College",
+   "https://en.wikipedia.org/wiki/Smith_College"
+  ],
+  "uncertain": [
+   "stats: 2025-26 CDS PDF from the Google Drive folder linked by Smith Institutional Research; its page header still reads 2024-2025 but the data are Fall 2025",
+   "stats.intl: C1 residency is by physical address at application (can include US citizens abroad); B2 nonresident first-years 84 vs C1 international enrolled 80",
+   "intlAid: 'need-aware' comes from a search summary of smith.edu/admission-aid/criteria (the page body did not load); Smith's aid page says it meets the full documented need of all admitted students who apply by the deadlines, and the international page says aid 'ranges widely'",
+   "aidDeadlines: dates printed without years on a page describing 2027-28 aid forms; taken as the 2026-27 cycle",
+   "english: no minimum scores published",
+   "majors: bio/psych/econ names from catalog listings seen via search; catalog.smith.edu returned 403",
+   "rank.qs: the mirror notes Smith was 601-650 in the QS 2019-2022 editions but it is not in the 2027 table",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Smith%20College",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Smith%20College",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states the college is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "colgate",
+  "name": "Colgate",
+  "full": "Colgate University",
+  "public": false,
+  "commonApp": true,
+  "city": "Hamilton",
+  "state": "NY",
+  "lat": 42.8194,
+  "lon": -75.5364,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "Dec. 11",
+    "notifyDate": "2026-12-11"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-15",
+    "notify": "mid-February",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-15",
+    "notify": "late March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: admitted students withdraw all other applications and attend Colgate; the ED agreement is signed by the student, a parent and the counselor.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "CSS Profile (online only; code not stated on the pages read)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-01",
+   "ed2": "2027-01-22",
+   "rd": "2027-01-22"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT optional with no disadvantage; applicants say in the Colgate questions whether to have scores considered.",
+  "english": "Required if the school's language of instruction is not English. Minimums: TOEFL iBT 4.5 (new 1-6 scale), IELTS 7, Duolingo 130; SAT results do not waive it; scores must come from the testing agency (TOEFL code 2086).",
+  "cogsci": "No cognitive science major; Neuroscience major, and the Psychological Science major/minor in the Department of Psychological and Brain Sciences.",
+  "interview": "No Colgate interview described; applicants whose native language is not English are encouraged to submit an InitialView or Vericant interview by Nov 1 (ED I) or Jan 15 (ED II, RD).",
+  "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.colgate.edu/sites/default/files/2026-07/CDS-PDF-2025-2026.pdf",
+   "applied": 17310,
+   "admitted": 3030,
+   "admitRate": 17.5,
+   "ed": {
+    "applied": 1342,
+    "admitted": 477,
+    "rate": 35.5
+   },
+   "ea": null,
+   "intl": {
+    "applied": 6955,
+    "admitted": 303,
+    "rate": 4.4
+   },
+   "satSubmitPct": 23,
+   "satEBRW": [
+    720,
+    740,
+    760
+   ],
+   "satMath": [
+    710,
+    740,
+    770
+   ],
+   "firstYearTotal": 805,
+   "intlFirstYear": 53,
+   "intlAidCount": 119,
+   "intlAidAvg": 86649,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 76828,
+    "fees": 462,
+    "housing": 19356,
+    "direct": 96646,
+    "total": 100224,
+    "source": "https://www.colgate.edu/admission-aid/tuition-fees",
+    "note": "First-year on campus. fees = student activity fee $462; housing = housing $9,348 + required Premier meal plan $10,008 (total billed $96,646). total adds books $1,600, personal $1,128, travel $800+ (domestic estimate) and loan fees $50. Not included: student health insurance $1,805 (if not otherwise covered) and a one-time $50 transcript fee. Colgate's 2027-28 estimate (pending trustee approval): tuition $79,824, total $104,100."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Applicant chooses in the Colgate questions whether scores are considered; self-reported scores or emailed copies accepted, official scores only after a decision.",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Colgate superscores both SAT and ACT."
+  },
+  "req": {
+   "application": "Common App, Coalition on Scoir, or QuestBridge",
+   "fee": 0,
+   "feeWaiver": "The $60 fee is waived for non-US citizens (also for qualifying aid applicants, US veterans and College Board/NACAC/ECO waivers).",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two academic teachers from core subjects in grades 10-12."
+   },
+   "counselorRec": true,
+   "midYearReport": "Due Feb 15 (ED I applicants not penalized if unavailable)",
+   "interview": "InitialView or Vericant encouraged for non-native English speakers",
+   "interviewDeadline": "2026-11-01 (ED I); 2027-01-15 (ED II, RD)",
+   "supplements": [],
+   "supplementsUrl": null,
+   "portfolio": "Optional: SlideRoom arts portfolio ($12), digital presence URL, InitialView video for internationals, VIVA research submission (Nov 1 ED I / Jan 15 ED II and RD), brief work samples",
+   "cssCode": null,
+   "netPriceUrl": "https://www.colgate.edu/admission-aid/financial-aid/estimate-your-aid",
+   "netPriceIntl": null,
+   "appFormat": "Common App, Coalition/Scoir or QuestBridge with a Colgate questions section (testing choice, optional digital presence); counselor and two teacher recommendations; optional supplementary materials; test-optional; free for internationals.",
+   "sources": [
+    "https://www.colgate.edu/admission-aid/apply/first-year-applicants",
+    "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "https://www.colgate.edu/admission-aid/apply/regular-decision"
+   ],
+   "uncertain": [
+    "supplements: the Colgate section of the application exists, but the first-year page gives no essay count or word limits, and the 2026-27 questions could not be checked (web search budget ran out)"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science; Computer Science/Mathematics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Computer Science minor also offered."
+   },
+   "eng": {
+    "offered": "none",
+    "name": "No engineering major or minor",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Engineering appears only as a pre-professional advising program; no dual-degree details on the majors page."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology; Molecular Biology; Environmental Biology; Biochemistry",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Health Sciences is a pre-professional advising program; Global Public and Environmental Health minor."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major or minor",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Closest: Neuroscience or Psychological Science."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological Science (Dept. of Psychological and Brain Sciences)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major and minor."
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics; Mathematical Economics; Environmental Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Economics minor also offered."
+   }
+  },
+  "sources": [
+   "https://www.colgate.edu/sites/default/files/2026-07/CDS-PDF-2025-2026.pdf",
+   "https://www.colgate.edu/admission-aid/apply/international-applicants",
+   "https://www.colgate.edu/admission-aid/apply/first-year-applicants",
+   "https://www.colgate.edu/admission-aid/apply/regular-decision",
+   "https://www.colgate.edu/admission-aid/tuition-fees",
+   "https://www.colgate.edu/admission-aid/tuition-fees/estimated-cost-attendance-2026-27",
+   "https://www.colgate.edu/academics/majors-minors",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Colgate%20University",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Colgate%20University",
+   "https://en.wikipedia.org/wiki/Colgate_University"
+  ],
+  "uncertain": [
+   "plans: Colgate pages print dates without a year; read on current pages in Dec 2026 (ED I Nov 1 also matches CDS C21). CDS lists older notification dates (Dec 15 / Mar 1)",
+   "aidDeadlines: the international page lists CSS Profile by Jan 22 for ED II and RD; the Regular Decision page lists financial aid submission by Jan 15",
+   "stats.intlFirstYear: B2 nonresident first-years 53; C1 international enrolled 51",
+   "stats.ed: C21 combines ED I and ED II",
+   "meritIntl: no merit page read; CDS H6 marks both need-based and non-need-based aid available to nonresidents",
+   "cssCode: not stated on the pages read",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Colgate%20University",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Colgate%20University",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states the college is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "bates",
+  "name": "Bates",
+  "full": "Bates College",
+  "public": false,
+  "commonApp": true,
+  "city": "Lewiston",
+  "state": "ME",
+  "lat": 44.1056,
+  "lon": -70.2042,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-15",
+    "notify": "by December 12",
+    "notifyDate": null
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-10",
+    "notify": "by February 6",
+    "notifyDate": null
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-10",
+    "notify": "by March 20",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: admitted students withdraw other applications, and ED applicants may not apply to other binding ED programs. Bates also takes QuestBridge Match applicants (Oct 1, for US citizens and permanent residents).",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-aware",
+  "meetsNeed": true,
+  "meritIntl": null,
+  "aidForms": [
+   "Bates International Student Application for Financial Aid (BISAFA), submitted in the applicant portal (CSS Profile only for Canadian citizens)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-11-15",
+   "ed2": "2027-01-10",
+   "rd": "2027-01-10"
+  },
+  "testing": "optional",
+  "testingNote": "Test-optional since 1984; Bates superscores SAT and ACT and accepts self-reported scores.",
+  "english": "Required if English is neither your native language nor the main language of your secondary school. TOEFL (any version), IELTS or Duolingo; best score considered; official results only (self-reported English scores not accepted). No minimum scores published.",
+  "cogsci": "No cognitive science major; an interdisciplinary Neuroscience major and a Psychology major.",
+  "interview": "An InitialView or Vericant recorded interview is encouraged but not required (Bates says submitters tend to be more competitive); a Duolingo interview does not count.",
+  "url": "https://www.bates.edu/admission/apply/international-students/",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+   "applied": 9660,
+   "admitted": 1433,
+   "admitRate": 14.8,
+   "ed": {
+    "applied": 949,
+    "admitted": 318,
+    "rate": 33.5
+   },
+   "ea": null,
+   "intl": {
+    "applied": 5039,
+    "admitted": 160,
+    "rate": 3.2
+   },
+   "satSubmitPct": 13.0,
+   "satEBRW": [
+    672.5,
+    710,
+    750
+   ],
+   "satMath": [
+    622.5,
+    715,
+    767.5
+   ],
+   "firstYearTotal": 493,
+   "intlFirstYear": 39,
+   "intlAidCount": 106,
+   "intlAidAvg": 84952,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73760,
+    "fees": 475,
+    "housing": 20800,
+    "direct": 95035,
+    "total": 100437,
+    "source": "https://www.bates.edu/financial-services/costs-and-payment/",
+    "note": "Single fee $94,560 = tuition $73,760 + food and housing $20,800; fees = one-time first-year fee $475. total computed (the page gives no total): adds SHIP health insurance $2,352 (internationals are enrolled automatically), books $900, personal $1,000 and transportation at the top of the listed $250-1,150 range."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Send SAT/ACT only if you want them considered; self-report in the application or email score reports.",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "Official scores required on enrollment; discrepancies can lead to a rescinded offer. SAT code 3076."
+  },
+  "req": {
+   "application": "Common App, Coalition (Scoir) or QuestBridge",
+   "fee": 0,
+   "feeWaiver": "No application fee",
+   "teacherRecs": {
+    "required": 1,
+    "optionalExtra": 1,
+    "otherRequired": null,
+    "note": "One teacher letter required and a second accepted; one optional non-academic recommendation (job, activity) also accepted."
+   },
+   "counselorRec": true,
+   "midYearReport": "ED I first-quarter grades by Dec 1; ED II mid-year by Feb 1; RD mid-year by Feb 15",
+   "interview": "InitialView or Vericant encouraged for internationals",
+   "interviewDeadline": null,
+   "supplements": [],
+   "supplementsUrl": "https://www.bates.edu/admission/apply/",
+   "portfolio": "Optional arts supplements (music, theater, art, dance, film, creative writing) uploaded after applying; due Nov 20 (ED I) or Jan 15 (ED II, RD)",
+   "cssCode": null,
+   "netPriceUrl": "https://www.bates.edu/financial-services/myintuition/",
+   "netPriceIntl": null,
+   "appFormat": "Common App, Coalition/Scoir or QuestBridge; Bates requires no supplemental essay; counselor letter plus one or two teacher letters; test-optional; free to apply.",
+   "sources": [
+    "https://www.bates.edu/admission/apply/",
+    "https://www.bates.edu/admission/apply/application-options/",
+    "https://www.bates.edu/admission/apply/international-students/"
+   ],
+   "uncertain": []
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Digital and Computational Studies (interdisciplinary); no major named Computer Science",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "eng": {
+    "offered": "track",
+    "name": "Engineering Combined Plan (dual degree: part at Bates, part at Case Western, Columbia, Dartmouth, RPI or WashU in St. Louis)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology; Biochemistry",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-health advising not verified on a Bates page."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (interdisciplinary)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Closest: Neuroscience or Psychology."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   }
+  },
+  "sources": [
+   "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+   "https://www.bates.edu/research/common-data-set/",
+   "https://www.bates.edu/admission/",
+   "https://www.bates.edu/admission/apply/",
+   "https://www.bates.edu/admission/apply/application-options/",
+   "https://www.bates.edu/admission/apply/international-students/",
+   "https://www.bates.edu/admission/apply/optional-testing/",
+   "https://www.bates.edu/financial-services/",
+   "https://www.bates.edu/financial-services/financial-aid/deadlines/",
+   "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+   "https://www.bates.edu/financial-services/costs-and-payment/",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Bates",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Bates",
+   "https://en.wikipedia.org/wiki/Bates_College"
+  ],
+  "uncertain": [
+   "aidDeadlines: the Student Financial Services deadlines page gives round dates without a year or an international-specific line; the BISAFA is filed in the portal with the application and aid must be requested on the application",
+   "plans.notify: Bates says decisions arrive 'by' these dates, so notifyDate left null",
+   "stats.intlFirstYear: B2 nonresident first-years 39; C1 international enrolled 43",
+   "stats.sat: CDS reports interpolated percentiles (e.g. 672.5); only 13% of enrollees submitted SAT",
+   "stats.ed: C21 combines ED I and ED II",
+   "coa.total: computed, not published by Bates",
+   "meritIntl: Bates gives need-based aid only, no merit scholarships",
+   "cssCode: CSS Profile not required of non-Canadian internationals",
+   "Class of 2030 profile on bates.edu/admission (later class than the CDS): admit rate 16%, non-US citizens 9%, SAT EBRW 690-750, Math 710-760",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Bates",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Bates",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states the college is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "wlu",
+  "name": "W&L",
+  "full": "Washington and Lee University",
+  "public": false,
+  "commonApp": true,
+  "city": "Lexington",
+  "state": "VA",
+  "lat": 37.7897,
+  "lon": -79.4458,
+  "plans": [
+   {
+    "type": "ED",
+    "deadline": "2026-11-01",
+    "notify": "Dec 15, 2026",
+    "notifyDate": "2026-12-15"
+   },
+   {
+    "type": "ED2",
+    "deadline": "2027-01-05",
+    "notify": "Feb 1, 2027",
+    "notifyDate": "2027-02-01"
+   },
+   {
+    "type": "RD",
+    "deadline": "2027-01-05",
+    "notify": "Apr 1, 2027",
+    "notifyDate": "2027-04-01"
+   }
+  ],
+  "earlyRule": "ED I and ED II are binding: admitted students enroll and withdraw other applications. Johnson Scholarship candidates in any round submit the Johnson essay by Dec 1, 2026; supplemental materials are due Nov 15 (ED I), Jan 15 (ED II) and Feb 1 (RD).",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "need-blind",
+  "meetsNeed": true,
+  "meritIntl": "Johnson Scholarship, W&L's single merit program (described as a $95,000-per-year value), is open to internationals; apply with the Johnson essay by Dec 1, 2026.",
+  "aidForms": [
+   "CSS Profile (or a CSS fee-waiver request by the deadline, then the Profile within one week of admission)"
+  ],
+  "aidDeadlines": {
+   "early": "2026-12-01",
+   "ed2": "2027-01-15",
+   "rd": "2027-02-15"
+  },
+  "testing": "optional",
+  "testingNote": "SAT/ACT not required in the 2026-27 cycle; encouraged for international students on national curricula. IB, A-level or IGCSE results required if applicable (predicted results accepted).",
+  "english": "Required of all internationals: all secondary school in English, IB English A 6-7, an InitialView interview, or tests at the recommended levels of Duolingo 130, IELTS 7, TOEFL iBT 100 (before Jan 2026) / 5 (from Jan 2026). Due Nov 15 (ED I), Dec 1 (Johnson), Jan 15 (ED II), Feb 1 (RD).",
+  "cogsci": "Cognitive and Behavioral Science (B.A./B.S.) is W&L's psychology major; Neuroscience (B.S.) is a separate major.",
+  "interview": "Optional but recommended. Internationals are strongly encouraged to submit an InitialView interview; on-campus/virtual (May-Nov) and alumni (Sep-Jan) interviews are also listed, and some applicants are invited to a committee interview.",
+  "url": "https://www.wlu.edu/admissions/apply/for-international-applicants",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://my.wlu.edu/document/2025-common-data-set",
+   "applied": 8963,
+   "admitted": 1214,
+   "admitRate": 13.5,
+   "ed": {
+    "applied": 1048,
+    "admitted": 289,
+    "rate": 27.6
+   },
+   "ea": null,
+   "intl": {
+    "applied": 4472,
+    "admitted": 80,
+    "rate": 1.8
+   },
+   "satSubmitPct": 29.7,
+   "satEBRW": [
+    710,
+    740,
+    750
+   ],
+   "satMath": [
+    720,
+    740,
+    780
+   ],
+   "firstYearTotal": 499,
+   "intlFirstYear": 45,
+   "intlAidCount": 160,
+   "intlAidAvg": 90617,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 73575,
+    "fees": 1285,
+    "housing": 20575,
+    "direct": 95435,
+    "total": 99880,
+    "source": "https://www.wlu.edu/admissions/tuition-and-costs",
+    "note": "fees = activity $715 + technology $320 + health service $250; housing = room $10,580 + board $9,995. total (W&L's figure) adds books $1,900 and personal $2,545; travel and health insurance not listed."
+   }
+  },
+  "policy": {
+   "superscore": true,
+   "selfReport": true,
+   "scoreChoice": "Applicant decides whether to submit; testing preference and self-reported scores can be changed until the application deadline.",
+   "lastSatEarly": "November",
+   "lastSatRD": "December",
+   "note": "Latest sittings that arrive in time: ED I SAT Nov 7 / ACT Oct 17; ED II and RD SAT Dec 5 / ACT Dec 12. Enrolling students send official scores."
+  },
+  "req": {
+   "application": "Common App, Coalition or QuestBridge",
+   "fee": null,
+   "feeWaiver": "Common App/Coalition fee waiver request accepted; first-year fee amount not stated on the pages read (transfer fee $60)",
+   "teacherRecs": {
+    "required": 2,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "Two high school teachers."
+   },
+   "counselorRec": true,
+   "midYearReport": "Mid-year grades are part of the supplemental materials (RD supplemental deadline Feb 1)",
+   "interview": "Optional; InitialView strongly encouraged for internationals",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "other",
+     "required": false,
+     "count": 1,
+     "words": 800,
+     "chars": null,
+     "choose": null,
+     "summary": "Johnson Scholarship essay of up to 800 words on the Common App Writing Supplement, due Dec 1, 2026; it is the application for all W&L merit scholarships."
+    },
+    {
+     "type": "short",
+     "required": false,
+     "count": null,
+     "words": null,
+     "chars": null,
+     "choose": null,
+     "summary": "Optional short-answer prompts in the applicant portal, which can be answered in writing or as a 2-minute video."
+    }
+   ],
+   "supplementsUrl": "https://www.wlu.edu/admissions/apply",
+   "portfolio": "Optional art or music portfolio",
+   "cssCode": null,
+   "netPriceUrl": "https://wlu.clearcostcalculator.com/student/default/netpricecalculator/survey",
+   "netPriceIntl": null,
+   "appFormat": "Common App, Coalition or QuestBridge; two teacher letters, counselor letter and School Report; optional portal short answers or video; optional Johnson Scholarship essay; test-optional.",
+   "sources": [
+    "https://www.wlu.edu/admissions/apply",
+    "https://www.wlu.edu/admissions/apply/for-international-applicants",
+    "https://www.wlu.edu/admissions/apply/test-optional-policy"
+   ],
+   "uncertain": [
+    "supplements: Johnson essay prompt and the portal short-answer prompts were not read; word limit for the portal prompts unknown",
+    "fee: first-year application fee amount not stated on pages read"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.A./B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Minor also offered; Data Science minors available."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Engineering (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biology (B.A./B.S.); Biochemistry (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Health Professions (Pre-Med) is advising/coursework, not a major."
+   },
+   "neuro": {
+    "offered": "major",
+    "name": "Neuroscience (B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "cogsci": {
+    "offered": "major",
+    "name": "Cognitive and Behavioral Science (B.A./B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Same program W&L also lists as Psychology."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychology, offered as Cognitive and Behavioral Science (B.A./B.S.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics (B.A.)",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "In the Williams School of Commerce, Economics, and Politics; no separate application found."
+   }
+  },
+  "sources": [
+   "https://my.wlu.edu/document/2025-common-data-set",
+   "https://www.wlu.edu/admissions/apply",
+   "https://www.wlu.edu/admissions/apply/for-international-applicants",
+   "https://www.wlu.edu/admissions/apply/for-international-applicants/english-proficiency-policy",
+   "https://www.wlu.edu/admissions/apply/test-optional-policy",
+   "https://www.wlu.edu/admissions/financial-aid",
+   "https://www.wlu.edu/admissions/financial-aid/apply-for-aid",
+   "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
+   "https://www.wlu.edu/admissions/tuition-and-costs",
+   "https://www.wlu.edu/academics/areas-of-study",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Washington%20and%20Lee",
+   "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Washington%20and%20Lee",
+   "https://en.wikipedia.org/wiki/Washington_and_Lee_University"
+  ],
+  "uncertain": [
+   "intlAid: W&L's International Student Aid page says 'W&L is need-blind in its admissions decisions' and meets 100% of demonstrated need with no loans; rare for internationals, so worth rechecking each year",
+   "plans.notify: the apply page gives Dec 15, 2026 / Feb 1, 2027 / Apr 1, 2027; the international page says late December / late January / by April 1",
+   "stats.cdsYear: file is titled '2025 Common Data Set' on my.wlu.edu; its pages read Common Data Set 2025-2026",
+   "stats.intl: C1 residency is by physical address at application; B2 nonresident first-years (45) equal C1 international enrolled (45)",
+   "stats.ed: C21 combines ED I and ED II",
+   "cssCode: not stated on pages read (CDS H7 confirms CSS Profile for nonresidents)",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "unranked",
+   "the": "unranked",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Washington%20and%20Lee",
+   "theSource": "https://xuanxiao.org/en/rankings/the/world-university-rankings/2027?search=Washington%20and%20Lee",
+   "note": "Checked the 2027 QS and THE tables through the xuanxiao.org mirror search, which states W&L is not in either table; official QS/THE pages not checked."
+  }
+ },
+ {
+  "id": "ucsb",
+  "name": "UCSB",
+  "full": "University of California, Santa Barbara",
+  "public": true,
+  "commonApp": false,
+  "city": "Santa Barbara",
+  "state": "CA",
+  "lat": 34.4164,
+  "lon": -119.8464,
+  "plans": [
+   {
+    "type": "RD",
+    "deadline": "2026-11-30",
+    "notify": "mid-March",
+    "notifyDate": null
+   }
+  ],
+  "earlyRule": "No early rounds; a single UC Application filing window Oct 1 - Nov 30, 2026 for fall 2027 (UCSB admits for fall only), with decisions viewable in mid-March.",
+  "ed2Elsewhere": null,
+  "publicEA": null,
+  "intlAid": "none",
+  "meetsNeed": false,
+  "meritIntl": "Very limited; CDS 2025-26 H6: 74 nonresident undergraduates received institutional non-need-based aid, average $27,537.",
+  "aidForms": [],
+  "aidDeadlines": {
+   "early": null,
+   "ed2": null,
+   "rd": null
+  },
+  "testing": "blind",
+  "testingNote": "UCSB says SAT and ACT scores are not used in the admission selection process (UC test-blind).",
+  "english": "Required unless 3+ years of high school were taught entirely in English. UC minimums on UCSB's page: TOEFL iBT 80 (before Jan 2026) / 4.5 (from Jan 2026), IELTS 6.5, Duolingo 115; also AP English 3+, IB English A SL 6 / HL 5, ACT ELA 24, SAT Writing and Language 31 (digital SAT R&W not accepted). Self-report on the UC Application; official scores only after admission.",
+  "cogsci": "No cognitive science or neuroscience major on UCSB's admissions major list; closest are Psychological & Brain Sciences and Biopsychology (College of Letters and Science).",
+  "interview": "No interview (UC Application practice).",
+  "url": "https://admissions.sa.ucsb.edu/international",
+  "stats": {
+   "cdsYear": "2025-2026",
+   "source": "https://drive.google.com/file/d/1FIkvY5dANho45ioG7-JHgO3IPH6-ui1W/view",
+   "applied": 110187,
+   "admitted": 42093,
+   "admitRate": 38.2,
+   "ed": null,
+   "ea": null,
+   "intl": {
+    "applied": 18634,
+    "admitted": 8868,
+    "rate": 47.6
+   },
+   "satSubmitPct": null,
+   "satEBRW": null,
+   "satMath": null,
+   "firstYearTotal": 5082,
+   "intlFirstYear": 630,
+   "intlAidCount": 74,
+   "intlAidAvg": 27537,
+   "coa": {
+    "year": "2026-27",
+    "tuition": 54858,
+    "fees": 2085,
+    "housing": 23985,
+    "direct": 80928,
+    "total": 90216,
+    "source": "https://www.finaid.ucsb.edu/costs-estimated-aid/cost-attendance/ucsb-undergraduate-cost-attendance-budget",
+    "note": "Sample budget for a new first-year in the residence halls (estimate, may not be final). tuition = tuition and Student Services Fee $15,588 + nonresident supplemental tuition $39,270; fees = campus-based fees $2,085; housing = rent $13,203 + food $10,782; total also includes books $1,515, transportation $789, health insurance $4,008, personal $2,652 and phone $324."
+   }
+  },
+  "policy": {
+   "superscore": null,
+   "selfReport": null,
+   "scoreChoice": "SAT/ACT are not considered (test-blind)",
+   "lastSatEarly": null,
+   "lastSatRD": null,
+   "note": "UC does not use SAT/ACT for admission; an SAT Writing and Language score can still meet the English requirement."
+  },
+  "req": {
+   "application": "UC Application",
+   "fee": 95,
+   "feeWaiver": "$80 domestic / $95 international per campus; UC fee waiver is for US applicants and is not available to non-immigrant visa holders (UC-wide, as in the other UC entries; not verified on a UCSB page)",
+   "teacherRecs": {
+    "required": 0,
+    "optionalExtra": null,
+    "otherRequired": null,
+    "note": "UC Application does not use letters of recommendation (UC-wide practice; not verified on a UCSB page)"
+   },
+   "counselorRec": false,
+   "midYearReport": null,
+   "interview": "No interview",
+   "interviewDeadline": null,
+   "supplements": [
+    {
+     "type": "other",
+     "required": true,
+     "count": 4,
+     "words": 350,
+     "chars": null,
+     "choose": "4 of 8",
+     "summary": "Answer four of eight Personal Insight Questions, max 350 words each (leadership, creativity, talent, education, challenge, subject you love, community, why you)."
+    }
+   ],
+   "supplementsUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+   "portfolio": null,
+   "cssCode": null,
+   "netPriceUrl": "https://www.finaid.ucsb.edu/net-price-calculator",
+   "netPriceIntl": null,
+   "appFormat": "UC Application (shared by all UC campuses): self-reported grades and A-G coursework, activities and awards lists, 4 Personal Insight Questions (350 words each), international external exams section; no SAT/ACT, no recommendations.",
+   "sources": [
+    "https://admissions.sa.ucsb.edu/international",
+    "https://admissions.sa.ucsb.edu/deadlines",
+    "https://admissions.sa.ucsb.edu/english-language-proficiency"
+   ],
+   "uncertain": [
+    "fee, recommendations, interview and PIQ wording: UC-wide practice copied from the other UC entries, not re-checked on a UCSB page"
+   ]
+  },
+  "majors": {
+   "cs": {
+    "offered": "major",
+    "name": "Computer Science (B.S.); also a Computer Science major in the College of Creative Studies",
+    "college": "College of Engineering",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Major chosen on the UC Application; UCSB advises engineering and CCS applicants to list an alternate L&S major, implying limited space. Artificial Intelligence and Computer Engineering are also College of Engineering majors. Rules for switching in later not verified."
+   },
+   "eng": {
+    "offered": "major",
+    "name": "Chemical, Computer, Electrical and Mechanical Engineering; Artificial Intelligence",
+    "college": "College of Engineering",
+    "restricted": "direct-admit",
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Apply to the major on the UC Application; an alternate L&S major is recommended."
+   },
+   "bio": {
+    "offered": "major",
+    "name": "Biological Sciences",
+    "college": "College of Letters and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-med is not a major; L&S offers pre-health advising."
+   },
+   "neuro": {
+    "offered": "none",
+    "name": "No neuroscience major on the admissions list",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Closest: Biopsychology or Psychological & Brain Sciences (L&S)."
+   },
+   "cogsci": {
+    "offered": "none",
+    "name": "No cognitive science major on the admissions list",
+    "college": null,
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Closest: Psychological & Brain Sciences or Biopsychology (L&S)."
+   },
+   "psych": {
+    "offered": "major",
+    "name": "Psychological & Brain Sciences; Biopsychology",
+    "college": "College of Letters and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": null
+   },
+   "econ": {
+    "offered": "major",
+    "name": "Economics; Economics & Accounting",
+    "college": "College of Letters and Science",
+    "restricted": null,
+    "admitRate": null,
+    "admitNote": null,
+    "note": "Pre-major status not verified."
+   }
+  },
+  "sources": [
+   "https://drive.google.com/file/d/1FIkvY5dANho45ioG7-JHgO3IPH6-ui1W/view",
+   "https://bap.ucsb.edu/institutional-research",
+   "https://admissions.sa.ucsb.edu/international",
+   "https://admissions.sa.ucsb.edu/deadlines",
+   "https://admissions.sa.ucsb.edu/english-language-proficiency",
+   "https://admissions.sa.ucsb.edu/majors",
+   "https://www.finaid.ucsb.edu/costs-estimated-aid/cost-attendance/ucsb-undergraduate-cost-attendance-budget",
+   "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Santa%20Barbara",
+   "https://www.timeshighereducation.com/world-university-rankings/university-california-santa-barbara",
+   "https://en.wikipedia.org/wiki/University_of_California,_Santa_Barbara"
+  ],
+  "uncertain": [
+   "stats.firstYearTotal: B2 first-time first-year total 5,082 (C1 enrolled sums to 5,081)",
+   "stats.intl: C1 residency is by physical address at application; B2 nonresident first-years 630 vs C1 international enrolled 610",
+   "stats.sat: CDS C9 blank (test-blind)",
+   "intlAid: UCSB says aid and scholarships for internationals are 'very limited' and admits must show private funding; CDS H6 checks both 'non-need-based available' and 'not available'",
+   "coa: sample budget, figures may not be final",
+   "majors: selective or pre-major status not shown on the admissions majors page; UCSB's selective-majors page not read",
+   "rank.qs: official QS page returned 403; position from the xuanxiao.org mirror",
+   "lat/lon: from Wikipedia"
+  ],
+  "rank": {
+   "qs": "173",
+   "the": "=71",
+   "qsSource": "https://xuanxiao.org/en/rankings/qs/world-university-rankings/2027?search=Santa%20Barbara",
+   "theSource": "https://www.timeshighereducation.com/world-university-rankings/university-california-santa-barbara",
+   "note": "QS from the xuanxiao.org mirror (official QS page returned 403); THE '=71st' confirmed on the official THE profile page."
+  }
+ }
+]
