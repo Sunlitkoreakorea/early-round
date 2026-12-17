@@ -29,7 +29,7 @@
       <a href="#apply" data-tab="apply" role="tab"><span>지원서</span></a>
       <a href="#me" data-tab="me" role="tab"><span>나</span></a>
     </nav>
-    <div class="more">
+    <div class="more" style="display:flex;align-items:center;gap:8px"><span data-sync-slot></span>
       <button type="button" id="moreBtn" aria-label="메뉴" aria-expanded="false">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
       </button>
@@ -73,5 +73,6 @@
   <script src="v-uk.js?v=4"></script>
   <script src="v-onboard.js?v=2"></script>
   <script>window.EP.start();</script>
+<script src="/sync/sync.js" defer></script>
 </body>
 </html>
