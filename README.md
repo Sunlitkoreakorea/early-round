@@ -30,6 +30,7 @@ KMLA 자료함(`kmla-profile/v1`)에 이름과 학년이 있으면 가져온다.
 - `tools/raw/ko-names.json`: 한글 이름과 별칭(검색용)
 - `tools/raw/verify-*.json`: 다른 에이전트가 출처와 다시 대조한 결과
 - `python -I tools/build_data.py` 로 `data.js` 생성. 손으로 고칠 값은 `FIX`, `STATS_FIX`, `STATS_PATCH`, `REQ_FIX`.
+- 학교 특징(강점, 수업, 프로그램, 생활, 아쉬운 점): `tools/raw/feat-*.json` (2026-12-18 조사, 119곳) → `python tools/build_feat.py` 로 `feat.js`. 나머지 학교는 `v-feat.js`가 통계로 한 줄만 만든다.
 - 2027년 8월 커먼앱이 열리면 새 시즌으로 다시 확인할 것.
 
 ## 테스트

@@ -799,3 +799,9 @@ a { color: inherit; text-decoration: none; }
   .ev { grid-template-columns: 30px 10px 1fr auto; gap: 8px; }
   .ev .chip { display: none; }
 }
+
+/* 학교 특징 */
+.ftLine { margin: 0 0 8px; font-size: 15px; font-weight: 700; line-height: 1.5; }
+.feat h3 { flex-wrap: wrap; }
+.ftl { margin: 0; padding-left: 16px; }
+.ftl li + li { margin-top: 4px; }

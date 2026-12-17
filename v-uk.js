@@ -125,6 +125,7 @@
         ${s.url ? `<a class="ext" href="${esc(s.url)}" target="_blank" rel="noopener">입학처 ↗</a>` : ''}
       </div>
       <div class="acts"><button type="button" class="saveBtn${st.saved[s.id] ? ' on' : ''}" data-xsave="${esc(s.id)}">${st.saved[s.id] ? '♥ 내 목록에 있음' : '♡ 내 목록에 넣기'}</button>${noCourses(s) ? `<button type="button" class="ghostBtn${inUcas(s.id, 'any') ? ' onBtn' : ''}" data-ucas-add="${esc(s.id)}" data-ucas-key="any">${inUcas(s.id, 'any') ? 'UCAS에서 빼기' : 'UCAS에 넣기'}</button>` : ''}</div>
+      ${E.featHtml(s)}
       <section class="sec">
         <h3>UCAS 마감 <span class="fine">${shiftNote()}</span></h3>
         <div class="facts"><span class="fact"><b>${d ? `${d.getMonth() + 1}월 ${d.getDate()}일` : '미확인'}</b></span>${d ? `<span class="fact">${ddTxt(C.dday(d, E.today()))}</span>` : ''}${s.oxbridge ? '<span class="fact no">Oxford와 Cambridge 중 하나만</span>' : ''}</div>
@@ -196,6 +197,7 @@
         ${o.url ? `<a class="ext" href="${esc(o.url)}" target="_blank" rel="noopener">입학처 ↗</a>` : ''}
       </div>
       <div class="acts"><button type="button" class="saveBtn${st.saved[o.id] ? ' on' : ''}" data-xsave="${esc(o.id)}">${st.saved[o.id] ? '♥ 내 목록에 있음' : '♡ 내 목록에 넣기'}</button></div>
+      ${E.featHtml(o)}
       ${tiles.length ? `<section class="sec"><div class="tiles">${tiles.join('')}</div></section>` : ''}
       ${facts.length ? `<section class="sec"><dl class="dl">${facts.join('')}</dl></section>` : ''}
       <div class="src"><span>확인 ${esc(o.checked || window.DATA_CHECKED || '')}</span>${o.verified ? `<span>두 번째 대조: ${String(o.verified).startsWith('ok') ? '확인됨' : String(o.verified).startsWith('partial') ? '일부' : '못 함'}</span>` : ''}${urls.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">출처 ${i + 1}</a>`).join('')}${uns.length ? `<span class="unsure">공식 페이지로 확정 못 한 것: ${esc([...new Set(uns)].join(', '))}</span>` : ''}</div>`;

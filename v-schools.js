@@ -320,6 +320,7 @@
       <div class="seg" role="group" aria-label="지원 방식">${segs}</div>
       ${iss.length ? `<ul class="issues">${iss.map(i => `<li class="${i.level}">${esc(i.msg)}</li>`).join('')}</ul>` : ''}
       ${s.own ? '' : fitHtml(s)}
+      ${s.own ? '' : E.featHtml(s)}
       ${s.own ? '' : chanceHtml(s)}
       ${s.own ? '' : majorHtml(s)}
       ${plans.length ? `<section class="sec">

@@ -1,0 +1,727 @@
+[
+ {
+  "id": "colby",
+  "line": "AI 연구소와 1월 집중 학기를 갖춘 메인주 대학",
+  "strengths": [
+   "AI: Davis Institute for AI(2021), 학과를 넘나드는 AI 연구와 교육",
+   "미국 미술: Colby College Museum of Art와 연구 기관 Lunder Institute",
+   "학부 연구와 해외 경험: DavisConnects가 자금과 상담 지원"
+  ],
+  "study": "4-1-4 학사력으로 1월에 Jan Plan 진행. 1학년 글쓰기, 외국어, 영역별 배분 이수 필요.",
+  "programs": [
+   {
+    "name": "Davis Institute for Artificial Intelligence",
+    "desc": "리버럴아츠 대학 최초의 학제간 AI 연구소(Colby 발표 기준)"
+   },
+   {
+    "name": "DavisConnects",
+    "desc": "인턴, 연구, 해외 경험 기회를 보장하고 지원"
+   },
+   {
+    "name": "Jan Plan",
+    "desc": "1월 한 달 집중 과목, 교수 인솔 해외 과정 포함"
+   }
+  ],
+  "campus": "메인주 Waterville의 Mayflower Hill 캠퍼스.",
+  "cons": [
+   "대도시가 아닌 메인주 Waterville에 위치",
+   "일부 Jan Plan 과목은 재정지원에 안 들어가는 추가 비용 있음"
+  ],
+  "intl": "",
+  "sources": [
+   "https://news.colby.edu/story/colby-becomes-first-liberal-arts-college-to-establish-major-academic-program-in-artificial-intelligence/",
+   "https://davisconnects.colby.edu/resources/jan-plan-options/",
+   "https://www.colby.edu/academics/course-catalogue/academic-program/academic-requirements/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "conncoll",
+  "line": "학제간 Pathway와 지원금 인턴십이 특징인 대학",
+  "strengths": [
+   "학제간 연구: 공중보건, 사회정의 등 주제형 Integrative Pathways",
+   "예술과 기술 융합: Ammerman Center for Arts and Technology",
+   "인턴십: 교육과정 Connections와 묶은 학교 지원금 제도"
+  ],
+  "study": "교양 과정 Connections를 전원 이수. 선택으로 Integrative Pathway나 학제간 센터를 더하고 4학년에 All-College Symposium에서 발표.",
+  "programs": [
+   {
+    "name": "Connections",
+    "desc": "전공, 교양, 현장 경험을 연결하는 전교생 교육과정"
+   },
+   {
+    "name": "Integrative Pathways",
+    "desc": "큰 주제 하나를 여러 학문으로 파는 선택 과정"
+   },
+   {
+    "name": "Funded Internship Program",
+    "desc": "3학년 인턴, 연구에 최대 3,000달러 지원"
+   }
+  ],
+  "campus": "캠퍼스에 일반에도 개방하는 식물원 Connecticut College Arboretum 있음.",
+  "cons": [
+   "인턴 지원금은 상한 있음(3학년 3,000달러)"
+  ],
+  "intl": "",
+  "sources": [
+   "https://www.conncoll.edu/connections/integrative-pathways/",
+   "https://www.conncoll.edu/career/internships/",
+   "https://www.conncoll.edu/academics/fellowships-scholarships/internal-funding-opportunities/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "rochester",
+  "line": "필수 교양 없이 Cluster로 배우는 연구대학",
+  "strengths": [
+   "광학: 1929년 설립한 Institute of Optics, 광학과 광학공학 전공",
+   "레이저 연구: 대학 연구시설 Laboratory for Laser Energetics",
+   "음악: Eastman School of Music",
+   "의학과 보건: University of Rochester Medical Center와 의대, 간호대"
+  ],
+  "study": "필수 교양과 코어 없음. 글쓰기 요건 하나, 전공 하나, 전공 밖 분야의 3과목 묶음(Cluster)을 이수. 공대생은 Cluster 하나.",
+  "programs": [
+   {
+    "name": "Rochester Curriculum",
+    "desc": "전공 외 분야를 Cluster로 깊게 듣는 방식"
+   },
+   {
+    "name": "Take Five Scholars",
+    "desc": "전공 밖 공부를 위해 수업료 없이 최대 1년 더 수강"
+   },
+   {
+    "name": "Institute of Optics",
+    "desc": "미국 최초의 광학 교육 과정"
+   }
+  ],
+  "campus": "뉴욕주 서부 Rochester 도심 옆 캠퍼스. Eastman은 시내 중심부에 있음.",
+  "cons": [
+   "뉴욕시와 먼 뉴욕주 서부(Buffalo에서 약 1시간)",
+   "Take Five 과목은 졸업, 전공 요건에 인정 안 됨"
+  ],
+  "intl": "합격생의 입증된 재정 필요 100% 지원 명시. 성적장학금은 국적 무관. CSS Profile 필요.",
+  "sources": [
+   "https://admissions.rochester.edu/academics/",
+   "https://admissions.rochester.edu/applying/first-year-students/",
+   "https://www.rochester.edu/about/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "macalester",
+  "line": "트윈시티에서 국제성을 강조하는 리버럴아츠",
+  "strengths": [
+   "국제성: 111개국 출신 학생, 국제주의를 학교 가치로 명시",
+   "생태와 환경: 278에이커 현장 연구소 Ordway 보유",
+   "도시 연계: Saint Paul과 Minneapolis 광역권 생활"
+  ],
+  "study": "연 800개 이상 과목을 여는 학부 중심 리버럴아츠 대학. 여름에는 Ordway에서 거주하며 연구 가능.",
+  "programs": [
+   {
+    "name": "Katharine Ordway Natural History Study Area",
+    "desc": "초원, 숲, 강 배후호를 갖춘 학교 소유 현장 연구소"
+   },
+   {
+    "name": "Charles J. Turck Presidential Honor Scholarship",
+    "desc": "일부 국제학생에게 연 최대 40,000달러, 자동 심사"
+   }
+  ],
+  "campus": "Minnesota주 Saint Paul, 시내에서 약 5마일. 학생 약 2,000명.",
+  "cons": [
+   "국제학생 재정지원 경쟁이 매우 치열함",
+   "입학 때 신청하지 않으면 재학 중 재정지원 신청 불가",
+   "국제학생 CSS Profile 신청비 면제 없음(ISAFA로 대체 가능)"
+  ],
+  "intl": "need 지원 중심에 Turck 장학금. 지원 요청 시 CSS 또는 ISAFA와 재정 신고서 필수.",
+  "sources": [
+   "https://www.macalester.edu/about/",
+   "https://www.macalester.edu/financialaid/international/",
+   "https://www.macalester.edu/biology/facilities/fieldstation/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "oberlin",
+  "line": "음악원과 리버럴아츠를 함께 다니는 대학",
+  "strengths": [
+   "음악: Conservatory of Music, 학사 두 개를 따는 Double Degree",
+   "신경과학: BA와 BS, 종신 교수 전원이 학생과 논문 공저",
+   "미술: 소장품 15,000점 이상의 Allen Memorial Art Museum"
+  ],
+  "study": "재학 중 1월 Winter Term 프로젝트 3회 이수. 혼자 또는 팀으로, 교내외와 해외 모두 가능.",
+  "programs": [
+   {
+    "name": "Double Degree",
+    "desc": "Conservatory 음악학사와 College 문학사를 함께 취득"
+   },
+   {
+    "name": "Winter Term",
+    "desc": "1월 자율 학습, 교직원 지도 그룹 프로젝트 50개 이상"
+   },
+   {
+    "name": "OSCA",
+    "desc": "학생이 운영하는 식사, 주거 협동조합(대학과 별도 비영리단체)"
+   }
+  ],
+  "campus": "Ohio주 Oberlin. 음악원, 대학, 미술관이 한 캠퍼스에 있음.",
+  "cons": [
+   "국제학생 합격률 약 8%(2026년 가을)",
+   "연 35,000달러 이상 낼 수 있는 국제학생이 유리하다고 명시",
+   "지원받는 국제학생 평균 지원액은 총비용의 약 3분의 2"
+  ],
+  "intl": "계산된 재정 필요 100% 지원이 목표. 합격 발표 전에 CSS 또는 ISAFA로 신청해야 함.",
+  "sources": [
+   "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
+   "https://www.oberlin.edu/winter-term",
+   "https://amam.oberlin.edu/about",
+   "https://www.oberlin.edu/arts-and-sciences/departments/neuroscience"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "lafayette",
+  "line": "공학과 리버럴아츠를 함께 배우는 대학",
+  "strengths": [
+   "공학: 화학생명, 토목환경, 전기컴퓨터, 융합, 기계의 ABET 인증 BS",
+   "공학과 국제학: 공학 BS와 International Studies AB 복수학위",
+   "학부 연구: 유급 연구 제도 EXCEL Scholars",
+   "창업: Dyer Center의 펠로십, 벤처 스튜디오, 메이커스페이스"
+  ],
+  "study": "전원 1학년 세미나와 공통 교육과정(Common Course of Study) 이수. 전공이 아닌 대학에 지원하며 공대생은 첫 학기 공통 과목.",
+  "programs": [
+   {
+    "name": "EXCEL Scholars",
+    "desc": "교수와 유급으로 연구, 학기 중, 1월, 여름 가능"
+   },
+   {
+    "name": "Dyer Center for Innovation and Entrepreneurship",
+    "desc": "창업과 시제품 제작 지원"
+   },
+   {
+    "name": "Engineering + International Studies",
+    "desc": "공학 BS와 AB를 함께 따는 40과목 과정, 해외 몰입 경험 필수"
+   }
+  ],
+  "campus": "Pennsylvania주 Easton 캠퍼스.",
+  "cons": [
+   "재정 필요 여부가 합격 판정에 영향 줄 수 있음",
+   "1학년 때 지원 자격이 없으면 이후에도 받을 수 없음",
+   "여름, 1월 학기 비용은 대체로 본인 부담"
+  ],
+  "intl": "합격생의 입증된 필요 전액 지원. CSS Profile 필수. 국제학생용 학교 대출 있음.",
+  "sources": [
+   "https://admissions.lafayette.edu/international/",
+   "https://academics.lafayette.edu/",
+   "https://engineering.lafayette.edu/about/admissions-faq/",
+   "https://dyer.lafayette.edu/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "kenyon",
+  "line": "글쓰기로 알려진 오하이오의 기숙형 대학",
+  "strengths": [
+   "문학과 창작: Kenyon Review와 고교생 Young Writers Workshops",
+   "글쓰기, 음악, 미술: 재능 기준 장학금 운영",
+   "환경과 생태: 700에이커 보호구역 Brown Family Environmental Center"
+  ],
+  "study": "4개 영역(예술, 인문, 자연과학, 사회과학) 배분, 제2외국어, 수리 요건 이수. 전공마다 4학년 Capstone.",
+  "programs": [
+   {
+    "name": "Kenyon Review Young Writers Workshops",
+    "desc": "전 세계 고교생 대상 창작 워크숍"
+   },
+   {
+    "name": "Brown Family Environmental Center",
+    "desc": "산책로와 연구지를 갖춘 학교 자연 보호구역"
+   }
+  ],
+  "campus": "Ohio 중부 Gambier, Kokosing 강 계곡. 전교생이 학교 숙소에 살고 학교 식당 이용.",
+  "cons": [
+   "완전 기숙형이라 캠퍼스 밖 생활 선택이 없음",
+   "AP 학점은 영역 배분과 수리 요건에 인정 안 됨",
+   "재정지원 없이 합격하면 4년 내내 신청 불가"
+  ],
+  "intl": "입증된 필요 100% 지원 명시. CSS 또는 Kenyon 국제 양식. 가정 분담액은 매년 동일.",
+  "sources": [
+   "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+   "https://www.kenyon.edu/offices-and-services/registrar/kenyon-college-course-catalog/academic-policies-and-procedures/requirements-for-the-degree/",
+   "https://www.kenyon.edu/campus-life/sustainability-green-initiatives/brown-family-environmental-center/about-the-bfec/",
+   "https://kenyonreview.org/about/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "richmond",
+  "line": "인턴 지원금과 리더십 단과대가 있는 대학",
+  "strengths": [
+   "리더십: 1992년 생긴 학부 리더십 단과대 Jepson School",
+   "경영: Robins School of Business",
+   "연구와 인턴: Richmond Guarantee로 여름 지원금",
+   "해외 학습: 60개국 이상, 75개 이상 프로그램"
+  ],
+  "study": "Arts & Sciences로 입학해 1학년 세미나와 탐구 영역을 듣고 2학년에 전공 선택. 전공 80여 개.",
+  "programs": [
+   {
+    "name": "Richmond Guarantee",
+    "desc": "무급, 저임금 여름 인턴이나 연구에 최대 5,500달러"
+   },
+   {
+    "name": "Jepson School of Leadership Studies",
+    "desc": "2학년에 들어가는 리더십 전공 과정"
+   },
+   {
+    "name": "Richmond Scholars",
+    "desc": "수업료, 기숙사, 식비 전액 장학. 12월 1일까지 지원"
+   }
+  ],
+  "campus": "Virginia주 Richmond의 University of Richmond 캠퍼스.",
+  "cons": [
+   "국제학생 선발은 need-aware(재정 사정 고려)",
+   "지원 요청한 국제학생의 합격률이 더 낮다고 명시",
+   "국제학생 need 지원 규모는 제한적"
+  ],
+  "intl": "합격하면 입증된 필요 전액 지원. Certification of Financial Responsibility 제출 필수.",
+  "sources": [
+   "https://admission.richmond.edu/process/international/",
+   "https://www.richmond.edu/guarantee",
+   "https://www.richmond.edu/academics/",
+   "https://jepson.richmond.edu/about/index.html"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "case-western",
+  "line": "의료 연구와 공학 co-op이 강점인 대학",
+  "strengths": [
+   "의생명공학: BME 전공, 7개월 유급 co-op(학기+여름)",
+   "의료 연구: Cleveland Clinic, MetroHealth, VA 병원 연구 기회",
+   "창작과 창업: 7층 규모 Sears think[box]",
+   "간호와 보건: 실제 의료 현장 실습"
+  ],
+  "study": "전공이 아닌 대학 단위로 입학해 약 100개 전공, 부전공에서 선택. 통합 교양 요건(Unified General Education) 있음.",
+  "programs": [
+   {
+    "name": "Sears think[box]",
+    "desc": "약 5만 제곱피트의 개방형 메이커스페이스"
+   },
+   {
+    "name": "Co-op Program",
+    "desc": "학기와 여름을 이어 산업체에서 유급 전일제 근무"
+   }
+  ],
+  "campus": "Ohio주 Cleveland 시내 지역 캠퍼스.",
+  "cons": [
+   "국제학생 need 지원은 제한적",
+   "일부 장학금은 추가 에세이 필요"
+  ],
+  "intl": "need 지원 신청은 CSS Profile(코드 1105). 장학금 자동 심사도 있음.",
+  "sources": [
+   "https://case.edu/admission/academics",
+   "https://case.edu/financialaid/undergraduates/international-students",
+   "https://case.edu/thinkbox/",
+   "https://case.edu/admission/apply/international-students"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "trinity-ct",
+  "line": "Hartford 도시 현장과 공학, 인권 과정이 특징",
+  "strengths": [
+   "인권: 1998년 시작, 미국 리버럴아츠 최초의 Human Rights Program",
+   "공학: 리버럴아츠 안의 BS와 BA, 기계 및 전기컴퓨터 분야",
+   "도시와 국제 연구: Center for Urban and Global Studies",
+   "의료 연구: 지역 병원 임상 연구에 참여하는 Health Fellows"
+  ],
+  "study": "J-Term 집중 과목 운영. 초청받은 1학년은 Gateway Programs 참여 가능. Cape Town, New York, Rome, Vienna 현지 과정.",
+  "programs": [
+   {
+    "name": "Human Rights Program",
+    "desc": "전공, 부전공과 인권 인턴 지원금"
+   },
+   {
+    "name": "Health Fellows Program",
+    "desc": "수업과 병행해 주 30시간가량 임상 연구"
+   },
+   {
+    "name": "Gateway Programs",
+    "desc": "예술, 과학, 도시, 인문 등 1학년 초청 과정"
+   }
+  ],
+  "campus": "Connecticut주 Hartford 도시 캠퍼스. 시내 현장 학습과 인턴 연계.",
+  "cons": [
+   "국제학생 need 지원은 제한된 인원에게만 제공",
+   "입학 때 재정지원을 신청해야 이후 자격 유지 가능"
+  ],
+  "intl": "need 지원 희망 시 CSS Profile 필수, 비희망 시 재정 증명서 제출.",
+  "sources": [
+   "https://www.trincoll.edu/human-rights/about/",
+   "https://www.trincoll.edu/academics/special-academic-programs/",
+   "https://www.trincoll.edu/academics/",
+   "https://bulletin.trincoll.edu/general-information/financial-aid"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "whitman",
+  "line": "야외 환경 학기와 3-2 공학이 있는 작은 대학",
+  "strengths": [
+   "환경과 지질: 서부를 돌며 배우는 Semester in the West",
+   "공학 진학: Caltech, Columbia, WashU, UW와 3-2 과정",
+   "작은 수업: 학생 대 교수 9:1, 평균 17명"
+  ],
+  "study": "1학년에 가을, 봄 세미나 두 과목을 전원 이수. 7개 탐구 영역에서 각 3학점 이상 필요.",
+  "programs": [
+   {
+    "name": "Semester in the West",
+    "desc": "밴과 야영으로 미국 서부를 도는 가을 환경 학기"
+   },
+   {
+    "name": "3-2 Engineering",
+    "desc": "Whitman 3년 후 협약 공대 2년, 학위 두 개"
+   },
+   {
+    "name": "First-Year Seminars",
+    "desc": "여러 학과 교수팀과 탐구, 논증 글쓰기"
+   }
+  ],
+  "campus": "Washington주 Walla Walla의 학생 약 1,500명 캠퍼스. 국제학생과 지역 가정을 잇는 프로그램 있음.",
+  "cons": [
+   "3-2 공학의 편입은 보장되지 않음(B+ 평균 필요)",
+   "AP, IB 학점은 교양 요건에 인정 안 됨",
+   "Semester in the West는 2학년 이상만 참여"
+  ],
+  "intl": "국제학생의 재정 필요 전액 지원 명시. UWC 졸업생 추가 혜택 있음.",
+  "sources": [
+   "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students",
+   "https://www.whitman.edu/academics/majors-and-programs/engineering",
+   "https://catalog.whitman.edu/degree-requirements-and-distribution/general-studies-requirements-fall-2024-and-later",
+   "https://www.whitman.edu/admission-and-aid/student-voices/semester-in-the-west-a-whitman-semester-on-the-road"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "dickinson",
+  "line": "해외 학습과 지속가능성 교육이 강한 대학",
+  "strengths": [
+   "해외 학습: 학생 60%가 35개국 이상에서 공부",
+   "환경: 수질 감시 프로그램 ALLARM, 유기농 College Farm",
+   "국제 경영: 인턴십이 필수인 International Business & Management",
+   "안보 연구: 7과목의 Security Studies 수료 과정"
+  ],
+  "study": "40개 넘는 전공에 부전공, 수료 과정 선택. 교수와 함께하는 연구와 현장 중심 수업.",
+  "programs": [
+   {
+    "name": "ALLARM",
+    "desc": "1986년부터 학생이 지역 수질 감시와 하천 복원 참여"
+   },
+   {
+    "name": "Security Studies Certificate",
+    "desc": "국제관계, 안보정책 핵심 과목과 선택 4과목"
+   },
+   {
+    "name": "Burgess Institute for the Global Economy",
+    "desc": "모든 전공생을 경영, 금융 진로와 연결"
+   }
+  ],
+  "campus": "Pennsylvania주 Carlisle 캠퍼스.",
+  "cons": [
+   "Security Studies는 전공이 아닌 수료 과정"
+  ],
+  "intl": "",
+  "sources": [
+   "https://www.dickinson.edu/homepage/285/academics",
+   "https://www.dickinson.edu/homepage/129/academics",
+   "https://www.dickinson.edu/Allarm",
+   "https://www.dickinson.edu/homepage/482/security_studies_curriculum"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "earlham",
+  "line": "일본 교류와 지원금 경험이 특징인 퀘이커 대학",
+  "strengths": [
+   "일본학: 1963년부터 교류, Institute for Education on Japan 운영",
+   "평화와 국제 연구: Peace and Global Studies 전공",
+   "자연사와 박물관학: Joseph Moore Museum에서 인턴 가능"
+  ],
+  "study": "Epic Advantage로 인턴, 현장 연구, 교수 인솔 연구 중 선택. 4년간 진로 코칭 제공.",
+  "programs": [
+   {
+    "name": "Epic Advantage",
+    "desc": "학생당 최대 5,000달러의 경험 활동 지원금"
+   },
+   {
+    "name": "Institute for Education on Japan",
+    "desc": "일본학 프로그램과 지역 교류를 총괄"
+   },
+   {
+    "name": "Joseph Moore Museum",
+    "desc": "학생이 일하며 배우는 학교 자연사 박물관"
+   }
+  ],
+  "campus": "Indiana주 Richmond. 퀘이커 전통. 국제학생 비율은 약 20%(자료 연도마다 다름).",
+  "cons": [
+   "Epic Advantage는 재학 중 한 번만 사용 가능",
+   "지원금은 과세 대상 소득으로 취급"
+  ],
+  "intl": "Common App 지원, 1학년 정시 마감 2월 1일. 시험 점수 선택 제출.",
+  "sources": [
+   "https://earlham.edu/epic",
+   "https://earlham.edu/apply",
+   "https://earlham.edu/news-events/a-living-legacy-with-japan-140-years-and-growing/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "ucla",
+  "line": "LA의 대형 연구대학, 병원과 예술대가 강점",
+  "strengths": [
+   "의학과 보건: UCLA Health, 2026년 U.S. News 캘리포니아 1위",
+   "나노과학: California NanoSystems Institute(UCSB와 공동)",
+   "예술: 음악, 연극영화TV, 예술건축 단과대 운영",
+   "연구 성과: 노벨상 수상자 17명(학교 집계)"
+  ],
+  "study": "분기제(quarter). Letters and Science는 지원 때 적은 전공이 합격에 영향을 주지 않고 미정 지원도 많음.",
+  "programs": [
+   {
+    "name": "School of Theater, Film and Television",
+    "desc": "별도 보충 지원이 필요한 영상, 연극 단과대"
+   },
+   {
+    "name": "Herb Alpert School of Music",
+    "desc": "별도 심사로 뽑는 음악 단과대"
+   },
+   {
+    "name": "California NanoSystems Institute",
+    "desc": "과학, 공학, 의학이 함께하는 연구소"
+   }
+  ],
+  "campus": "Los Angeles의 Westwood. Hollywood와 다운타운이 가까움.",
+  "cons": [
+   "국제학생에게 장학금, 재정지원 없음",
+   "EA, ED 없이 가을 입학만 선발",
+   "일부 예술, 간호 전공은 1지망으로만 심사"
+  ],
+  "intl": "재정지원 없음. 2026년 가을 기준 최소 약 80,739달러 증빙. SAT 미반영.",
+  "sources": [
+   "https://admission.ucla.edu/apply/international-applicants",
+   "https://admission.ucla.edu/apply/first-year",
+   "https://www.ucla.edu/about",
+   "https://www.uclahealth.org/about-us"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "ucsd",
+  "line": "8개 칼리지 체제의 해양과 이공계 연구대학",
+  "strengths": [
+   "해양과 지구과학: Scripps Institution of Oceanography",
+   "계산과 데이터: San Diego Supercomputer Center",
+   "공학: Jacobs School, 생명공학부터 구조공학까지 6개 학과"
+  ],
+  "study": "분기제. 8개 칼리지 중 하나에 배정되고 칼리지마다 교양 요건이 다름. 전공은 칼리지와 무관하게 선택.",
+  "programs": [
+   {
+    "name": "Undergraduate Colleges",
+    "desc": "Revelle, Muir 등 8곳, 지원 때 선호 순위 제출"
+   },
+   {
+    "name": "Scripps Institution of Oceanography",
+    "desc": "해양, 지구, 대기과학 학부와 대학원 과정"
+   },
+   {
+    "name": "San Diego Supercomputer Center",
+    "desc": "UC 계열에서 유일한 슈퍼컴퓨터 센터"
+   }
+  ],
+  "campus": "San Diego의 La Jolla, 태평양이 보이는 캠퍼스. 1학년은 보통 소속 칼리지 기숙.",
+  "cons": [
+   "전공에 따라 선수과목과 선발 기준이 있음",
+   "부모가 비거주자면 거주자 등록금 전환이 매우 어려움"
+  ],
+  "intl": "영어: TOEFL 4.5(2026년 1월 전 83), IELTS 7, DET 115 이상. SAT 미반영.",
+  "sources": [
+   "https://admissions.ucsd.edu/international/index.html",
+   "https://admissions.ucsd.edu/why/colleges/",
+   "https://catalog.ucsd.edu/front/undergraduate-education.html",
+   "https://www.sdsc.edu/about/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "ucdavis",
+  "line": "수의학과 농학 기반이 탄탄한 대형 주립대",
+  "strengths": [
+   "농업과 환경: College of Agricultural and Environmental Sciences",
+   "수의학: 대학원 과정 School of Veterinary Medicine",
+   "해양생물: Bodega Marine Laboratory, 362에이커 보호구역",
+   "신경발달 연구: 자폐 등을 다루는 MIND Institute"
+  ],
+  "study": "농업환경, 생명과학, 공학, 문리대의 4개 단과대에서 100개 넘는 전공 선택.",
+  "programs": [
+   {
+    "name": "Bodega Marine Laboratory",
+    "desc": "캠퍼스 밖 해안 연구소, 기후와 해양 건강 연구"
+   },
+   {
+    "name": "MIND Institute",
+    "desc": "Sacramento의 신경발달장애 연구, 진료 기관"
+   }
+  ],
+  "campus": "Sacramento 서쪽 약 15마일의 대학 도시 Davis. 자전거 이용이 많음.",
+  "cons": [
+   "학생 약 4만 명의 대규모 학교",
+   "MIND Institute는 Davis가 아닌 Sacramento에 있음"
+  ],
+  "intl": "국제학생도 미국 학생과 같은 요건, 같은 선발 과정으로 심사.",
+  "sources": [
+   "https://www.ucdavis.edu/about",
+   "https://www.ucdavis.edu/academics",
+   "https://www.ucdavis.edu/admissions/undergraduate/international",
+   "https://health.ucdavis.edu/mindinstitute/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "uci",
+  "line": "학습과 기억 연구, 컴퓨팅 단과대가 있는 주립대",
+  "strengths": [
+   "신경과학: 1983년 설립한 학습, 기억 전문 연구소 CNLM",
+   "컴퓨팅: Bren School의 컴퓨터과학, 정보학, 통계학",
+   "학제간 공학: ICS, 공대, 자연과학이 함께 쓰는 연구동"
+  ],
+  "study": "15개 단과대에 220개 넘는 과정. 우수 학생은 Campuswide Honors Collegium에 참여 가능.",
+  "programs": [
+   {
+    "name": "Donald Bren School of Information & Computer Sciences",
+    "desc": "UC 최초의 컴퓨팅 단과대"
+   },
+   {
+    "name": "Center for the Neurobiology of Learning and Memory",
+    "desc": "분자부터 행동까지 기억을 연구"
+   },
+   {
+    "name": "Campuswide Honors Collegium",
+    "desc": "별도 교육과정과 기숙 선택이 있는 우등 과정"
+   }
+  ],
+  "campus": "Southern California 해안 인근 Irvine. 학생 36,000명 이상.",
+  "cons": [
+   "학생 36,000명이 넘는 대규모 학교",
+   "Honors 과정은 별도 선발 요건이 있음"
+  ],
+  "intl": "",
+  "sources": [
+   "https://uci.edu/about/",
+   "https://ics.uci.edu/about/",
+   "https://cnlm.uci.edu/about/",
+   "https://honors.uci.edu/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "umich",
+  "line": "학부 연구 제도가 있는 대형 주립대",
+  "strengths": [
+   "학부 연구: UROP에서 교수, 연구원 멘토와 연구",
+   "소규모 공동체: LSA 안의 Residential College",
+   "폭넓은 교양: LSA의 5개 영역 30학점 배분 이수"
+  ],
+  "study": "문리대(LSA)는 5개 영역에서 30학점 배분 이수. Residential College 학생도 같은 학위 요건 적용.",
+  "programs": [
+   {
+    "name": "UROP",
+    "desc": "신입생도 입학 전 여름에 지원하는 학부 연구 프로그램"
+   },
+   {
+    "name": "Residential College",
+    "desc": "LSA 학생 전용 과정, 1학년 글쓰기 세미나 운영"
+   }
+  ],
+  "campus": "",
+  "cons": [
+   "Residential College와 Honors는 LSA 학생만 가능",
+   "AP 학점은 LSA 영역 배분에 인정 안 됨"
+  ],
+  "intl": "",
+  "sources": [
+   "https://prod.lsa.umich.edu/lsa/academics/lsa-requirements/area-distribution-requirement.html",
+   "https://prod.lsa.umich.edu/rc/curriculum/requirements.html",
+   "https://prod.lsa.umich.edu/urop/prospective-students.html"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "uva",
+  "line": "학생 자치 Honor Code와 데이터과학대가 있는 주립대",
+  "strengths": [
+   "데이터과학: 2019년 세운 School of Data Science, BSDS 학위",
+   "의학: UVA Health, NCI 지정 종합암센터 보유",
+   "문리 교육: 1학년 세미나 중심의 College Curriculum"
+  ],
+  "study": "College of Arts & Sciences는 Engagements 세미나 4개, 언어와 수리 등 Literacies, 7개 분야 과목을 이수.",
+  "programs": [
+   {
+    "name": "Engagements",
+    "desc": "미학, 경험, 차이, 윤리를 다루는 1학년 소규모 수업"
+   },
+   {
+    "name": "Bachelor of Science in Data Science",
+    "desc": "데이터과학 학부 학위, 부전공도 있음"
+   },
+   {
+    "name": "The Lawn",
+    "desc": "Jefferson이 설계한 중심 구역, 일부 학생이 거주"
+   }
+  ],
+  "campus": "Virginia주 Charlottesville. UNESCO 세계유산 캠퍼스, 학생이 직접 운영하는 Honor Code.",
+  "cons": [
+   "College Curriculum은 Arts & Sciences 학생 대상",
+   "McIntire 등 일부 단과대는 재학 중 옮겨 들어가는 방식"
+  ],
+  "intl": "",
+  "sources": [
+   "https://www.virginia.edu/aboutuva",
+   "https://gened.as.virginia.edu/new-college-curriculum",
+   "https://datascience.virginia.edu/about"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "unc",
+  "line": "보건, 언론, 경영이 알려진 주립대",
+  "strengths": [
+   "공중보건: Gillings School of Global Public Health의 BSPH",
+   "언론과 광고: Hussman School, 학부생 약 1,200명",
+   "경영: Kenan-Flagler Business School의 BSBA"
+  ],
+  "study": "전교 교양 IDEAs in Action 이수. 경영, 보건 일부 전공은 입학 후 2학년 무렵 지원.",
+  "programs": [
+   {
+    "name": "Assured Enrollment",
+    "desc": "고교 지원 때 뽑아 경영 전공 진입을 보장하는 경로"
+   },
+   {
+    "name": "Hussman School of Journalism and Media",
+    "desc": "저널리즘, 광고홍보 전공과 스포츠 등 세부 트랙"
+   },
+   {
+    "name": "IDEAs in Action",
+    "desc": "탐구와 증거 판단을 기르는 교양 교육과정"
+   }
+  ],
+  "campus": "North Carolina주 Chapel Hill 캠퍼스.",
+  "cons": [
+   "국제학생은 need 재정지원 대상이 아님",
+   "경영, 공중보건 전공은 따로 지원해 선발"
+  ],
+  "intl": "need 지원 없음. 비거주자 총비용 전액 부담 예상. 지원비 85달러.",
+  "sources": [
+   "https://admissions.unc.edu/apply/types-of-applications/international-first-year-students/",
+   "https://www.kenan-flagler.unc.edu/programs/undergraduate-business/admissions/",
+   "https://hussman.unc.edu/about"
+  ],
+  "sourced": "full"
+ }
+]

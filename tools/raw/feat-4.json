@@ -1,0 +1,715 @@
+[
+ {
+  "id": "bu",
+  "line": "보스턴 도심에서 학부 연구 기회가 많은 대형 사립대",
+  "strengths": [
+   "감염병: BSL-4 실험실을 갖춘 NEIDL을 BU가 소유하고 운영",
+   "의학, 공중보건: 1948년 시작된 Framingham Heart Study에 참여",
+   "학부 연구: UROP이 교수 지도 연구에 연구비 지원, 전 전공 대상",
+   "폭넓은 선택: 의대, 공대, Questrom 경영대 등 300개 이상 프로그램"
+  ],
+  "study": "BU Hub라는 교양 요건을 6개 영역에 걸쳐 채움. 보통 10~12과목 분량이며 일부는 교과 외 활동으로도 충족.",
+  "programs": [
+   {
+    "name": "Kilachand Honors College",
+    "desc": "별도 지원하는 아너스 과정. Hub 요건 상당 부분을 여기서 이수"
+   },
+   {
+    "name": "UROP",
+    "desc": "학부생 연구비 지원 제도. Charles River와 의대 캠퍼스 연구 모두 가능"
+   },
+   {
+    "name": "NEIDL",
+    "desc": "신종 감염병을 연구하는 생물안전 실험 시설"
+   }
+  ],
+  "campus": "보스턴의 Charles River 캠퍼스와 별도 의대 캠퍼스로 구성. 도시 속에 자리한 대형 대학.",
+  "cons": [
+   "국제학생은 BU의 need-based 재정지원 대상이 아님",
+   "2026/2027 학비만 $73,024로 높음"
+  ],
+  "intl": "need-based 지원 없음. merit 장학금은 가능, 12월 1일까지 원서 제출.",
+  "sources": [
+   "https://www.bu.edu/admissions/financial-aid/",
+   "https://www.bu.edu/urop",
+   "https://www.bu.edu/neidl/about/",
+   "https://www.bu.edu/academics/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "bc",
+  "line": "인문 코어가 탄탄한 보스턴 외곽의 예수회 대학",
+  "strengths": [
+   "경영: Carroll School, 회계, 재무, 마케팅, 애널리틱스 등 학과",
+   "인문학: 철학 2과목과 신학 6학점을 전원이 이수하는 코어",
+   "융합 연구: Schiller Institute가 에너지, 건강, 환경 연구",
+   "공학: 인문 코어와 결합한 Human-Centered Engineering 전공"
+  ],
+  "study": "15개 요건의 코어 커리큘럼. 역사, 철학, 신학, 자연과학, 사회과학 등을 고루 듣고 1학년 글쓰기 세미나는 약 15명.",
+  "programs": [
+   {
+    "name": "PULSE",
+    "desc": "지역 봉사 활동과 철학, 신학 수업을 1년간 묶은 과정"
+   },
+   {
+    "name": "Perspectives on Western Culture",
+    "desc": "철학과 신학 코어를 채우는 1년짜리 고전 읽기 과정"
+   },
+   {
+    "name": "Gabelli Presidential Scholars",
+    "desc": "매년 신입생 15명에게 전액 학비 장학금과 여름 프로그램 지원"
+   }
+  ],
+  "campus": "보스턴 외곽 Chestnut Hill. 대부분 3년 기숙사 보장, 4학년도 90% 넘게 교내 거주를 선택.",
+  "cons": [
+   "3년 보장 학생은 3학년 때 캠퍼스 밖 아파트에 거주해야 함",
+   "코어 요건이 많아 자유 선택 여지가 줄 수 있음",
+   "need-based 지원은 미국 시민, 영주권자 대상"
+  ],
+  "intl": "학부 need-based 지원 대상은 미국 시민과 영주권자. 국제학생은 비용 준비 필요.",
+  "sources": [
+   "https://www.bc.edu/bc-web/schools/mcas/undergraduate/core-curriculum/core-requirements.html",
+   "https://bc.edu/bc-web/offices/student-affairs/sites/residential-life/living-in-bc-housing.html",
+   "https://www.bc.edu/bc-web/offices/student-services/financial-aid/undergraduate/how-aid-works.html",
+   "https://www.bc.edu/bc-web/schools/carroll-school.html"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "northeastern",
+  "line": "co-op 유급 실무가 학업에 들어오는 보스턴 도심 대학",
+  "strengths": [
+   "실무 경험: co-op 1회가 보통 6개월, 채용 플랫폼에 3,800곳 이상 고용주",
+   "네트워크 과학: Network Science Institute가 박사과정 운영",
+   "컴퓨터, 공학: ISEC, EXP 연구동에서 로봇, 자율주행 등 연구",
+   "융합 전공: 학부 전공 다수가 두 분야를 묶은 combined major"
+  ],
+  "study": "학업 학기와 전일제 co-op을 번갈아 함. 4년 과정은 최대 2회, 2학년부터 가능. NUpath 교양 요건 있음.",
+  "programs": [
+   {
+    "name": "Co-op",
+    "desc": "4~8개월 전일제로 일하는 실무 과정, 국내외 근무 가능"
+   },
+   {
+    "name": "N.U.in",
+    "desc": "첫 가을학기를 유럽 등 해외에서 보내고 1월에 보스턴 합류"
+   },
+   {
+    "name": "Combined Majors",
+    "desc": "예: Business Administration/Data Science"
+   }
+  ],
+  "campus": "보스턴 Fenway 지역 Huntington Avenue 일대의 도심 캠퍼스. 기숙사 신축 계획 진행 중.",
+  "cons": [
+   "국제학생 need-based 지원 없음, 입학 심사도 need-aware",
+   "일부 합격생은 첫 학기를 해외(N.U.in)에서 시작",
+   "co-op 때문에 학업 흐름이 끊기고 과정이 5년이 되기도 함"
+  ],
+  "intl": "재정 증명서(DCF) 제출 필요. 국제학생 장학금은 연 최대 $28,000.",
+  "sources": [
+   "https://studentfinance.northeastern.edu/applying-for-aid/international-students/",
+   "https://careers.northeastern.edu/cooperative-education/",
+   "https://nuin.northeastern.edu/what-is-nuin",
+   "https://en.wikipedia.org/wiki/Northeastern_University"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "brandeis",
+  "line": "보스턴 근교의 작은 연구중심대학",
+  "strengths": [
+   "신경과학: Volen Center에서 뇌, 인지, AI 연구",
+   "생명과학: Rosenstiel 센터에서 구조생물학, 유전학, 면역학 연구",
+   "보건정책: HSSP 전공이 Heller School과 연계",
+   "유대학: Near Eastern and Judaic Studies와 관련 연구센터"
+  ],
+  "study": "Brandeis Core 교양 요건 이수. 2026년 가을 입학생부터 의사소통, 협업, 기술, 수리, 세계 이해 역량 중심.",
+  "programs": [
+   {
+    "name": "HSSP",
+    "desc": "과학, 사회, 정책을 함께 배우는 보건 학제 전공. 석사 연계 가능"
+   },
+   {
+    "name": "Justice Brandeis Semester",
+    "desc": "소규모 팀이 현장 경험과 수업을 묶어 학점을 받는 학기"
+   }
+  ],
+  "campus": "보스턴에서 약 9마일 떨어진 Waltham. 통근열차역이 있고 fraternity, sorority는 학교가 인정하지 않음.",
+  "cons": [
+   "학부 약 3,300명 규모라 대형 대학보다 선택 폭이 좁을 수 있음",
+   "보스턴 도심이 아니라 열차 이동 필요"
+  ],
+  "intl": "need-based 지원 가능. CSS Profile 필요, 합격 뒤에는 장학 신청 불가.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brandeis_University"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "gatech",
+  "line": "애틀랜타 도심의 공학, 컴퓨터 강자 주립대",
+  "strengths": [
+   "의공학: Emory 의대와 공동 운영하는 Coulter BME",
+   "컴퓨터: 9개 Threads로 AI, 보안, 시스템 등 진로 설계",
+   "연구: Georgia Tech Research Institute(GTRI) 등 대형 연구 조직",
+   "창업: CREATE-X가 수업, 시제품, 창업 지원을 단계별 제공"
+  ],
+  "study": "CS는 Threads 두 갈래를 엮어 커리큘럼 구성. 학업과 유급 근무를 번갈아 하는 co-op 운영.",
+  "programs": [
+   {
+    "name": "Threads",
+    "desc": "컴퓨터 전공을 응용 분야별 경로로 짜는 방식"
+   },
+   {
+    "name": "Vertically Integrated Projects (VIP)",
+    "desc": "여러 학년 팀이 교수의 장기 연구에 참여"
+   },
+   {
+    "name": "CREATE-X",
+    "desc": "학점 인정 창업 수업과 초기 자금, 법률 지원"
+   }
+  ],
+  "campus": "애틀랜타 Midtown에 위치, MARTA 지하철역 두 곳 이용 가능. 2025년 가을 학생 성비는 남 68%, 여 32%.",
+  "cons": [
+   "학업 강도가 높고 입학 경쟁이 치열함",
+   "국제학생은 연방, 주 재정지원 불가, 교내 장학금도 드묾"
+  ],
+  "intl": "재정지원이 거의 없어 4년 비용 준비 필요. 대출은 대개 미국인 보증인 요구.",
+  "sources": [
+   "https://finaid.gatech.edu/apply/international",
+   "https://www.cc.gatech.edu/threads-better-way-learn-computing",
+   "https://create-x.gatech.edu/about",
+   "https://bme.gatech.edu/bme/about"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "purdue",
+  "line": "공학과 항공우주로 알려진 인디애나 대형 주립대",
+  "strengths": [
+   "공학: 10개가 넘는 학과, 공대 1학년 공통과정 운영",
+   "항공: 대학 소유 공항(미국 최초)과 4년제 비행 교육의 전통",
+   "우주: 졸업생 중 우주비행사 27명, Neil Armstrong 포함",
+   "나노, 융합 연구: Discovery Park의 Birck Nanotechnology Center"
+  ],
+  "study": "West Lafayette 공대생은 First-Year Engineering에서 팀 과제를 하며 전공을 탐색한 뒤 전공에 진입.",
+  "programs": [
+   {
+    "name": "First-Year Engineering",
+    "desc": "1학년 공통과정. EPICS, VIP, Honors 등 4개 경로"
+   },
+   {
+    "name": "EPICS",
+    "desc": "지역사회 문제를 공학 설계로 푸는 팀 프로젝트"
+   },
+   {
+    "name": "John Martinson Honors College",
+    "desc": "별도 지원하는 아너스 과정"
+   }
+  ],
+  "campus": "Wabash 강변 West Lafayette의 대학 도시. 본교 기본 학비를 14년 연속 동결.",
+  "cons": [
+   "공대는 입학 때 세부 전공이 확정되지 않음",
+   "2026년 가을 입학부터 국제학생은 공대, CS, 경영에 학기당 $1,000 추가"
+  ],
+  "intl": "국제학생 비율 약 12%(2022). 공대, CS, 경영 계열은 추가 학비 확인 필요.",
+  "sources": [
+   "https://www.purdue.edu/futureengineers/first-year-engineering",
+   "https://www.purdue.edu/newsroom/2026/Q2/trustees-approve-2027-budget-maintaining-frozen-base-tuition-for-main-campus-further-strategic-investments",
+   "https://www.admissions.purdue.edu/majors/",
+   "https://en.wikipedia.org/wiki/Purdue_University"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "wellesley",
+  "line": "MIT 수업도 들을 수 있는 여자 리버럴아츠 칼리지",
+  "strengths": [
+   "경제학, 컴퓨터과학, 심리학: 졸업생이 많이 택한 전공",
+   "국제관계: Albright Institute의 한 달 집중 세미나",
+   "이공 연계: MIT 교차수강, MIT와 Olin 복수학위 과정",
+   "작은 수업: 평균 17~20명, 학생 대 교수 7:1"
+  ],
+  "study": "영역별 분배 요건을 채우는 리버럴아츠 과정. MIT 과목을 교차수강할 수 있고 인정에는 승인이 필요.",
+  "programs": [
+   {
+    "name": "Wellesley-MIT cross-registration",
+    "desc": "MIT 수업을 학기 중 수강하는 제도"
+   },
+   {
+    "name": "Albright Institute",
+    "desc": "국제 문제를 분석하고 해법을 만드는 집중 과정"
+   }
+  ],
+  "campus": "보스턴 근교의 호숫가 500에이커 캠퍼스. 후프 굴리기 같은 오래된 전통이 있음.",
+  "cons": [
+   "여자대학",
+   "교외에 있어 보스턴과 MIT까지 이동 시간이 필요",
+   "MIT 과목이 전공, 분배 요건으로 자동 인정되지는 않음"
+  ],
+  "intl": "",
+  "sources": [
+   "https://registrar.mit.edu/registration-academics/registration-information/cross-registration/wellesley",
+   "https://en.wikipedia.org/wiki/Wellesley_College"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "barnard",
+  "line": "Columbia와 연결된 맨해튼의 여자 칼리지",
+  "strengths": [
+   "Columbia 자원: Barnard 학생이 Columbia 학위기를 받음",
+   "경제, 심리, 역사: 졸업생이 많이 택한 전공",
+   "예술, 복합 과정: Columbia, Juilliard, JTS와 공동 프로그램",
+   "리더십: Athena Center for Leadership Studies 운영"
+  ],
+  "study": "Foundations 교양 과정. 6가지 사고 방식(Modes of Thinking)과 기술 요건을 이수.",
+  "programs": [
+   {
+    "name": "Athena Center",
+    "desc": "리더십을 다루는 교과 외 센터"
+   },
+   {
+    "name": "Beyond Barnard",
+    "desc": "인턴십, 멘토링, 대학원 진학을 돕는 진로 조직"
+   },
+   {
+    "name": "Columbia 연계 BA/MA",
+    "desc": "학부에서 Columbia 석사로 이어지는 경로"
+   }
+  ],
+  "campus": "맨해튼 Morningside Heights, Columbia 정문 맞은편의 작은(4에이커) 캠퍼스.",
+  "cons": [
+   "여자대학",
+   "캠퍼스가 4에이커로 좁음"
+  ],
+  "intl": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barnard_College"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "hamilton",
+  "line": "글쓰기를 강조하는 오픈 커리큘럼 칼리지",
+  "strengths": [
+   "글쓰기: 3개 학기에 걸쳐 글쓰기 집중 과목 3개 필수",
+   "공공정책: Arthur Levitt Public Affairs Center",
+   "공학 연계: Columbia, Dartmouth와 복수학위 과정",
+   "졸업 연구: 모든 전공에 Senior Project 포함"
+  ],
+  "study": "분배 필수가 없는 오픈 커리큘럼. 글쓰기 3과목, 수리 1과목, 체육 요건이 있고 2학년 봄에 전공 선언.",
+  "programs": [
+   {
+    "name": "Open Curriculum",
+    "desc": "1학년부터 관심에 따라 과목을 고르는 방식"
+   },
+   {
+    "name": "Levitt Center",
+    "desc": "공공 문제를 다루는 센터"
+   },
+   {
+    "name": "ALEX advisor",
+    "desc": "입학 전부터 4년간 학습 자원을 안내하는 담당자"
+   }
+  ],
+  "campus": "뉴욕주 Clinton의 1,350에이커 캠퍼스. 전원 교내에서 거주하고 식사.",
+  "cons": [
+   "작은 시골 마을이라 도시 접근성이 낮음",
+   "need-blind는 미국 시민 대상"
+  ],
+  "intl": "모든 국제 지원자는 Certification of Finances 제출. 지원금 신청 시 CSS 가능.",
+  "sources": [
+   "https://www.hamilton.edu/admission/apply/international/international-admission",
+   "https://www.hamilton.edu/academics/open-curriculum",
+   "https://en.wikipedia.org/wiki/Hamilton_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "davidson",
+  "line": "Honor Code 문화가 강한 남부의 작은 칼리지",
+  "strengths": [
+   "학부 연구: 교수와 함께 연구하고 매년 교내 발표 행사 개최",
+   "공공 문제: Institute for Public Good이 연구와 정책, 시민참여 연결",
+   "학제 연구: 전공을 직접 설계하는 Center for Interdisciplinary Studies",
+   "작은 수업: 학생 대 교수 8:1"
+  ],
+  "study": "31개 전공 외에 자기설계 전공 가능. 1학년은 Holistic Advisor가 배정되고 시험은 감독 없이 자율 시간에 응시.",
+  "programs": [
+   {
+    "name": "Honor Code",
+    "desc": "자율 시험을 가능하게 하는 학생 명예 규율"
+   },
+   {
+    "name": "The Davidson Trust",
+    "desc": "재정지원 패키지에 대출을 넣지 않는 제도"
+   },
+   {
+    "name": "Patterson Court",
+    "desc": "eating house와 fraternity로 이루어진 사교 체계"
+   }
+  ],
+  "campus": "Charlotte에서 북쪽 약 19마일의 Davidson 마을. Lake Norman에 별도 호수 캠퍼스.",
+  "cons": [
+   "eating house, fraternity 비중이 큼(여 80%, 남 40% 가입)",
+   "need-blind는 미국 지원자 대상",
+   "큰 도시는 차로 이동해야 함"
+  ],
+  "intl": "need-based 지원은 원서와 동시에 신청해야 함. 국제학생 원서비 면제.",
+  "sources": [
+   "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants",
+   "https://www.davidson.edu/academics",
+   "https://en.wikipedia.org/wiki/Davidson_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "vassar",
+  "line": "필수 요건이 적은 허드슨 밸리의 리버럴아츠 칼리지",
+  "strengths": [
+   "학제 연구: 14개 multidisciplinary 프로그램과 자기설계 과정",
+   "학부 연구: URSI 여름 연구, 10주간 교수와 1:1, 지급금 있음",
+   "예술: Loeb Art Center 소장품 21,000점 이상",
+   "생태: 500에이커 농장과 생태 보호구역"
+  ],
+  "study": "필수는 1학년 글쓰기 세미나, 수리 과목, 외국어 정도. 전공은 2학년 말까지 선언.",
+  "programs": [
+   {
+    "name": "URSI",
+    "desc": "과학, 인문, 예술 분야 여름 연구 프로그램"
+   },
+   {
+    "name": "Independent Program",
+    "desc": "개인 맞춤 전공을 설계하는 과정"
+   }
+  ],
+  "campus": "뉴욕시에서 북쪽 약 70마일의 Poughkeepsie. 전일제 학생 기숙사 보장, 4학년은 주로 교내 아파트.",
+  "cons": [
+   "국제학생은 need-aware 심사",
+   "입학 때 신청하지 않으면 이후에도 지원 불가",
+   "뉴욕 도심과 거리가 있음"
+  ],
+  "intl": "합격생 필요액 전액 지원. 반드시 원서와 함께 신청. 편입은 지원 없음.",
+  "sources": [
+   "https://www.vassar.edu/admission/apply/international/",
+   "https://www.vassar.edu/academics",
+   "https://www.vassar.edu/about",
+   "https://en.wikipedia.org/wiki/Vassar_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "haverford",
+  "line": "학생 자치 Honor Code를 가진 필라델피아 근교 소형 칼리지",
+  "strengths": [
+   "자연과학: 화학이 인기 전공, 학과마다 졸업 연구 필수",
+   "컴퓨터, 경제, 정치: 졸업생이 많이 택한 전공",
+   "컨소시엄: Bryn Mawr, Swarthmore, Penn 수업 수강 가능",
+   "인문, 예술: Hurford Center for the Arts and Humanities"
+  ],
+  "study": "인문, 사회, 자연 영역 분배 요건. 모든 학과가 졸업논문, 프로젝트나 연구를 요구.",
+  "programs": [
+   {
+    "name": "Honor Code",
+    "desc": "학생이 운영하고 매년 재비준하는 명예 규율"
+   },
+   {
+    "name": "Bi-College Consortium",
+    "desc": "Bryn Mawr와 교차 전공, 수강. 셔틀 Blue Bus 운행"
+   }
+  ],
+  "campus": "필라델피아 북서쪽 Main Line의 216에이커 교외 캠퍼스. 98% 이상이 교내 거주, 통근열차 이용 가능.",
+  "cons": [
+   "학부생 약 1,400명의 작은 규모",
+   "일부 학과는 한쪽 캠퍼스에만 있어 이동 필요"
+  ],
+  "intl": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haverford_College"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "cmc",
+  "line": "경제, 정치, 리더십에 강한 Claremont 칼리지",
+  "strengths": [
+   "경제, 금융: Robert Day School of Economics and Finance",
+   "정치, 정책: Rose Institute of State and Local Government",
+   "리더십: Kravis Leadership Institute 등 10곳 넘는 연구소",
+   "과학: 신설 Kravis Department of Integrated Sciences"
+  ],
+  "study": "교양이 약 3분의 1. 1학년 인문, 글쓰기 세미나, 외국어 등을 이수하고 전원 졸업논문 작성.",
+  "programs": [
+   {
+    "name": "Marian Miner Cook Athenaeum",
+    "desc": "주 4일 저녁 강연과 식사, 연 100회 이상 행사"
+   },
+   {
+    "name": "Robert A. Day 4+1 BA/MBA",
+    "desc": "5년에 CMC 학사와 Claremont Graduate University MBA"
+   },
+   {
+    "name": "Claremont Colleges",
+    "desc": "다른 4개 학부 칼리지 수업 수강 가능"
+   }
+  ],
+  "campus": "캘리포니아 Claremont의 교외 캠퍼스(69에이커). 7개 Claremont 대학이 도서관, 식당 등을 공유.",
+  "cons": [
+   "국제학생은 need-aware 심사",
+   "지원금 결정에 이의신청 불가, 입학 뒤 신규 신청 불가"
+  ],
+  "intl": "CSS 대신 CMC 전용 국제학생 양식 필수. merit는 12월 1일 지원 우선 심사.",
+  "sources": [
+   "https://www.cmc.edu/admission/international",
+   "https://www.cmc.edu/academics",
+   "https://en.wikipedia.org/wiki/Claremont_McKenna_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "harvey-mudd",
+  "line": "Clinic 프로젝트로 알려진 소형 이공계 칼리지",
+  "strengths": [
+   "공학: engineering 전공이 인기, Clinic 설계 과제와 연결",
+   "컴퓨터과학, CS와 수학 복합 전공: 졸업생이 많이 선택",
+   "산학 협력: Clinic에 640개 후원 기관, 2,000건 넘는 과제",
+   "기초과학: 수학, 물리, 화학, 생물 전공 운영"
+  ],
+  "study": "공통 Core로 과학 전반을 배우고 수업의 약 3분의 1은 인문, 사회, 예술. 4학년에 1년짜리 연구나 Clinic.",
+  "programs": [
+   {
+    "name": "Clinic Program",
+    "desc": "4~5명 팀이 기업, 기관의 실제 문제를 해결"
+   },
+   {
+    "name": "Common Core",
+    "desc": "모든 학과가 참여하는 저학년 공통 과정"
+   }
+  ],
+  "campus": "Claremont의 38에이커 교외 캠퍼스. Claremont Colleges의 시설과 수업을 함께 이용.",
+  "cons": [
+   "학업 강도가 높음. 2017년 과중한 학업 등으로 수업 중단 사례",
+   "국제학생 지원금은 극소수, 신청이 합격에 영향 가능"
+  ],
+  "intl": "전액 필요 지원은 소수만. 지원 없이 입학하면 이후 신청 불가.",
+  "sources": [
+   "https://www.hmc.edu/admission/apply/international-applicants/",
+   "https://www.hmc.edu/academics/",
+   "https://www.hmc.edu/clinic/",
+   "https://en.wikipedia.org/wiki/Harvey_Mudd_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "bryn-mawr",
+  "line": "Haverford, Penn과 수업을 나누는 여자 칼리지",
+  "strengths": [
+   "영문학, 생물, 심리, 수학, CS: 졸업생이 많이 택한 전공",
+   "의학 진학: 1972년부터 학사 후 premed 과정 운영",
+   "컨소시엄: Haverford 전공, Swarthmore와 Penn 수업 가능"
+  ],
+  "study": "인문, 사회, 자연 분배 요건과 외국어 1년, 수리 요건, Emily Balch Seminar 이수.",
+  "programs": [
+   {
+    "name": "Emily Balch Seminar",
+    "desc": "신입생 필수 세미나"
+   },
+   {
+    "name": "Bi-College Consortium",
+    "desc": "Haverford에서 수업을 듣고 전공도 가능"
+   },
+   {
+    "name": "Postbaccalaureate Premedical Program",
+    "desc": "진로를 바꾸는 학사 학위자를 위한 1년 의대 준비 과정"
+   }
+  ],
+  "campus": "필라델피아 교외의 약 135에이커 수목원 캠퍼스. Lantern Night, May Day 같은 전통이 많음.",
+  "cons": [
+   "여자대학",
+   "작은 규모라 일부 과목은 다른 캠퍼스로 이동해 수강"
+  ],
+  "intl": "필요액 100% 지원. 지원금 신청자는 CSS Profile(#2049) 제출, 원서비 없음.",
+  "sources": [
+   "https://brynmawr.edu/node/49656",
+   "https://en.wikipedia.org/wiki/Bryn_Mawr_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "smith",
+  "line": "공학 학위를 주는 여자 리버럴아츠 칼리지",
+  "strengths": [
+   "공학: ABET 인증 Picker Engineering Program(S.B.)",
+   "심리, 생물, 정치: 졸업생이 많이 택한 전공",
+   "컨소시엄: Amherst, Mount Holyoke, Hampshire, UMass 수강",
+   "해외 학습: 파리, 함부르크, 피렌체, 제네바 3학년 프로그램"
+  ],
+  "study": "글쓰기 집중 과목 1개와 전공 요건 외에는 자유로운 오픈 커리큘럼. 학생 대 교수 8:1.",
+  "programs": [
+   {
+    "name": "Praxis",
+    "desc": "모든 학부생에게 학교 지원 인턴십 1회 보장"
+   },
+   {
+    "name": "Picker Engineering Program",
+    "desc": "4학년 1년 캡스톤이 필수인 공학 과정"
+   },
+   {
+    "name": "Five College Consortium",
+    "desc": "주변 5개 대학 수업을 함께 이용"
+   }
+  ],
+  "campus": "매사추세츠 Northampton의 작은 도시. 일반 기숙사 대신 약 40개의 자치 하우스에서 생활.",
+  "cons": [
+   "여자대학",
+   "대도시에서 떨어져 있음"
+  ],
+  "intl": "",
+  "sources": [
+   "https://www.smith.edu/academics",
+   "https://www.smith.edu/academics/engineering",
+   "https://en.wikipedia.org/wiki/Smith_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "colgate",
+  "line": "뉴욕주 시골의 연구 참여가 활발한 칼리지",
+  "strengths": [
+   "학부 연구: 학생 84%가 연구에 참여",
+   "의대, 로스쿨 진학: 합격률 각각 80%, 84%(학교 발표)",
+   "해외 학습: 매년 22개 학기제 study group 운영",
+   "폭넓은 전공: 57개 전공, 부전공"
+  ],
+  "study": "전원이 듣는 토론 중심 Core Curriculum과 전공을 병행. 학생 대 교수 8:1.",
+  "programs": [
+   {
+    "name": "Core Curriculum",
+    "desc": "학문을 가로지르는 공통 교양 과정"
+   },
+   {
+    "name": "Off-Campus Study Groups",
+    "desc": "뉴욕, 교토, 워싱턴 D.C., NIH 등에서 한 학기"
+   }
+  ],
+  "campus": "뉴욕주 Hamilton의 575에이커 시골 캠퍼스. 1, 2학년은 언덕 위 기숙사에서 생활.",
+  "cons": [
+   "외진 시골이라 도시 접근이 어려움",
+   "지원금 필요 여부가 입학 심사에 고려됨"
+  ],
+  "intl": "국제학생 필요액 100% 지원, 원서비 없음. CSS Profile 마감 확인 필수.",
+  "sources": [
+   "https://www.colgate.edu/admission-aid/apply/international-applicants",
+   "https://www.colgate.edu/academics",
+   "https://www.colgate.edu/about",
+   "https://en.wikipedia.org/wiki/Colgate_University"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "bates",
+  "line": "Short Term과 졸업논문이 있는 메인주 칼리지",
+  "strengths": [
+   "졸업 연구: 전원이 캡스톤이나 졸업논문 완성",
+   "지역 연계 연구: Harward Center의 지역사회 기반 연구, 펠로십",
+   "현장 연구: 600에이커 Bates-Morse Mountain 보전지역",
+   "환경: 2019년 탄소중립 달성"
+  ],
+  "study": "가을, 겨울 학기 뒤 봄 Short Term에 한 과목만 집중 수강. 전공 외 글쓰기와 Modes of Inquiry 요건.",
+  "programs": [
+   {
+    "name": "Short Term",
+    "desc": "약 4~5주간 한 과목 몰입. 졸업까지 2~3회 이수"
+   },
+   {
+    "name": "Harward Center",
+    "desc": "지역 참여 학습과 연구 지원"
+   }
+  ],
+  "campus": "메인주 Lewiston의 작은 도시. fraternity와 sorority가 없음.",
+  "cons": [
+   "메인주 소도시라 대도시와 거리가 있음",
+   "국제학생은 need-aware 심사",
+   "merit 장학금 없음"
+  ],
+  "intl": "필요액 전액 지원, 대출 없음. 원서에서 신청 의사 표시, BISAFA 제출.",
+  "sources": [
+   "https://www.bates.edu/admission/apply/international-students/",
+   "https://www.bates.edu/academics/",
+   "https://en.wikipedia.org/wiki/Bates_College"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "wlu",
+  "line": "경영학과 Honor System이 특징인 버지니아의 칼리지",
+  "strengths": [
+   "경영, 경제, 정치: 국가 인증 경영과정이 있는 Williams School",
+   "법 관련: 로스쿨 교수가 학부 Law, Justice, and Society 수업",
+   "빈곤 연구: Shepherd Program 학제 부전공",
+   "언어: 12개 외국어, 학생 대 교수 7:1"
+  ],
+  "study": "13주 가을, 겨울 학기와 4주 봄 학기. 봄에는 세미나, 해외 연수, 인턴십 가능.",
+  "programs": [
+   {
+    "name": "Johnson Scholarship",
+    "desc": "W&L의 merit 장학 지원서. 12월 1일 마감"
+   },
+   {
+    "name": "Spring Term",
+    "desc": "한 가지 주제에 집중하는 4주 학기"
+   },
+   {
+    "name": "Honor System",
+    "desc": "학생이 운영. 감독 없는 시험, 위반 시 퇴학"
+   }
+  ],
+  "campus": "버지니아 Shenandoah Valley의 작은 도시 Lexington. fraternity, sorority가 사교 생활에서 큰 비중.",
+  "cons": [
+   "소도시라 대도시 접근이 어려움",
+   "Greek life 비중이 커서 맞지 않을 수 있음"
+  ],
+  "intl": "국제학생도 merit, need-based 모두 가능. Johnson 지원은 12월 1일.",
+  "sources": [
+   "https://www.wlu.edu/admissions/apply/for-international-applicants",
+   "https://www.wlu.edu/academics",
+   "https://en.wikipedia.org/wiki/Washington_and_Lee_University"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "ucsb",
+  "line": "이론물리와 나노 연구소가 있는 UC 캠퍼스",
+  "strengths": [
+   "이론물리: Kavli Institute for Theoretical Physics 소재",
+   "나노: California NanoSystems Institute",
+   "연구 역량: 국가 연구센터 12곳, 그중 8곳은 NSF 지원",
+   "수상: 현직 교수진의 노벨상 7건"
+  ],
+  "study": "큰 강의는 소규모 토론 섹션으로 보충. College of Creative Studies는 심화 독립 연구 중심의 별도 과정.",
+  "programs": [
+   {
+    "name": "College of Creative Studies",
+    "desc": "예술, 수학, 과학의 심화 독립 연구를 하는 학부 단과"
+   },
+   {
+    "name": "Kavli Institute for Theoretical Physics",
+    "desc": "전 세계 연구자가 모이는 이론물리 연구소"
+   }
+  ],
+  "campus": "Santa Barbara 시 경계 밖. 캠퍼스 옆 Isla Vista 학생 마을이 생활 공간.",
+  "cons": [
+   "국제학생 재정지원이 매우 제한적",
+   "대형 강의가 있음",
+   "가을 학기 입학만 가능"
+  ],
+  "intl": "비용을 스스로 마련해야 함. 등록 의사 제출 뒤 1년치 재정 증명 필요.",
+  "sources": [
+   "https://admissions.sa.ucsb.edu/international",
+   "https://en.wikipedia.org/wiki/University_of_California,_Santa_Barbara"
+  ],
+  "sourced": "full"
+ }
+]

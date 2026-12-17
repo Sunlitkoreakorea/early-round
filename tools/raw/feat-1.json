@@ -1,0 +1,716 @@
+[
+ {
+  "id": "yale",
+  "line": "코어 없이 고르고 14개 기숙 칼리지에서 사는 대학",
+  "strengths": [
+   "뇌과학: Wu Tsai Institute, 학부생도 인간 뇌과학 시설 BrainWorks 이용",
+   "인문: 문학, 철학, 역사 정치사상을 1년간 읽는 Directed Studies",
+   "국제관계, 환경, 음악, 보건: 1년을 더해 석사까지 받는 5년 과정",
+   "35개 이상의 certificate 과정과 여러 학과의 4년 학석사 과정"
+  ],
+  "study": "코어 커리큘럼 없음. 36과목을 이수하고 2학년 말까지 전공 결정. 80개 넘는 전공 중 선택.",
+  "programs": [
+   {
+    "name": "Directed Studies",
+    "desc": "신입생 약 8%가 듣는 1년짜리 고전 읽기 3과목 과정"
+   },
+   {
+    "name": "Residential Colleges",
+    "desc": "입학 전 무작위 배정, 4년 소속. 식당, 도서관, 체육 공간 보유"
+   },
+   {
+    "name": "Residential College Seminars",
+    "desc": "칼리지별로 여는 학과 밖 주제의 세미나"
+   }
+  ],
+  "campus": "Connecticut주 New Haven. 14개 residential college가 생활 단위이고 College Tea, 교내 체육 대항전이 열림.",
+  "cons": [
+   "Directed Studies는 선발제라 원해도 못 들을 수 있음",
+   "5년 학석사 과정은 1년을 더 다녀야 함"
+  ],
+  "intl": "국제학생도 need-blind. 확인된 필요 금액 100%, 대출 없는 지원.",
+  "sources": [
+   "https://admissions.yale.edu/liberal-arts-education",
+   "https://admissions.yale.edu/residential-colleges",
+   "https://admissions.yale.edu/financial-aid-international-applicants",
+   "https://catalog.yale.edu/ycps/yale-college/special-programs/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "stanford",
+  "line": "10주 분기제로 여러 분야를 넓게 듣는 연구대학",
+  "strengths": [
+   "의학 연구: School of Medicine의 2024년 NIH 지원금 5억 4900만 달러",
+   "인지과학과 AI: CS, 언어학, 철학, 심리를 묶은 Symbolic Systems",
+   "지속가능성: 2022년 문을 연 Doerr School of Sustainability",
+   "공학, 인문과학, 의학 등 7개 school을 한 캠퍼스에서 접근"
+  ],
+  "study": "분기제(10주). 신입생은 COLLEGE 교양 과목 2개 분기 필수, 2027-28학년도 입학생부터 3개 분기.",
+  "programs": [
+   {
+    "name": "Symbolic Systems",
+    "desc": "마음과 컴퓨터를 함께 다루는 융합 전공, 1986년 개설"
+   },
+   {
+    "name": "Bing Overseas Studies",
+    "desc": "Kyoto, Oxford, Berlin, Madrid 등에서 한 분기 수학"
+   },
+   {
+    "name": "COLLEGE",
+    "desc": "신입생이 듣는 시민, 교양, 세계 주제의 필수 과목"
+   }
+  ],
+  "campus": "California주. 신입생 입학자에게 4년 기숙사 보장, 학부생 대부분이 캠퍼스에 거주.",
+  "cons": [
+   "국제학생은 need-aware라 재정지원 신청이 합격에 영향",
+   "분기제라 시험과 과제 주기가 빠름"
+  ],
+  "intl": "지원 때 재정지원을 신청하지 않으면 재학 중에도 신청 불가.",
+  "sources": [
+   "https://facts.stanford.edu/academics/",
+   "https://financialaid.stanford.edu/undergrad/how/international.html",
+   "https://symsys.stanford.edu/",
+   "https://bosp.stanford.edu/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "amherst",
+  "line": "필수 교양 없이 직접 짜는 소규모 리버럴아츠 칼리지",
+  "strengths": [
+   "경제학: 졸업생이 가장 많이 택하는 전공",
+   "뇌과학: 미국 최초로 학부 neuroscience 전공을 연 곳, 실험과목 비중 큼",
+   "정치학, 수학, 생화학도 전공자가 많음"
+  ],
+  "study": "배분 필수와 코어가 없는 open curriculum. 첫 가을의 First-Year Seminar(16명 이하)만 필수.",
+  "programs": [
+   {
+    "name": "Five College Consortium",
+    "desc": "인근 대학 과목을 추가 비용 없이 수강"
+   },
+   {
+    "name": "First-Year Seminar",
+    "desc": "신입생 필수 소규모 세미나, 희망 순위를 내면 배정"
+   }
+  ],
+  "campus": "Massachusetts주 Amherst. 주변 대학들과 수업을 교류하는 환경.",
+  "cons": [
+   "첫 학기에는 Five College 과목 수강 불가",
+   "성적 우수 장학금 없음, 지원은 필요 기반만",
+   "Hampshire College 폐교 예정으로 교류처가 줄어듦"
+  ],
+  "intl": "국제학생도 need-blind, 필요 금액 100% 지원, 대출 없음.",
+  "sources": [
+   "https://www.amherst.edu/offices/financialaid/international_students/faq/node/28644",
+   "https://www.amherst.edu/academiclife/registrar/faculty/academic-policies/enrollment-policies",
+   "https://www.amherst.edu/academiclife/departments/neuroscience"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "harvard",
+  "line": "교양과 배분 요건 위에 전공을 얹는 연구대학",
+  "strengths": [
+   "생명과학과 의학: Medical School, MGH, Brigham 연구실에 학부생 참여",
+   "유전체: MIT와 함께하는 Broad Institute의 학부 여름 연구",
+   "여름 과학 연구: 9~10주 전일제 연구 프로그램 PRISE"
+  ],
+  "study": "General Education 4과목에 분야 배분, 외국어, 작문, 정량 추론 필수. 세 번째 학기에 concentration 선언.",
+  "programs": [
+   {
+    "name": "PRISE",
+    "desc": "함께 살며 교수 지도로 연구하는 여름 프로그램"
+   },
+   {
+    "name": "House System",
+    "desc": "2학년부터 12개 House 중 한 곳에서 거주"
+   },
+   {
+    "name": "Joint / Double Concentration",
+    "desc": "두 분야를 묶거나 두 전공을 병행하는 선택지"
+   }
+  ],
+  "campus": "Massachusetts주 Cambridge. 12개 House마다 식당과 도서관이 있고 1~8명이 묶여 무작위 배정.",
+  "cons": [
+   "House는 고를 수 없고 무작위 배정",
+   "필수 요건이 여러 갈래라 선택 폭 계획이 필요"
+  ],
+  "intl": "국제학생도 need-blind, 필요 금액 100% 지원. 국적별 정원 없음.",
+  "sources": [
+   "https://advising.college.harvard.edu/academic-planning-for-students/curriculum-and-requirements/",
+   "https://college.harvard.edu/student-life/student-stories/commonly-asked-qs-housing-system",
+   "https://college.harvard.edu/admissions/apply/international-applicants",
+   "https://uraf.harvard.edu/prise"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "princeton",
+  "line": "졸업논문 등 학부생 독립 연구를 요구하는 대학",
+  "strengths": [
+   "학부 독립 연구: 전공별 junior paper와 senior thesis 작성",
+   "인문사회 논문 지도: 역사 75~100쪽 등 긴 분량의 졸업논문",
+   "천체물리: junior paper 1~2편 뒤 senior thesis로 이어지는 연구"
+  ],
+  "study": "전공에 따라 3학년 junior paper와 4학년 senior thesis 작성. 분량과 심사 방식은 학과마다 다름.",
+  "programs": [
+   {
+    "name": "Novogratz Bridge Year Program",
+    "desc": "입학 전 9개월 해외 지역활동, 등록금 없음"
+   },
+   {
+    "name": "Residential Colleges",
+    "desc": "7개 칼리지. 1, 2학년은 캠퍼스 거주 필수"
+   }
+  ],
+  "campus": "New Jersey주 Princeton. 1, 2학년이 residential college에서 함께 생활.",
+  "cons": [
+   "졸업논문 부담이 큼",
+   "외부 장학금을 받으면 학교 grant가 그만큼 줄어듦",
+   "등록금을 넘는 지원금에는 미국 세금이 원천징수됨"
+  ],
+  "intl": "국제학생도 need-blind, 필요 금액 100%를 갚지 않는 grant로 지원.",
+  "sources": [
+   "https://admission.princeton.edu/apply/international-students",
+   "https://finaid.princeton.edu/faqs",
+   "https://admission.princeton.edu/community/residential-colleges-housing",
+   "https://history.princeton.edu/undergraduate/current-majors/senior-year/senior-thesis-guidelines"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "mit",
+  "line": "과학 필수과목을 탄탄히 깔고 연구에 뛰어드는 공대",
+  "strengths": [
+   "컴퓨팅: CS, AI와 의사결정, 경제와 데이터 과학 결합 전공",
+   "학부 연구: UROP으로 교수 연구팀 참여, 다수 학생이 경험",
+   "연구 기반: 70개 넘는 연구센터와 연구소, 기업 협력"
+  ],
+  "study": "GIR 17과목(수학과 과학 6, 인문사회 8 등) 필수. 1학년 1학기는 Pass/No Record 평가.",
+  "programs": [
+   {
+    "name": "UROP",
+    "desc": "학부생이 교수 연구에 참여하거나 자기 연구를 시작"
+   },
+   {
+    "name": "MISTI",
+    "desc": "해외 인턴, 연구, 수업 조교 기회를 비용 지원과 연결"
+   },
+   {
+    "name": "IAP",
+    "desc": "1월 단기 학기"
+   }
+  ],
+  "campus": "Massachusetts주 Cambridge. 1월 IAP 기간에 별도 활동이 열림.",
+  "cons": [
+   "전공과 무관하게 수학과 과학 필수 비중이 큼",
+   "UROP 지원금은 시기별 자격 제한이 있음"
+  ],
+  "intl": "국제학생도 need-blind, 필요 금액 100% 지원.",
+  "sources": [
+   "https://catalog.mit.edu/mit/undergraduate-education/general-institute-requirements/",
+   "https://mitadmissions.org/help/faq/need-blind-admissions/",
+   "https://urop.mit.edu/guidelines/participation-considerations/pay-credit/",
+   "https://facts.mit.edu/research/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "brown",
+  "line": "필수 교양 없이 학생이 설계하는 Open Curriculum",
+  "strengths": [
+   "뇌과학: Carney Institute, 뇌-컴퓨터 인터페이스와 퇴행성 질환 연구",
+   "계산 뇌과학: 학부생을 훈련하는 Zimmerman Center 프로그램",
+   "의예 연계: 의대까지 이어지는 8년 과정 PLME",
+   "예술 융합: RISD와 함께하는 5년 복수학위"
+  ],
+  "study": "코어와 배분 필수 없음. 대부분 과목을 성적 또는 S/NC로 선택. 30과목, 전공, 작문 요건 필수.",
+  "programs": [
+   {
+    "name": "PLME",
+    "desc": "학부와 Warren Alpert 의대를 잇는 8년 과정"
+   },
+   {
+    "name": "Brown|RISD Dual Degree",
+    "desc": "A.B.와 BFA를 함께 받는 5년 과정"
+   }
+  ],
+  "campus": "Rhode Island주 Providence. 유학생 비율 약 15%.",
+  "cons": [
+   "PLME와 RISD 복수학위는 선발 인원이 수십 명 수준",
+   "작문 요건을 2단계로 채워야 함"
+  ],
+  "intl": "2029학번부터 국제학생도 need-blind, 필요 금액 전액 지원. 성적 장학금은 없음.",
+  "sources": [
+   "https://admission.brown.edu/ask/international-applicants",
+   "https://college.brown.edu/design-your-education/explore-open-curriculum",
+   "https://carney.brown.edu/about",
+   "https://www.brown.edu/news/2024-01-25/international-financial-aid"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "columbia",
+  "line": "고전과 토론 중심 Core를 모두가 함께 듣는 대학",
+  "strengths": [
+   "인문 고전: 1학년 1년 과정 Literature Humanities",
+   "사회사상: 1919년부터 이어진 Contemporary Civilization",
+   "교양 전반: 미술, 음악, 과학(Frontiers of Science)까지 공통 이수",
+   "공학: Columbia College에서 넘어가는 3-2 Combined Plan 운영"
+  ],
+  "study": "Columbia College는 공통 Core 5과목 필수. Contemporary Civilization은 보통 2학년에 수강.",
+  "programs": [
+   {
+    "name": "Core Curriculum",
+    "desc": "전원이 같은 텍스트와 작품을 소규모로 토론하는 필수 과정"
+   },
+   {
+    "name": "3-2 Combined Plan",
+    "desc": "3년 liberal arts 뒤 Columbia Engineering에서 2년"
+   }
+  ],
+  "campus": "New York City에 있는 도시형 캠퍼스.",
+  "cons": [
+   "Core 비중이 커서 자유 선택 여유가 줄어듦",
+   "국제학생은 need-aware"
+  ],
+  "intl": "지원 때 재정지원 표시 필수. 합격자는 필요 금액 100%, 대출 없음.",
+  "sources": [
+   "https://www.college.columbia.edu/core-curriculum/classes",
+   "https://undergrad.admissions.columbia.edu/apply/international/aid",
+   "https://www.engineering.columbia.edu/academics/programs/undergraduate-programs/combined-plan-babs"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "penn",
+  "line": "Wharton 등 학교를 넘나드는 복수학위가 많은 대학",
+  "strengths": [
+   "경영과 공학: Wharton과 공대 복수학위 M&T",
+   "경영과 국제학: Huntsman Program",
+   "에너지: VIPER, 2025년 완공된 에너지 연구동 VLEST 사용",
+   "학부 연구: 1, 2학년이 교수와 일하는 PURM"
+  ],
+  "study": "학부 school(College, Engineering, Nursing, Wharton)별 과정. 여러 school을 묶는 복수학위 제공.",
+  "programs": [
+   {
+    "name": "M&T",
+    "desc": "경제학사와 공학사를 함께 받는 과정, 매년 50~55명"
+   },
+   {
+    "name": "VIPER",
+    "desc": "과학과 공학 복수학위, 여름 연구 2회 이상 지원"
+   },
+   {
+    "name": "PURM",
+    "desc": "10주 여름 연구, 학생에게 5,000달러 지급"
+   }
+  ],
+  "campus": "Pennsylvania주 Philadelphia의 도시 캠퍼스. College House 단위의 기숙 공동체 운영.",
+  "cons": [
+   "복수학위는 별도 선발이라 문이 좁음",
+   "국제학생은 need-aware"
+  ],
+  "intl": "재정지원은 입학 지원 때 신청해야 함. 합격자는 필요 금액 100%, 대출 없음.",
+  "sources": [
+   "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+   "https://fisher.wharton.upenn.edu/admissions/faqs/",
+   "https://www.viper.upenn.edu/about/program-overview",
+   "https://admissions.upenn.edu/affording-penn/international-aid"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "uchicago",
+  "line": "토론형 Core를 먼저 듣고 전공으로 가는 분기제 대학",
+  "strengths": [
+   "교양 토론: 인문, 문명, 예술, 사회과학 Core를 19명 이하 수업으로",
+   "물리과학 연구: Argonne, Fermilab 국립연구소와 연계",
+   "인턴: 대학이 운영하는 유급 인턴 Metcalf, 연 4,500건 이상"
+  ],
+  "study": "9주 분기제. Core가 학부 과정의 약 3분의 1, 나머지는 전공과 자유 선택.",
+  "programs": [
+   {
+    "name": "Core Curriculum",
+    "desc": "전공 전에 넓게 읽고 토론하는 공통 필수"
+   },
+   {
+    "name": "Metcalf Internship Program",
+    "desc": "학교가 연결하는 유급 인턴십"
+   },
+   {
+    "name": "Argonne Metcalf Research",
+    "desc": "국립연구소에서 하는 학부생 연구"
+   }
+  ],
+  "campus": "Illinois주 Chicago의 도시 캠퍼스.",
+  "cons": [
+   "Core 분량이 많아 초반 선택 폭이 좁음",
+   "분기가 짧아 진도와 시험 주기가 빠름"
+  ],
+  "intl": "재정지원은 입학 지원과 동시에만 신청 가능. 합격자는 필요 금액 100%.",
+  "sources": [
+   "https://collegeadmissions.uchicago.edu/academics/academic-principles/",
+   "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+   "http://collegecatalog.uchicago.edu/thecollege/thecore/",
+   "https://careeradvancement.uchicago.edu/student-opportunities/internships/internship-programs/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "jhu",
+  "line": "학부생 연구 참여가 흔한 연구대학",
+  "strengths": [
+   "의공학: BME 학과, 1학년부터 Design Cornerstone 설계 수업",
+   "학부 연구: 졸업생 설문 응답자 90% 이상이 연구 경험",
+   "응용과학: Applied Physics Laboratory 연구 인턴"
+  ],
+  "study": "공대는 6개 Foundational Abilities 요건과 1학년 세미나 이수. BME는 129학점.",
+  "programs": [
+   {
+    "name": "HOUR",
+    "desc": "학부 연구를 연결하고 지원하는 전담 사무소"
+   },
+   {
+    "name": "PURA",
+    "desc": "학기 중과 여름의 학부생 연구 지원상"
+   },
+   {
+    "name": "Research Internships @APL",
+    "desc": "Applied Physics Laboratory 여름 연구"
+   }
+  ],
+  "campus": "Maryland주 Baltimore의 Homewood 캠퍼스. 문리대와 공대 학부생 약 5,000명.",
+  "cons": [
+   "국제학생은 need-aware, 지원 예산이 제한적",
+   "BME는 필수 과목이 많음"
+  ],
+  "intl": "필요 금액 100% 지원하지만 입학 지원 때 신청하고 CSS Profile 제출.",
+  "sources": [
+   "https://hour.jhu.edu/about/",
+   "https://finaid.jhu.edu/undergraduate-aid/international-students/",
+   "https://www.bme.jhu.edu/academics/undergraduate/undergraduate-degree-requirements/",
+   "https://www.jhu.edu/life/campuses/homewood/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "williams",
+  "line": "Oxford식 튜토리얼이 있는 소규모 리버럴아츠 칼리지",
+  "strengths": [
+   "튜토리얼: 학생 둘과 교수가 한 주제를 한 학기 파고듦",
+   "해양학: 코네티컷 Mystic에서 한 학기 Williams-Mystic",
+   "미술사: Clark Art Institute와 운영하는 대학원이 함께 있음"
+  ],
+  "study": "학기 사이 1월 Winter Study. 정규 32과목과 Winter Study 4개 이수.",
+  "programs": [
+   {
+    "name": "Tutorials",
+    "desc": "학생 2명이 번갈아 글을 쓰고 토론하는 수업"
+   },
+   {
+    "name": "Williams-Exeter Programme",
+    "desc": "Oxford의 Exeter College에서 1년 튜토리얼"
+   },
+   {
+    "name": "Williams-Mystic",
+    "desc": "해양 정책, 역사, 문학, 과학을 배우는 학기 과정"
+   }
+  ],
+  "campus": "Massachusetts주 Williamstown의 작은 대학 마을.",
+  "cons": [
+   "국제학생은 need-blind 아님",
+   "Winter Study 4개를 통과해야 졸업 가능"
+  ],
+  "intl": "필요 금액 100% 지원. 필요할 가능성이 있으면 지원 때 꼭 표시.",
+  "sources": [
+   "https://www.williams.edu/admission-aid/financial-aid/international/",
+   "https://www.williams.edu/academics/undergraduate-study/",
+   "https://exeter.williams.edu/academics/",
+   "https://catalog.williams.edu/myst/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "swarthmore",
+  "line": "외부 시험관이 평가하는 Honors가 있는 칼리지",
+  "strengths": [
+   "Honors: 외부 전문가의 필기와 구술 평가를 받는 심화 과정",
+   "공학: 리버럴아츠 칼리지에서 ABET 인증 공학 학사",
+   "교류: Bryn Mawr, Haverford, UPenn 과목 수강"
+  ],
+  "study": "전공 중심의 학사 과정에 선택형 Honors Program. 공학은 공학 12과목과 수학, 과학 과목 이수.",
+  "programs": [
+   {
+    "name": "Honors Program",
+    "desc": "2025년 외부 시험관 124명이 구술시험 228회 진행"
+   },
+   {
+    "name": "Tri-College Consortium",
+    "desc": "Bryn Mawr, Haverford와 수업 교류"
+   }
+  ],
+  "campus": "Philadelphia에서 약 11마일. 425에이커 캠퍼스 전체가 수목원 형태.",
+  "cons": [
+   "국제학생 대부분은 need-aware",
+   "국제학생은 Tuition Guarantee 대상 아님"
+  ],
+  "intl": "필요 금액 100%, 대출 없음. 2030학번 국제학생 평균 지원 9만 3천 달러 이상.",
+  "sources": [
+   "https://www.swarthmore.edu/about",
+   "https://www.swarthmore.edu/admissions-aid/international-students",
+   "https://www.swarthmore.edu/honors-program",
+   "https://www.swarthmore.edu/engineering/faqs"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "pomona",
+  "line": "Claremont 5개 대학 수업을 함께 듣는 칼리지",
+  "strengths": [
+   "넓은 과목 선택: Pomona 630개, 인근 대학 포함 2,700개 이상",
+   "학부 연구: 매년 100명 넘게 교수와 하는 SURP",
+   "48개 전공, PPE 같은 융합 전공 포함"
+  ],
+  "study": "신입생은 Critical Inquiry 세미나 수강. 인근 Claremont Colleges와 학사 일정을 맞춰 교차 수강.",
+  "programs": [
+   {
+    "name": "Claremont Colleges",
+    "desc": "이웃 대학과 수업, 자원을 공유하는 연합"
+   },
+   {
+    "name": "SURP",
+    "desc": "4~10주 여름 학부 연구, 국제학생도 지원 가능"
+   },
+   {
+    "name": "Critical Inquiry",
+    "desc": "신입생 글쓰기 토론 세미나"
+   }
+  ],
+  "campus": "California주 Claremont, Los Angeles 동쪽 약 35마일. 학생 90% 이상이 4년 내내 캠퍼스 거주.",
+  "cons": [
+   "국제학생은 need-aware",
+   "Los Angeles 도심과는 거리가 있음"
+  ],
+  "intl": "합격한 국제학생은 필요 금액 전액 지원.",
+  "sources": [
+   "https://www.pomona.edu/about/claremont-colleges",
+   "https://www.pomona.edu/admissions/apply/international-applicants",
+   "https://www.pomona.edu/administration/academic-dean/funding/student-research-opportunities"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "berkeley",
+  "line": "전공 진입 경쟁이 뚜렷한 캘리포니아 주립 연구대학",
+  "strengths": [
+   "전기컴퓨터: 신입생을 바로 뽑는 EECS(공대)",
+   "컴퓨터과학: CDSS 소속 CS 학사, high demand 전공",
+   "학부 연구: 교수 연구를 돕고 학점을 받는 URAP"
+  ],
+  "study": "지원서에 고른 전공이 중요. high demand 전공은 입학 후 변경이 매우 제한적.",
+  "programs": [
+   {
+    "name": "EECS",
+    "desc": "공대 직접 선발, 4년간 같은 전공"
+   },
+   {
+    "name": "URAP",
+    "desc": "연구 3시간당 1학점, 학기당 최대 4학점, 무급"
+   },
+   {
+    "name": "Haas Scholars",
+    "desc": "교수 지도와 연구비를 주는 학부 연구 프로그램"
+   }
+  ],
+  "campus": "California주 Berkeley의 공립대 캠퍼스.",
+  "cons": [
+   "국제학생은 일반 재정지원 대상이 아니고 비거주자 등록금",
+   "CS 선발에서 밀리면 나중에 들어가기 매우 어려움",
+   "URAP의 LBNL, UCSF 자리는 국제학생 지원 불가"
+  ],
+  "intl": "필요 기반 지원 없이 일부 장학금만. 합격자는 자동 심사.",
+  "sources": [
+   "https://financialaid.berkeley.edu/apply-now/international-students/",
+   "https://eecs.berkeley.edu/academics/undergraduate/",
+   "https://admissions.berkeley.edu/academics/ls-high-demand-major/",
+   "https://research.berkeley.edu/urap/program-overview/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "wesleyan",
+  "line": "영화와 융합 전공이 눈에 띄는 open curriculum 대학",
+  "strengths": [
+   "영화: College of Film and the Moving Image, 전용 영화관 보유",
+   "사회과학: 역사, 정치, 경제, 사회이론을 묶은 College of Social Studies",
+   "인문: 문학, 철학, 역사를 함께 읽는 College of Letters"
+  ],
+  "study": "필수 교양이 없는 open curriculum. 영화 전공은 관문 2과목과 평점 B 이상이 필요.",
+  "programs": [
+   {
+    "name": "College of Social Studies",
+    "desc": "1959년 시작한 다학제 사회과학 전공"
+   },
+   {
+    "name": "College of Letters",
+    "desc": "문학, 철학, 역사를 묶은 융합 전공"
+   },
+   {
+    "name": "Freeman Asian Scholars",
+    "desc": "한국 등 아시아 11곳 출신 대상 4년 전액 장학금"
+   }
+  ],
+  "campus": "Connecticut주 Middletown.",
+  "cons": [
+   "국제학생은 need-aware, 지원 경쟁이 치열",
+   "영화 전공은 성적 조건을 채워야 진입"
+  ],
+  "intl": "Freeman 장학생은 한국 국적 지원 가능. 일반 지원은 입학 지원 때 신청.",
+  "sources": [
+   "https://www.wesleyan.edu/admission/undergraduate-admission/international/freeman-scholars.html",
+   "https://www.wesleyan.edu/admission/undergraduate-admission/international/index.html",
+   "https://www.wesleyan.edu/cfilm/academics/major.html",
+   "https://www.wesleyan.edu/admission/academics/splashpages/css.html"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "carleton",
+  "line": "3학기제로 한 번에 3과목에 집중하는 칼리지",
+  "strengths": [
+   "졸업 연구: 전공마다 comps라는 종합 과제를 수행",
+   "해외 학습: 약 60%가 3학년 가을에 학교 밖 프로그램 참여",
+   "자연: 캠퍼스 옆 약 800에이커 Cowling Arboretum"
+  ],
+  "study": "Trimester제, 보통 학기당 3과목. 6개 탐구 영역과 작문, 정량 추론, 체육 4학기 필수.",
+  "programs": [
+   {
+    "name": "Comps",
+    "desc": "4학년 종합 과제, 보통 한 학기 분량의 독립 연구"
+   },
+   {
+    "name": "Off-Campus Studies",
+    "desc": "2학년 이후 국내외 프로그램 수학"
+   }
+  ],
+  "campus": "Minnesota주 Northfield, Twin Cities에서 남쪽으로 40마일.",
+  "cons": [
+   "학기가 짧아 진도가 빠름",
+   "국제학생 지원 인원이 학번당 8~10명 수준",
+   "대도시에서 떨어진 소도시"
+  ],
+  "intl": "필요 금액 100%, 대출 없음. 지원 예산 대부분이 RD에서 배정.",
+  "sources": [
+   "https://www.carleton.edu/admissions/apply/steps/international/",
+   "https://www.carleton.edu/academics/liberal-arts/requirements/",
+   "https://www.carleton.edu/admissions/visit/northfield-twin-cities/",
+   "https://www.carleton.edu/arboretum/"
+  ],
+  "sourced": "partial"
+ },
+ {
+  "id": "bowdoin",
+  "line": "메인 해안을 연구 현장으로 쓰는 리버럴아츠 칼리지",
+  "strengths": [
+   "해양과 환경: Orr's Island의 Schiller Coastal Studies Center",
+   "해안 학기: 가을에 현장에서 독립 연구를 하는 프로그램",
+   "북극 연구 자료: 학교가 운영하는 Arctic Museum",
+   "해안 연구소에 생물, 화학, 지구해양, 정부학 등 여러 학과 참여"
+  ],
+  "study": "신입생 작문 세미나, 5개 배분 영역, 3개 학문 division 필수.",
+  "programs": [
+   {
+    "name": "Schiller Coastal Studies Center",
+    "desc": "캠퍼스에서 12마일, 118에이커 해양 현장 연구소"
+   },
+   {
+    "name": "Coastal Studies Semester",
+    "desc": "한 학기 동안 현장 수업과 개인 연구"
+   }
+  ],
+  "campus": "Maine주 Brunswick. 재학생 약 1,900명, College House 제도 운영.",
+  "cons": [
+   "대기자 명단, 편입 합격 심사는 need-aware일 수 있음",
+   "해안 연구소는 캠퍼스에서 12마일 떨어져 있음"
+  ],
+  "intl": "국제학생도 need-blind, 대출 없이 필요 금액 지원. 대기자 합격은 예외 가능.",
+  "sources": [
+   "https://www.bowdoin.edu/about/index.html",
+   "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
+   "https://www.bowdoin.edu/coastal-studies-center/about/index.html",
+   "https://www.bowdoin.edu/first-year-experience/academics-course-registration/requirements.html"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "middlebury",
+  "line": "언어와 환경, 국제 분야가 강한 버몬트의 칼리지",
+  "strengths": [
+   "언어: 학부에서 중국어, 일본어, 아랍어 등 10개 언어",
+   "환경학: 1965년 시작한 학부 환경학 전공",
+   "국제학: Rohatyn Center, 17개국 37개 Schools Abroad"
+  ],
+  "study": "8개 학문 범주 중 7개와 문화 배분 이수. 1월 Winter Term을 최소 2회 수강.",
+  "programs": [
+   {
+    "name": "Language Schools",
+    "desc": "여름에 13개 언어를 몰입식으로 배우는 과정"
+   },
+   {
+    "name": "Schools Abroad",
+    "desc": "현지 기관에서 수학하는 해외 프로그램"
+   },
+   {
+    "name": "Winter Term",
+    "desc": "1월 한 과목 집중 학기"
+   }
+  ],
+  "campus": "Vermont주의 자연 환경 속 캠퍼스. 야외 수업이 있음.",
+  "cons": [
+   "지원 패키지에 소액 대출이 포함될 수 있음",
+   "국제학생은 예산이 정해져 있어 need-aware 심사",
+   "Winter Term 수강이 의무"
+  ],
+  "intl": "재정지원 신청이 합격에 영향 가능. 합격자는 필요 금액 100%.",
+  "sources": [
+   "https://www.middlebury.edu/college/academics",
+   "https://www.middlebury.edu/office-student-financial-services/common-questions",
+   "https://handbook.middlebury.edu/pages/ii-ug-college-policies/ug-policies/academics/deg-prgms-proj/"
+  ],
+  "sourced": "full"
+ },
+ {
+  "id": "grinnell",
+  "line": "필수 과목 없이 자율을 강조하는 아이오와의 칼리지",
+  "strengths": [
+   "글쓰기와 토론: 12명 안팎의 First-Year Tutorial",
+   "학부 연구: 교수가 밀착 지도하는 Mentored Advanced Project",
+   "해외 연계: 국제 여행이 포함된 Global Learning Program"
+  ],
+  "study": "일반 교양 필수와 코어 없음. First-Year Tutorial 외에는 지도교수와 상의해 직접 설계.",
+  "programs": [
+   {
+    "name": "First-Year Tutorial",
+    "desc": "담당 교수가 첫 지도교수가 되는 소규모 세미나"
+   },
+   {
+    "name": "Mentored Advanced Project",
+    "desc": "상급생의 연구 또는 창작 심화 과제"
+   }
+  ],
+  "campus": "Iowa주의 소도시 Grinnell. 학생 자치(self-governance)를 강조하는 기숙 공동체.",
+  "cons": [
+   "국제학생은 need-aware",
+   "작은 도시라 대도시 생활과는 거리가 있음"
+  ],
+  "intl": "필요 금액 100% 지원, 성적 장학금 가능. 첫해에 안 하면 추후 신청 불가.",
+  "sources": [
+   "https://www.grinnell.edu/admission/apply/international",
+   "https://www.grinnell.edu/admission/why-grinnell/academics/individually-advised",
+   "https://www.grinnell.edu/news/first-year-tutorial"
+  ],
+  "sourced": "full"
+ }
+]
